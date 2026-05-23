@@ -1,0 +1,31 @@
+,carrier_id,carrier_name,vehicle_type,fleet_size,rating
+0,1,BlueDart Logistics,truck,22.0,4.0
+1,2,DTDC Freight,train,124.0,1.6
+2,3,Gati Express,truck,356.0,4.0
+3,4,Delhivery Cargo,truck,312.0,2.7
+4,5,Ecom Express,truck,57.0,2.9
+5,6,XpressBees,truck,297.0,1.8
+6,7,Shadowfax Logistics,ship,122.0,0.1
+7,8,Rivigo Transport,air,424.0,2.9
+8,9,TCI Freight,train,367.0,2.7
+9,10,VRL Logistics,air,89.0,1.9
+10,11,Safexpress,air,62.0,1.4
+11,12,Mahindra Logistics,truck,193.0,4.4
+12,13,Allcargo Logistics,air,423.0,1.2
+13,14,Transport Corporation of India,ship,228.1379310344828,1.5
+14,15,Om Logistics,ship,50.0,3.2
+15,16,Spoton Logistics,air,305.0,1.8
+16,17,Varuna Group,truck,228.1379310344828,3.6
+17,18,Agarwal Packers,air,50.0,4.4
+18,19,Associated Road Carriers,truck,204.0,2.1
+19,20,Navata Road Transport,air,93.0,2.5
+20,21,Shreeram Transport,train,353.0,6.0
+21,22,Patel Roadways,truck,321.0,3.5
+22,23,Cargo Motors,train,93.0,2.8
+23,24,Indian Post Logistics,air,483.0,3.6
+24,25,Air India Cargo,train,360.0,2.3
+25,26,Blue Star Logistics,truck,127.0,4.3
+26,27,Fedex India,air,215.0,2.1
+27,28,DHL Express India,train,477.0,4.8
+28,29,UPS India,truck,118.0,3.6
+29,30,First Flight Couriers,ship,462.0,4.7

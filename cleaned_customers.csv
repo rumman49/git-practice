@@ -1,0 +1,151 @@
+,customer_id,customer_name,customer_type,city_id,industry_sector
+0,1,Sheth-Chaudhary,B2C,43.0,retail
+1,2,Barman-Khare,B2C,48.0,electronics
+2,3,"Naidu, Dani and Varty",B2C,43.0,agriculture
+3,4,Bava PLC,B2C,15.0,retail
+4,5,"Mani, D’Alia and Joshi",B2C,6.0,manufacturing
+5,6,Krishna-Thaman,B2B,43.0,electronics
+6,7,Narasimhan-Lad,B2C,39.0,manufacturing
+7,8,"Agate, Kar and Patil",B2C,25.0,electronics
+8,9,Manda-Dara,B2C,43.0,pharma
+9,10,Chacko-Bhandari,B2B,44.0,manufacturing
+10,11,Shanker-Sampath,B2C,50.0,pharma
+11,12,Puri Ltd,B2B,19.0,agriculture
+12,13,Borra-Joshi,B2B,30.0,manufacturing
+13,14,Dhillon-Balan,B2C,33.0,retail
+14,15,Date PLC,B2B,41.0,pharma
+15,16,"Sanghvi, Balasubramanian and Warrior",B2B,10.0,pharma
+16,17,"Kapoor, Kaur and Puri",B2B,35.0,electronics
+17,18,"Prabhakar, Radhakrishnan and Bumb",B2B,39.0,pharma
+18,19,Saini-Dugal,B2C,2.0,manufacturing
+19,20,Bail Group,B2C,20.0,retail
+20,21,Anne Inc,B2B,16.0,electronics
+21,22,"Bora, Nair and Guha",B2B,6.0,agriculture
+22,23,"Ganesan, Agarwal and Nagar",B2B,49.0,electronics
+23,24,Atwal Inc,B2B,9.0,agriculture
+24,25,Subramanian and Sons,B2B,17.0,electronics
+25,26,"Mand, Ramesh and Sharma",B2C,14.0,electronics
+26,27,"Rastogi, Sahota and Shankar",B2B,46.0,pharma
+27,28,Choudhary-Pingle,B2C,43.0,pharma
+28,29,Chowdhury-Pau,B2C,34.0,agriculture
+29,30,"Bhakta, Randhawa and Sridhar",B2B,16.0,retail
+30,31,Mital PLC,B2B,22.0,manufacturing
+31,32,Nagar-Pal,B2B,38.0,retail
+32,33,Dhar-Dugar,B2B,5.0,manufacturing
+33,34,Nagarajan Ltd,B2B,5.0,manufacturing
+34,35,Setty Inc,B2C,5.0,electronics
+35,36,Arya-Singhal,B2B,18.0,agriculture
+36,37,Bains-Oak,B2B,35.0,retail
+37,38,Manne-Bahri,B2C,16.0,agriculture
+38,39,Khanna and Sons,B2C,43.0,manufacturing
+39,40,Narula-Chopra,B2B,43.0,agriculture
+40,41,Kata Group,B2C,28.0,electronics
+41,42,Mann PLC,B2C,47.0,manufacturing
+42,43,"Mistry, Balay and Dara",B2B,4.0,agriculture
+43,44,Sekhon-Batra,B2C,7.0,retail
+44,45,Sankaran-Shan,B2B,13.0,electronics
+45,46,"Munshi, Kuruvilla and Bali",B2C,9.0,agriculture
+46,47,Sethi PLC,B2B,18.0,agriculture
+47,48,"Nair, Deol and Ghose",B2B,5.0,agriculture
+48,49,Shukla Ltd,B2B,4.0,electronics
+49,50,Dara-Mand,B2B,6.0,retail
+50,51,"Chaudhari, Edwin and Ravi",B2B,27.0,agriculture
+51,52,Hari-Mody,B2C,14.0,agriculture
+52,53,Patla and Sons,B2B,11.0,agriculture
+53,54,"Pathak, Pall and Manne",B2B,25.0,pharma
+54,55,"Mittal, D’Alia and Mallick",B2C,19.0,agriculture
+55,56,Dayal-Patel,B2C,43.0,retail
+56,57,"Dhingra, Das and Nath",B2C,14.0,manufacturing
+57,58,"Srinivasan, Kara and Karpe",B2B,48.0,pharma
+58,59,Badal-Kaul,B2B,4.0,electronics
+59,60,"Sunder, Raju and Dhawan",B2C,33.0,electronics
+60,61,Reddy Inc,B2B,4.0,electronics
+61,62,"Kara, Kunda and Kamdar",B2B,12.0,manufacturing
+62,63,"Halder, Dasgupta and Konda",B2B,44.0,retail
+63,64,Tella and Sons,B2C,8.0,electronics
+64,65,Mohan-Rama,B2B,38.0,electronics
+65,66,Bhatti-Mukherjee,B2B,40.0,manufacturing
+66,67,"Kulkarni, Ghose and Mistry",B2C,43.0,electronics
+67,68,Comar-Viswanathan,B2C,43.0,retail
+68,69,Narayanan-Gill,B2C,16.0,pharma
+69,70,Nazareth-Mall,B2C,9.0,pharma
+70,71,"Buch, Menon and Saran",B2B,21.0,manufacturing
+71,72,"Nazareth, Pandya and Baral",B2B,30.0,electronics
+72,73,Choudhary PLC,B2B,5.0,electronics
+73,74,Kashyap-Sarna,B2B,33.0,pharma
+74,75,Rastogi-Hora,B2B,23.0,manufacturing
+75,76,Pathak Group,B2B,24.0,pharma
+76,77,"Dhar, Munshi and Chand",B2B,29.0,electronics
+77,78,"Salvi, Majumdar and Sekhon",B2C,40.0,electronics
+78,79,Toor-Majumdar,B2B,43.0,electronics
+79,80,Bajwa-Dey,B2C,43.0,manufacturing
+80,81,Mani LLC,B2B,17.0,manufacturing
+81,82,Bhalla Group,B2B,48.0,electronics
+82,83,Baral LLC,B2B,18.0,pharma
+83,84,"Sharma, Chakrabarti and Kothari",B2B,46.0,pharma
+84,85,Varma LLC,B2B,44.0,pharma
+85,86,Minhas-Pathak,B2C,17.0,manufacturing
+86,87,Chopra-Deshmukh,B2B,41.0,agriculture
+87,88,"Nori, Tata and Borde",B2C,43.0,electronics
+88,89,Mukhopadhyay Group,B2C,50.0,retail
+89,90,Dalal PLC,B2C,43.0,agriculture
+90,91,Rastogi Ltd,B2C,36.0,manufacturing
+91,92,"Gandhi, Basu and Bhasin",B2B,5.0,retail
+92,93,Choudhry LLC,B2B,24.0,electronics
+93,94,Wali-Anand,B2B,28.0,electronics
+94,95,Batta and Sons,B2B,20.0,pharma
+95,96,"Munshi, Kant and Dar",B2B,23.0,retail
+96,97,Prabhu and Sons,B2B,43.0,manufacturing
+97,98,Devan PLC,B2B,50.0,electronics
+98,99,"Sahni, Dada and Sheth",B2C,40.0,retail
+99,100,"Balan, Kakar and Zachariah",B2B,11.0,retail
+100,101,Cherian-Borde,B2C,2.0,retail
+101,102,"Bose, Sura and Madan",B2C,43.0,retail
+102,103,Sagar and Sons,B2C,11.0,manufacturing
+103,104,Varkey-Khanna,B2C,43.0,agriculture
+104,105,Mander PLC,B2B,13.0,agriculture
+105,106,"Sarna, Kapur and Solanki",B2C,20.0,electronics
+106,107,Ganesan-Rao,B2B,2.0,retail
+107,108,Mander PLC,B2C,43.0,pharma
+108,109,Borah-Desai,B2B,50.0,pharma
+109,110,Hans Group,B2C,42.0,electronics
+110,111,"Suri, Saraf and Kannan",B2C,44.0,electronics
+111,112,Iyengar-Arya,B2C,2.0,manufacturing
+112,113,"Grover, Dora and Chakraborty",B2C,12.0,electronics
+113,114,Sant-Ramachandran,B2C,3.0,manufacturing
+114,115,"Prabhakar, Luthra and Dasgupta",B2C,23.0,pharma
+115,116,"Buch, Venkataraman and Sami",B2C,39.0,electronics
+116,117,"Ahuja, Bali and Pingle",B2B,25.0,electronics
+117,118,Sandal-Kumar,B2B,43.0,electronics
+118,119,Parmer Inc,B2C,1.0,electronics
+119,120,Bhakta-Badami,B2B,24.0,agriculture
+120,121,"Chana, Bath and Mall",B2B,43.0,pharma
+121,122,Chahal-Sheth,B2C,43.0,manufacturing
+122,123,Venkatesh Inc,B2C,33.0,pharma
+123,124,"Sethi, Tella and Chad",B2C,21.0,agriculture
+124,125,Dua Group,B2C,36.0,retail
+125,126,Mittal Group,B2B,27.0,agriculture
+126,127,Kapoor Ltd,B2B,40.0,electronics
+127,128,Ganesh Inc,B2C,26.0,electronics
+128,129,Dass PLC,B2B,43.0,pharma
+129,130,Om PLC,B2B,28.0,electronics
+130,131,Prashad-Devan,B2C,30.0,agriculture
+131,132,Yogi LLC,B2C,44.0,retail
+132,133,Kumer LLC,B2B,48.0,retail
+133,134,Dora-Ganesh,B2B,19.0,electronics
+134,135,"Bahl, Chada and Sandal",B2C,6.0,retail
+135,136,Narayan-Jaggi,B2C,15.0,retail
+136,137,"Pandya, Shan and Apte",B2B,2.0,manufacturing
+137,138,Kannan-Nagarajan,B2B,31.0,electronics
+138,139,Mukhopadhyay-Chana,B2B,30.0,agriculture
+139,140,"Dani, Edwin and Ganesh",B2B,46.0,agriculture
+140,141,"Rama, Chokshi and Choudhary",B2C,26.0,retail
+141,142,"Roy, Nigam and Randhawa",B2B,42.0,manufacturing
+142,143,"Kulkarni, Chand and Garg",B2B,50.0,agriculture
+143,144,Chhabra and Sons,B2B,12.0,electronics
+144,145,Tailor-Dua,B2C,4.0,electronics
+145,146,Shukla and Sons,B2B,43.0,agriculture
+146,147,Char-Rajagopal,B2B,43.0,electronics
+147,148,Rastogi LLC,B2C,49.0,agriculture
+148,149,Bhatia-Sami,B2C,36.0,agriculture
+149,150,Naidu-Nagi,B2B,48.0,agriculture

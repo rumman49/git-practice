@@ -1,0 +1,1001 @@
+shipment_id,customer_id,carrier_id,origin_city_id,destination_city_id,shipment_date,delivery_date,distance_km,weight_kg,cargo_type,status,base_cost,fuel_surcharge,total_cost,transit_days,origin_city,destination_city,carrier_name,vehicle_type,fleet_size,rating,customer_name,customer_type,city_id,industry_sector
+1,61,18,50,34,31-07-2024,24-08-2024,2184,3137.47,electronics,delivered,4502.43,260.01,4762.44,24,Guntur,Raipur,Agarwal Packers,air,50,4.4,Reddy Inc,B2B,4,electronics
+2,17,27,35,6,08-02-2024,12-02-2024,766,762.64,electronics,delivered,2451.71,160.05,2611.76,4,Kochi,Pune,Fedex India,air,215,2.1,"Kapoor, Kaur and Puri",B2B,35,electronics
+3,148,25,35,30,07-08-2023,14-08-2023,1903,320.71,electronics,delivered,4264.98,379.36,4644.34,7,Kochi,Howrah,Air India Cargo,train,360,2.3,Rastogi LLC,B2C,49,agriculture
+4,57,5,23,20,22-08-2023,06-09-2023,1797,4268.71,finished goods,delivered,6455.53,593.28,7048.81,15,Kanpur,Nashik,Ecom Express,truck,57,2.9,"Dhingra, Das and Nath",B2C,14,manufacturing
+5,43,30,28,33,21-05-2025,24-05-2025,318,1950.4,finished goods,delivered,3401.78,441.6,3843.38,3,Allahabad,Jodhpur,First Flight Couriers,ship,462,4.7,"Mistry, Balay and Dara",B2B,4,agriculture
+6,35,30,35,2,30-04-2024,13-05-2024,1813,2963.54,electronics,delivered,5089.67,297.21,5386.88,13,Kochi,Delhi,First Flight Couriers,ship,462,4.7,Setty Inc,B2C,5,electronics
+7,72,27,17,26,31-12-2025,13-01-2026,1540,1066.18,perishables,delayed,3082.2,388.74,3470.94,13,Vadodara,Varanasi,Fedex India,air,215,2.1,"Nazareth, Pandya and Baral",B2B,30,electronics
+8,18,3,6,32,15-04-2025,16-04-2025,279,3747.63,raw materials,lost,2727.23,395.97,3123.2,1,Pune,Jabalpur,Gati Express,truck,356,4,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+9,145,14,16,13,04-07-2023,05-07-2023,283,3110.46,electronics,delayed,2877.99,280.19,3158.18,1,Patna,Bhopal,Transport Corporation of India,ship,228,1.5,Tailor-Dua,B2C,4,electronics
+10,80,7,17,25,25-01-2025,29-01-2025,887,3033.4,machinery,delivered,5135.64,625.7,5761.34,4,Vadodara,Meerut,Shadowfax Logistics,ship,122,0.1,Bajwa-Dey,B2C,43,manufacturing
+11,20,16,20,38,11-12-2025,01-01-2026,2974,4541.05,raw materials,delayed,6087.99,877.57,6965.56,21,Nashik,Dehradun,Spoton Logistics,air,305,1.8,Bail Group,B2C,20,retail
+12,89,28,50,20,11-02-2025,27-02-2025,2659,4029.58,perishables,delivered,6632.56,706.99,7339.55,16,Guntur,Nashik,DHL Express India,train,477,4.8,Mukhopadhyay Group,B2C,50,retail
+13,93,30,33,43,09-06-2024,22-06-2024,1597,73.13,finished goods,delivered,2864.31,283.62,3147.93,13,Jodhpur,Tiruchirappalli,First Flight Couriers,ship,462,4.7,Choudhry LLC,B2B,24,electronics
+14,120,28,12,48,12-03-2025,11-04-2025,2337,4827.71,machinery,delivered,5458.66,714.1,6172.76,30,Nagpur,Bareilly,DHL Express India,train,477,4.8,Bhakta-Badami,B2B,24,agriculture
+15,98,22,21,16,15-03-2024,22-03-2024,554,1401.85,raw materials,delivered,2771.13,346.52,3117.65,7,Coimbatore,Patna,Patel Roadways,truck,321,3.5,Devan PLC,B2B,50,electronics
+16,143,1,21,12,10-06-2024,03-07-2024,2197,1068.48,electronics,lost,4786.42,402.22,5188.64,23,Coimbatore,Nagpur,BlueDart Logistics,truck,22,4,"Kulkarni, Chand and Garg",B2B,50,agriculture
+17,126,29,13,6,03-11-2025,17-11-2025,1188,3603.17,raw materials,delivered,4473.43,562.83,5036.26,14,Bhopal,Pune,UPS India,truck,118,3.6,Mittal Group,B2B,27,agriculture
+18,142,23,19,15,25-09-2024,09-10-2024,1856,3462.02,electronics,delayed,4481.33,484.68,4966.01,14,Agra,Visakhapatnam,Cargo Motors,train,93,2.8,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+19,50,21,36,22,29-11-2024,07-12-2024,1641,2408.2,raw materials,delayed,4248.72,319.25,4567.97,8,Thiruvananthapuram,Madurai,Shreeram Transport,train,353,6,Dara-Mand,B2B,6,retail
+20,135,19,35,50,16-03-2025,23-03-2025,958,2408.2,raw materials,delayed,3595.81,279.21,3875.02,7,Kochi,Guntur,Associated Road Carriers,truck,204,2.1,"Bahl, Chada and Sandal",B2C,6,retail
+21,71,3,13,20,01-02-2026,10-02-2026,1131,1810.8,raw materials,delivered,3065.87,370.36,3436.23,9,Bhopal,Nashik,Gati Express,truck,356,4,"Buch, Menon and Saran",B2B,21,manufacturing
+22,147,19,19,46,29-04-2024,02-05-2024,717,3192.97,electronics,delivered,4552.07,274.3,4826.37,3,Agra,Aurangabad,Associated Road Carriers,truck,204,2.1,Char-Rajagopal,B2B,43,electronics
+23,17,26,29,22,01-10-2024,04-10-2024,955,4827.83,electronics,delivered,4309.11,586.78,4895.89,3,Ranchi,Madurai,Blue Star Logistics,truck,127,4.3,"Kapoor, Kaur and Puri",B2B,35,electronics
+24,64,8,37,42,13-10-2023,14-10-2023,419,767.12,machinery,delayed,3246.62,470.48,3717.1,1,Bhubaneswar,Mysore,Rivigo Transport,air,424,2.9,Tella and Sons,B2C,8,electronics
+25,114,20,27,40,10-04-2024,09-05-2024,1539,3955.8,machinery,delivered,5154.92,527.13,5682.05,29,Amritsar,Guwahati,Navata Road Transport,air,93,2.5,Sant-Ramachandran,B2C,3,manufacturing
+26,55,17,20,38,02-02-2024,23-02-2024,2743,310.55,raw materials,delivered,5249.95,314.59,5564.54,21,Nashik,Dehradun,Varuna Group,truck,228,3.6,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+27,75,3,16,12,17-01-2024,16-02-2024,2460,384.57,electronics,delivered,2666.97,253.5,2920.47,30,Patna,Nagpur,Gati Express,truck,356,4,Rastogi-Hora,B2B,23,manufacturing
+28,109,8,46,19,24-08-2023,14-09-2023,1539,365.19,machinery,delivered,2913.35,222.74,3136.09,21,Aurangabad,Agra,Rivigo Transport,air,424,2.9,Borah-Desai,B2B,50,pharma
+29,64,19,42,10,22-02-2025,05-03-2025,1288,4134.89,electronics,delivered,3776.37,251.48,4027.85,11,Mysore,Lucknow,Associated Road Carriers,truck,204,2.1,Tella and Sons,B2C,8,electronics
+30,113,6,30,46,17-07-2025,31-07-2025,1445,3501.67,machinery,delivered,5763.53,576.63,6340.16,14,Howrah,Aurangabad,XpressBees,truck,297,1.8,"Grover, Dora and Chakraborty",B2C,12,electronics
+31,69,3,28,49,02-04-2025,09-04-2025,1520,3022.53,finished goods,delivered,3291.93,239.96,3531.89,7,Allahabad,Moradabad,Gati Express,truck,356,4,Narayanan-Gill,B2C,16,pharma
+32,24,15,34,43,05-05-2024,04-06-2024,2011,4581.2,electronics,delivered,4853.12,526.72,5379.84,30,Raipur,Tiruchirappalli,Om Logistics,ship,50,3.2,Atwal Inc,B2B,9,agriculture
+33,74,26,22,21,26-07-2024,25-08-2024,2944,531.95,machinery,delivered,3523.24,321.19,3844.43,30,Madurai,Coimbatore,Blue Star Logistics,truck,127,4.3,Kashyap-Sarna,B2B,33,pharma
+34,1,30,30,6,14-09-2025,29-09-2025,1488,1269.47,electronics,delivered,2614.94,332.76,2947.7,15,Howrah,Pune,First Flight Couriers,ship,462,4.7,Sheth-Chaudhary,B2C,43,retail
+35,53,18,13,35,27-07-2025,03-08-2025,1681,2408.2,machinery,delivered,4649.5,438,5087.5,7,Bhopal,Kochi,Agarwal Packers,air,50,4.4,Patla and Sons,B2B,11,agriculture
+36,41,20,19,30,02-10-2023,24-10-2023,2185,615.92,machinery,delivered,4988.83,553.2,5542.03,22,Agra,Howrah,Navata Road Transport,air,93,2.5,Kata Group,B2C,28,electronics
+37,40,5,36,27,28-06-2025,01-07-2025,581,1131.26,perishables,delivered,3633.94,222.93,3856.87,3,Thiruvananthapuram,Amritsar,Ecom Express,truck,57,2.9,Narula-Chopra,B2B,43,agriculture
+38,38,25,46,18,20-06-2025,05-07-2025,1901,2408.2,electronics,delayed,6559.05,487.82,7046.87,15,Aurangabad,Ludhiana,Air India Cargo,train,360,2.3,Manne-Bahri,B2C,16,agriculture
+39,88,18,39,33,01-10-2023,07-10-2023,759,4321.49,raw materials,delivered,3958.56,510.66,4469.22,6,Shimla,Jodhpur,Agarwal Packers,air,50,4.4,"Nori, Tata and Borde",B2C,43,electronics
+40,138,15,47,20,22-10-2023,20-11-2023,2604,2408.2,perishables,delivered,5684.96,776.15,6461.11,29,Solapur,Nashik,Om Logistics,ship,50,3.2,Kannan-Nagarajan,B2B,31,electronics
+41,147,25,36,50,30-01-2024,21-02-2024,2425,1892.28,finished goods,delayed,5718.27,783.18,6501.45,22,Thiruvananthapuram,Guntur,Air India Cargo,train,360,2.3,Char-Rajagopal,B2B,43,electronics
+42,99,10,50,27,24-10-2024,26-10-2024,378,1597.7,electronics,lost,2783.69,393.46,3177.15,2,Guntur,Amritsar,VRL Logistics,air,89,1.9,"Sahni, Dada and Sheth",B2C,40,retail
+43,26,30,3,10,30-12-2023,28-01-2024,2257,4827.11,electronics,delayed,5549.14,333.15,5882.29,29,Bangalore,Lucknow,First Flight Couriers,ship,462,4.7,"Mand, Ramesh and Sharma",B2C,14,electronics
+44,87,26,10,28,22-06-2023,15-07-2023,2881,4850.08,raw materials,delayed,5416.91,694.19,6111.1,23,Lucknow,Allahabad,Blue Star Logistics,truck,127,4.3,Chopra-Deshmukh,B2B,41,agriculture
+45,139,3,22,45,10-05-2023,09-06-2023,2385,1906.25,machinery,delivered,4152.78,506.11,4658.89,30,Madurai,Warangal,Gati Express,truck,356,4,Mukhopadhyay-Chana,B2B,30,agriculture
+46,26,29,16,42,28-08-2023,05-09-2023,1539,4987.16,finished goods,delayed,5962.1,556.84,6518.94,8,Patna,Mysore,UPS India,truck,118,3.6,"Mand, Ramesh and Sharma",B2C,14,electronics
+47,38,16,20,2,25-08-2025,27-08-2025,388,1628.63,machinery,delivered,1765.01,151.52,1916.53,2,Nashik,Delhi,Spoton Logistics,air,305,1.8,Manne-Bahri,B2C,16,agriculture
+48,62,5,37,45,08-06-2025,15-06-2025,937,858.22,machinery,delivered,1876.13,257.19,2133.32,7,Bhubaneswar,Warangal,Ecom Express,truck,57,2.9,"Kara, Kunda and Kamdar",B2B,12,manufacturing
+49,74,11,15,31,20-12-2025,18-01-2026,2812,2408.2,raw materials,delivered,4026.59,205.11,4231.7,29,Visakhapatnam,Gwalior,Safexpress,air,62,1.4,Kashyap-Sarna,B2B,33,pharma
+50,51,25,23,39,05-08-2024,16-08-2024,1425,3198.3,electronics,delivered,4299.92,322.54,4622.46,11,Kanpur,Shimla,Air India Cargo,train,360,2.3,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+51,102,18,16,26,07-05-2023,22-05-2023,2542,1801.21,raw materials,delivered,4173.89,500.57,4674.46,15,Patna,Varanasi,Agarwal Packers,air,50,4.4,"Bose, Sura and Madan",B2C,43,retail
+52,59,23,44,49,14-06-2023,16-06-2023,400,4553.98,finished goods,delivered,4959.92,661.08,5621,2,Bhavnagar,Moradabad,Cargo Motors,train,93,2.8,Badal-Kaul,B2B,4,electronics
+53,25,3,13,41,13-12-2024,22-12-2024,1226,3392.04,perishables,delayed,4979.14,577.17,5556.31,9,Bhopal,Chandigarh,Gati Express,truck,356,4,Subramanian and Sons,B2B,17,electronics
+54,107,12,29,3,19-12-2023,13-01-2024,2573,1830.66,finished goods,delivered,3802.26,535.98,4338.24,25,Ranchi,Bangalore,Mahindra Logistics,truck,193,4.4,Ganesan-Rao,B2B,2,retail
+55,76,22,35,24,06-05-2023,05-06-2023,2374,2513.96,raw materials,delivered,4337.5,288.25,4625.75,30,Kochi,Rajkot,Patel Roadways,truck,321,3.5,Pathak Group,B2B,24,pharma
+56,94,6,5,11,10-05-2023,25-05-2023,1124,4302.1,electronics,delivered,5360.79,793.37,6154.16,15,Hyderabad,Surat,XpressBees,truck,297,1.8,Wali-Anand,B2B,28,electronics
+57,98,24,17,36,20-07-2025,27-07-2025,706,2279.38,raw materials,delivered,3886.56,455.64,4342.2,7,Vadodara,Thiruvananthapuram,Indian Post Logistics,air,483,3.6,Devan PLC,B2B,50,electronics
+58,57,5,15,32,21-05-2023,24-05-2023,302,3101.54,electronics,delayed,4650.29,385.05,5035.34,3,Visakhapatnam,Jabalpur,Ecom Express,truck,57,2.9,"Dhingra, Das and Nath",B2C,14,manufacturing
+59,127,8,45,20,26-03-2026,19-04-2026,2859,2047.4,raw materials,delivered,4160.34,601.69,4762.03,24,Warangal,Nashik,Rivigo Transport,air,424,2.9,Kapoor Ltd,B2B,40,electronics
+60,108,10,35,9,08-04-2024,23-04-2024,1791,2273.68,electronics,delivered,4745.86,589.98,5335.84,15,Kochi,Jaipur,VRL Logistics,air,89,1.9,Mander PLC,B2C,43,pharma
+61,56,29,7,33,23-12-2023,18-01-2024,2721,2046.5,electronics,lost,6078.85,323.83,6402.68,26,Kolkata,Jodhpur,UPS India,truck,118,3.6,Dayal-Patel,B2C,43,retail
+62,16,26,16,25,14-07-2023,19-07-2023,606,4904.83,perishables,delivered,4355.55,610.52,4966.07,5,Patna,Meerut,Blue Star Logistics,truck,127,4.3,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+63,13,22,8,31,16-07-2023,19-07-2023,575,3317.22,electronics,delivered,4222.87,463.31,4686.18,3,Ahmedabad,Gwalior,Patel Roadways,truck,321,3.5,Borra-Joshi,B2B,30,manufacturing
+64,85,10,37,14,05-12-2024,06-12-2024,481,4150.79,machinery,delivered,4345.71,472.11,4817.82,1,Bhubaneswar,Indore,VRL Logistics,air,89,1.9,Varma LLC,B2B,44,pharma
+65,34,1,18,10,05-01-2025,08-01-2025,732,2705.68,perishables,delayed,4434.72,270.49,4705.21,3,Ludhiana,Lucknow,BlueDart Logistics,truck,22,4,Nagarajan Ltd,B2B,5,manufacturing
+66,135,8,16,39,12-04-2024,25-04-2024,1526,88.75,raw materials,delivered,2428.59,152.21,2580.8,13,Patna,Shimla,Rivigo Transport,air,424,2.9,"Bahl, Chada and Sandal",B2C,6,retail
+67,134,20,29,24,02-10-2023,18-10-2023,2302,2408.2,electronics,delivered,4957.81,357.73,5315.54,16,Ranchi,Rajkot,Navata Road Transport,air,93,2.5,Dora-Ganesh,B2B,19,electronics
+68,19,6,2,5,07-12-2025,05-01-2026,2161,4238.02,perishables,delivered,5413.49,329.12,5742.61,29,Delhi,Hyderabad,XpressBees,truck,297,1.8,Saini-Dugal,B2C,2,manufacturing
+69,98,19,10,5,30-04-2024,05-05-2024,716,1382.33,electronics,delivered,3346.66,350.85,3697.51,5,Lucknow,Hyderabad,Associated Road Carriers,truck,204,2.1,Devan PLC,B2B,50,electronics
+70,56,28,39,28,09-10-2023,16-10-2023,606,2408.2,electronics,delayed,3254.61,375.81,3630.42,7,Shimla,Allahabad,DHL Express India,train,477,4.8,Dayal-Patel,B2C,43,retail
+71,110,21,15,28,08-03-2026,20-03-2026,1588,4138.82,perishables,delivered,4836.64,594.72,5431.36,12,Visakhapatnam,Allahabad,Shreeram Transport,train,353,6,Hans Group,B2C,42,electronics
+72,96,9,10,45,15-12-2024,02-01-2025,2142,345,machinery,delivered,4465.53,264.91,4730.44,18,Lucknow,Warangal,TCI Freight,train,367,2.7,"Munshi, Kant and Dar",B2B,23,retail
+73,14,19,38,36,15-04-2025,13-05-2025,2500,1654.93,machinery,delivered,3633.04,310.12,3943.16,28,Dehradun,Thiruvananthapuram,Associated Road Carriers,truck,204,2.1,Dhillon-Balan,B2C,33,retail
+74,90,24,23,7,19-03-2025,06-04-2025,2567,2541.99,raw materials,delayed,4211.42,413.64,4625.06,18,Kanpur,Kolkata,Indian Post Logistics,air,483,3.6,Dalal PLC,B2C,43,agriculture
+75,7,18,18,38,26-12-2024,10-01-2025,1126,4038.03,raw materials,delivered,5532.7,815.82,6348.52,15,Ludhiana,Dehradun,Agarwal Packers,air,50,4.4,Narasimhan-Lad,B2C,39,manufacturing
+76,145,26,18,46,16-08-2023,25-08-2023,1465,2408.2,raw materials,delivered,4853.79,330.74,5184.53,9,Ludhiana,Aurangabad,Blue Star Logistics,truck,127,4.3,Tailor-Dua,B2C,4,electronics
+77,88,11,48,41,11-01-2025,13-01-2025,325,467.87,perishables,delivered,2320.14,203.29,2523.43,2,Bareilly,Chandigarh,Safexpress,air,62,1.4,"Nori, Tata and Borde",B2C,43,electronics
+78,21,18,47,21,20-02-2026,08-03-2026,2524,2985.16,electronics,delivered,6220.14,407.78,6627.92,16,Solapur,Coimbatore,Agarwal Packers,air,50,4.4,Anne Inc,B2B,16,electronics
+79,89,28,28,33,03-08-2024,21-08-2024,2686,2215.8,raw materials,delivered,4439.62,557.15,4996.77,18,Allahabad,Jodhpur,DHL Express India,train,477,4.8,Mukhopadhyay Group,B2C,50,retail
+80,71,4,44,45,16-02-2025,15-03-2025,0,2438.3,raw materials,delivered,5490.18,299.44,5789.62,27,Bhavnagar,Warangal,Delhivery Cargo,truck,312,2.7,"Buch, Menon and Saran",B2B,21,manufacturing
+81,111,12,20,14,30-04-2025,06-05-2025,762,3823.16,finished goods,delivered,3744.8,232.17,3976.97,6,Nashik,Indore,Mahindra Logistics,truck,193,4.4,"Suri, Saraf and Kannan",B2C,44,electronics
+82,102,3,35,47,14-11-2024,22-11-2024,1142,2506.31,electronics,delivered,4750.14,620.46,5370.6,8,Kochi,Solapur,Gati Express,truck,356,4,"Bose, Sura and Madan",B2C,43,retail
+83,75,8,30,5,28-08-2025,10-09-2025,1482,2883.04,electronics,delivered,4560.62,551.61,5112.23,13,Howrah,Hyderabad,Rivigo Transport,air,424,2.9,Rastogi-Hora,B2B,23,manufacturing
+84,28,16,21,11,26-02-2024,25-03-2024,2731,2305.88,electronics,delivered,5561.77,479.34,6041.11,28,Coimbatore,Surat,Spoton Logistics,air,305,1.8,Choudhary-Pingle,B2C,43,pharma
+85,44,5,26,35,13-01-2025,18-01-2025,522,1984.88,electronics,delivered,2685.73,225.47,2911.2,5,Varanasi,Kochi,Ecom Express,truck,57,2.9,Sekhon-Batra,B2C,7,retail
+86,61,7,8,35,28-01-2024,16-02-2024,2288,2408.2,finished goods,delivered,4759.76,405.1,5164.86,19,Ahmedabad,Kochi,Shadowfax Logistics,ship,122,0.1,Reddy Inc,B2B,4,electronics
+87,119,29,13,12,04-09-2023,04-10-2023,2667,772.82,machinery,delivered,4917.89,282.95,5200.84,30,Bhopal,Nagpur,UPS India,truck,118,3.6,Parmer Inc,B2C,1,electronics
+88,121,29,41,40,26-08-2023,03-09-2023,1539,4322.59,perishables,delayed,5447.74,354.62,5802.36,8,Chandigarh,Guwahati,UPS India,truck,118,3.6,"Chana, Bath and Mall",B2B,43,pharma
+89,15,24,18,39,31-10-2024,01-11-2024,430,1766.19,perishables,delivered,1912.57,183.94,2096.51,1,Ludhiana,Shimla,Indian Post Logistics,air,483,3.6,Date PLC,B2B,41,pharma
+90,116,13,42,6,21-03-2026,06-04-2026,2719,2974.46,perishables,delivered,5123.64,553.52,5677.16,16,Mysore,Pune,Allcargo Logistics,air,423,1.2,"Buch, Venkataraman and Sami",B2C,39,electronics
+91,22,12,31,34,18-03-2025,23-03-2025,817,4789.03,raw materials,delivered,4674.42,612.8,5287.22,5,Gwalior,Raipur,Mahindra Logistics,truck,193,4.4,"Bora, Nair and Guha",B2B,6,agriculture
+92,100,27,46,29,09-08-2025,20-08-2025,1999,2625.1,perishables,delivered,4936.26,426.44,5362.7,11,Aurangabad,Ranchi,Fedex India,air,215,2.1,"Balan, Kakar and Zachariah",B2B,11,retail
+93,73,17,39,4,08-08-2023,04-09-2023,2784,3240.05,machinery,delayed,4512,268.24,4780.24,27,Shimla,Chennai,Varuna Group,truck,228,3.6,Choudhary PLC,B2B,5,electronics
+94,34,6,10,23,21-12-2024,27-12-2024,533,2917.87,electronics,delivered,2738.91,232.76,2971.67,6,Lucknow,Kanpur,XpressBees,truck,297,1.8,Nagarajan Ltd,B2B,5,manufacturing
+95,24,28,25,43,18-11-2023,03-12-2023,1545,4067.79,machinery,delivered,5445.19,723.64,6168.83,15,Meerut,Tiruchirappalli,DHL Express India,train,477,4.8,Atwal Inc,B2B,9,agriculture
+96,50,15,2,25,02-11-2025,16-11-2025,1465,909.51,finished goods,delivered,2662.24,385.4,3047.64,14,Delhi,Meerut,Om Logistics,ship,50,3.2,Dara-Mand,B2B,6,retail
+97,10,22,5,20,25-04-2025,02-05-2025,614,2543.37,machinery,delivered,3612.31,447.44,4059.75,7,Hyderabad,Nashik,Patel Roadways,truck,321,3.5,Chacko-Bhandari,B2B,44,manufacturing
+98,113,3,39,25,20-07-2025,24-07-2025,831,819.61,electronics,delivered,3652.97,464.33,4117.3,4,Shimla,Meerut,Gati Express,truck,356,4,"Grover, Dora and Chakraborty",B2C,12,electronics
+99,60,16,44,48,03-11-2025,17-11-2025,1172,4848.25,perishables,lost,5388.21,674.81,6063.02,14,Bhavnagar,Bareilly,Spoton Logistics,air,305,1.8,"Sunder, Raju and Dhawan",B2C,33,electronics
+100,98,27,31,13,23-12-2024,03-01-2025,1706,3394.75,electronics,delayed,4988.22,469.19,5457.41,11,Gwalior,Bhopal,Fedex India,air,215,2.1,Devan PLC,B2B,50,electronics
+101,142,7,13,40,25-09-2024,30-09-2024,766,4366.28,machinery,delayed,3426.39,335.99,3762.38,5,Bhopal,Guwahati,Shadowfax Logistics,ship,122,0.1,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+102,112,6,8,20,19-02-2025,23-02-2025,543,3817.95,finished goods,delayed,3525.35,495.42,4020.77,4,Ahmedabad,Nashik,XpressBees,truck,297,1.8,Iyengar-Arya,B2C,2,manufacturing
+103,21,24,29,23,23-01-2026,25-01-2026,309,2080.34,finished goods,delivered,2778.5,242.83,3021.33,2,Ranchi,Kanpur,Indian Post Logistics,air,483,3.6,Anne Inc,B2B,16,electronics
+104,36,15,21,7,20-08-2024,19-09-2024,2862,2408.2,electronics,delivered,3996.27,215.12,4211.39,30,Coimbatore,Kolkata,Om Logistics,ship,50,3.2,Arya-Singhal,B2B,18,agriculture
+105,136,28,1,7,17-07-2023,20-07-2023,277,1287.06,raw materials,delayed,3452.54,362.1,3814.64,3,Mumbai,Kolkata,DHL Express India,train,477,4.8,Narayan-Jaggi,B2C,15,retail
+106,17,8,19,16,19-02-2026,05-03-2026,1433,618.02,electronics,delivered,2551.51,290.6,2842.11,14,Agra,Patna,Rivigo Transport,air,424,2.9,"Kapoor, Kaur and Puri",B2B,35,electronics
+107,1,23,35,2,21-02-2025,21-03-2025,2788,2581.72,finished goods,delivered,4626.11,297.73,4923.84,28,Kochi,Delhi,Cargo Motors,train,93,2.8,Sheth-Chaudhary,B2C,43,retail
+108,100,15,27,12,02-02-2026,17-02-2026,2921,3344.39,raw materials,delivered,5817.71,500.67,6318.38,15,Amritsar,Nagpur,Om Logistics,ship,50,3.2,"Balan, Kakar and Zachariah",B2B,11,retail
+109,27,22,25,24,07-08-2025,17-08-2025,1238,3739.11,finished goods,delivered,4252.69,241.37,4494.06,10,Meerut,Rajkot,Patel Roadways,truck,321,3.5,"Rastogi, Sahota and Shankar",B2B,46,pharma
+110,123,12,23,36,02-01-2024,16-01-2024,1586,4069.41,finished goods,delivered,4241.23,542.51,4783.74,14,Kanpur,Thiruvananthapuram,Mahindra Logistics,truck,193,4.4,Venkatesh Inc,B2C,33,pharma
+111,81,20,46,30,23-05-2024,24-05-2024,351,1474.28,machinery,delivered,1627.46,113.84,1741.3,1,Aurangabad,Howrah,Navata Road Transport,air,93,2.5,Mani LLC,B2B,17,manufacturing
+112,85,18,35,31,01-03-2026,08-03-2026,1237,2408.2,raw materials,delayed,3203.22,251.81,3455.03,7,Kochi,Gwalior,Agarwal Packers,air,50,4.4,Varma LLC,B2B,44,pharma
+113,128,5,24,29,27-09-2023,06-10-2023,1838,3719.11,perishables,delayed,6066.55,537.89,6604.44,9,Rajkot,Ranchi,Ecom Express,truck,57,2.9,Ganesh Inc,B2C,26,electronics
+114,140,19,34,18,08-01-2024,12-01-2024,538,3638.14,perishables,delivered,2946.79,324.87,3271.66,4,Raipur,Ludhiana,Associated Road Carriers,truck,204,2.1,"Dani, Edwin and Ganesh",B2B,46,agriculture
+115,114,23,6,22,19-02-2025,11-03-2025,2907,1485.24,electronics,delivered,4683.01,570.23,5253.24,20,Pune,Madurai,Cargo Motors,train,93,2.8,Sant-Ramachandran,B2C,3,manufacturing
+116,20,26,47,23,24-11-2023,10-12-2023,2718,4990.77,perishables,delivered,5856.17,866.73,6722.9,16,Solapur,Kanpur,Blue Star Logistics,truck,127,4.3,Bail Group,B2C,20,retail
+117,9,9,48,44,19-05-2025,25-05-2025,855,4764.42,raw materials,delivered,3923.16,434.52,4357.68,6,Bareilly,Bhavnagar,TCI Freight,train,367,2.7,Manda-Dara,B2C,43,pharma
+118,116,24,50,42,26-08-2023,04-09-2023,1539,2408.2,perishables,delivered,5142.23,273.76,5415.99,9,Guntur,Mysore,Indian Post Logistics,air,483,3.6,"Buch, Venkataraman and Sami",B2C,39,electronics
+119,64,8,49,5,23-06-2025,16-07-2025,2550,2408.2,raw materials,delayed,3805.92,309.95,4115.87,23,Moradabad,Hyderabad,Rivigo Transport,air,424,2.9,Tella and Sons,B2C,8,electronics
+120,115,14,12,33,28-01-2026,20-02-2026,2320,1941.07,electronics,delivered,4730.72,360.38,5091.1,23,Nagpur,Jodhpur,Transport Corporation of India,ship,228,1.5,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+121,23,21,45,32,12-07-2025,26-07-2025,1019,2408.2,perishables,delayed,3758.25,357.8,4116.05,14,Warangal,Jabalpur,Shreeram Transport,train,353,6,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+122,93,15,5,37,08-09-2025,28-09-2025,2420,2408.2,raw materials,delivered,3915.35,257.44,4172.79,20,Hyderabad,Bhubaneswar,Om Logistics,ship,50,3.2,Choudhry LLC,B2B,24,electronics
+123,23,5,9,17,17-04-2024,06-05-2024,2223,2408.2,perishables,delivered,3734.03,324.45,4058.48,19,Jaipur,Vadodara,Ecom Express,truck,57,2.9,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+124,33,21,46,48,13-06-2023,30-06-2023,2160,2633.22,raw materials,delivered,5467.52,723.54,6191.06,17,Aurangabad,Bareilly,Shreeram Transport,train,353,6,Dhar-Dugar,B2B,5,manufacturing
+125,34,28,30,45,11-03-2026,31-03-2026,2319,1729.13,machinery,delayed,5414.67,693.22,6107.89,20,Howrah,Warangal,DHL Express India,train,477,4.8,Nagarajan Ltd,B2B,5,manufacturing
+126,89,19,4,9,24-09-2025,16-10-2025,2322,773.55,raw materials,delivered,3156.02,259.63,3415.65,22,Chennai,Jaipur,Associated Road Carriers,truck,204,2.1,Mukhopadhyay Group,B2C,50,retail
+127,129,11,13,42,12-02-2026,01-03-2026,2456,1379.51,machinery,lost,4717.11,525.69,5242.8,17,Bhopal,Mysore,Safexpress,air,62,1.4,Dass PLC,B2B,43,pharma
+128,11,2,38,10,12-12-2024,19-12-2024,901,3297.08,raw materials,delivered,4670.92,516.2,5187.12,7,Dehradun,Lucknow,DTDC Freight,train,124,1.6,Shanker-Sampath,B2C,50,pharma
+129,128,19,42,37,27-11-2023,04-12-2023,1284,3259.14,perishables,delivered,5074.17,465.09,5539.26,7,Mysore,Bhubaneswar,Associated Road Carriers,truck,204,2.1,Ganesh Inc,B2C,26,electronics
+130,107,15,16,45,14-10-2023,28-10-2023,1863,1494.2,electronics,delivered,2919.93,163.49,3083.42,14,Patna,Warangal,Om Logistics,ship,50,3.2,Ganesan-Rao,B2B,2,retail
+131,103,9,22,40,14-08-2024,19-08-2024,788,1569.79,perishables,delivered,3711.2,458.04,4169.24,5,Madurai,Guwahati,TCI Freight,train,367,2.7,Sagar and Sons,B2C,11,manufacturing
+132,25,4,36,7,08-12-2023,17-12-2023,1507,1216.27,perishables,lost,2620.04,248.8,2868.84,9,Thiruvananthapuram,Kolkata,Delhivery Cargo,truck,312,2.7,Subramanian and Sons,B2B,17,electronics
+133,148,21,25,41,01-12-2024,13-12-2024,1912,2408.2,finished goods,delayed,4817.3,317.8,5135.1,12,Meerut,Chandigarh,Shreeram Transport,train,353,6,Rastogi LLC,B2C,49,agriculture
+134,101,30,11,33,23-04-2025,10-05-2025,2308,2339.41,finished goods,delivered,5713.79,569.88,6283.67,17,Surat,Jodhpur,First Flight Couriers,ship,462,4.7,Cherian-Borde,B2C,2,retail
+135,121,19,38,23,29-01-2025,01-02-2025,399,262.2,machinery,delivered,2187.54,302.39,2489.93,3,Dehradun,Kanpur,Associated Road Carriers,truck,204,2.1,"Chana, Bath and Mall",B2B,43,pharma
+136,12,26,7,29,17-12-2025,22-12-2025,748,4413.45,raw materials,delivered,5123.9,647.59,5771.49,5,Kolkata,Ranchi,Blue Star Logistics,truck,127,4.3,Puri Ltd,B2B,19,agriculture
+137,72,8,36,13,12-06-2023,27-06-2023,1684,2408.2,finished goods,lost,3416.32,343.09,3759.41,15,Thiruvananthapuram,Bhopal,Rivigo Transport,air,424,2.9,"Nazareth, Pandya and Baral",B2B,30,electronics
+138,51,26,7,27,16-07-2025,25-07-2025,1728,2408.2,machinery,delivered,4718.38,678.95,5397.33,9,Kolkata,Amritsar,Blue Star Logistics,truck,127,4.3,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+139,132,9,3,4,28-10-2025,01-11-2025,761,3570.82,perishables,lost,4904.12,499.89,5404.01,4,Bangalore,Chennai,TCI Freight,train,367,2.7,Yogi LLC,B2C,44,retail
+140,87,5,40,21,16-05-2025,23-05-2025,865,1970.84,machinery,delivered,3718.67,499.27,4217.94,7,Guwahati,Coimbatore,Ecom Express,truck,57,2.9,Chopra-Deshmukh,B2B,41,agriculture
+141,7,15,31,2,17-11-2025,28-11-2025,1708,1662.89,electronics,lost,2971.86,272.38,3244.24,11,Gwalior,Delhi,Om Logistics,ship,50,3.2,Narasimhan-Lad,B2C,39,manufacturing
+142,38,16,42,38,02-09-2023,29-09-2023,1539,2408.2,electronics,delivered,3253.11,318.95,3572.06,27,Mysore,Dehradun,Spoton Logistics,air,305,1.8,Manne-Bahri,B2C,16,agriculture
+143,106,15,45,8,07-11-2025,11-11-2025,981,104.5,raw materials,delayed,2121.28,138.19,2259.47,4,Warangal,Ahmedabad,Om Logistics,ship,50,3.2,"Sarna, Kapur and Solanki",B2C,20,electronics
+144,81,12,9,35,06-09-2023,19-09-2023,1049,2808.82,electronics,delayed,5238.92,512.56,5751.48,13,Jaipur,Kochi,Mahindra Logistics,truck,193,4.4,Mani LLC,B2B,17,manufacturing
+145,124,13,35,22,20-10-2025,12-11-2025,1539,1777.89,finished goods,delivered,5268.52,643.25,5911.77,23,Kochi,Madurai,Allcargo Logistics,air,423,1.2,"Sethi, Tella and Chad",B2C,21,agriculture
+146,126,21,36,20,17-02-2025,27-02-2025,1121,4708.01,electronics,delivered,6206.46,788.95,6995.41,10,Thiruvananthapuram,Nashik,Shreeram Transport,train,353,6,Mittal Group,B2B,27,agriculture
+147,89,10,36,48,21-12-2023,03-01-2024,1320,1446.07,perishables,delivered,3712.73,387.31,4100.04,13,Thiruvananthapuram,Bareilly,VRL Logistics,air,89,1.9,Mukhopadhyay Group,B2C,50,retail
+148,55,13,19,47,03-12-2023,09-12-2023,523,1738.35,machinery,delivered,2893.52,218.88,3112.4,6,Agra,Solapur,Allcargo Logistics,air,423,1.2,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+149,13,15,36,46,02-12-2025,12-12-2025,1312,694.99,finished goods,delivered,3436.29,373.47,3809.76,10,Thiruvananthapuram,Aurangabad,Om Logistics,ship,50,3.2,Borra-Joshi,B2B,30,manufacturing
+150,141,11,7,28,30-11-2024,07-12-2024,1552,2408.2,electronics,delivered,3787.77,481.34,4269.11,7,Kolkata,Allahabad,Safexpress,air,62,1.4,"Rama, Chokshi and Choudhary",B2C,26,retail
+151,23,15,31,32,01-07-2025,17-07-2025,2864,1005.29,machinery,delayed,5703.63,468.36,6171.99,16,Gwalior,Jabalpur,Om Logistics,ship,50,3.2,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+152,102,5,47,3,03-05-2025,06-05-2025,917,2095.25,finished goods,lost,4375.24,627.38,5002.62,3,Solapur,Bangalore,Ecom Express,truck,57,2.9,"Bose, Sura and Madan",B2C,43,retail
+153,73,30,48,19,17-07-2023,19-07-2023,353,56.24,electronics,delivered,2230.42,135.45,2365.87,2,Bareilly,Agra,First Flight Couriers,ship,462,4.7,Choudhary PLC,B2B,5,electronics
+154,118,17,32,9,06-11-2023,26-11-2023,2265,2345.42,finished goods,delivered,3966.74,243.02,4209.76,20,Jabalpur,Jaipur,Varuna Group,truck,228,3.6,Sandal-Kumar,B2B,43,electronics
+155,110,21,48,22,26-02-2024,10-03-2024,1408,2843.23,raw materials,delivered,4941.22,333.78,5275,13,Bareilly,Madurai,Shreeram Transport,train,353,6,Hans Group,B2C,42,electronics
+156,67,25,43,7,02-02-2026,05-02-2026,956,4908.61,finished goods,delivered,4912.74,705.38,5618.12,3,Tiruchirappalli,Kolkata,Air India Cargo,train,360,2.3,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+157,61,4,49,18,20-03-2024,01-04-2024,1550,1516.71,raw materials,delivered,4305.56,220.2,4525.76,12,Moradabad,Ludhiana,Delhivery Cargo,truck,312,2.7,Reddy Inc,B2B,4,electronics
+158,31,19,20,11,19-03-2024,30-03-2024,1860,3433.51,perishables,delivered,6012.52,834.42,6846.94,11,Nashik,Surat,Associated Road Carriers,truck,204,2.1,Mital PLC,B2B,22,manufacturing
+159,107,15,15,16,13-06-2023,18-06-2023,747,2396.13,machinery,delayed,3433.11,511.13,3944.24,5,Visakhapatnam,Patna,Om Logistics,ship,50,3.2,Ganesan-Rao,B2B,2,retail
+160,115,24,43,14,21-05-2024,05-06-2024,1213,3404.91,raw materials,delayed,4662.39,600.22,5262.61,15,Tiruchirappalli,Indore,Indian Post Logistics,air,483,3.6,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+161,39,11,37,8,31-01-2024,03-02-2024,452,4145.58,electronics,delayed,5191.61,364.53,5556.14,3,Bhubaneswar,Ahmedabad,Safexpress,air,62,1.4,Khanna and Sons,B2C,43,manufacturing
+162,115,4,34,29,13-11-2024,20-11-2024,676,3404.67,electronics,delivered,4535.43,448.48,4983.91,7,Raipur,Ranchi,Delhivery Cargo,truck,312,2.7,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+163,6,26,33,27,29-06-2025,23-07-2025,2071,2823.92,perishables,delayed,4965.75,582.37,5548.12,24,Jodhpur,Amritsar,Blue Star Logistics,truck,127,4.3,Krishna-Thaman,B2B,43,electronics
+164,139,4,1,49,04-08-2025,12-08-2025,1539,2895.77,raw materials,lost,2934.71,247.84,3182.55,8,Mumbai,Moradabad,Delhivery Cargo,truck,312,2.7,Mukhopadhyay-Chana,B2B,30,agriculture
+165,96,25,31,3,04-12-2023,17-12-2023,1375,2050.25,electronics,delayed,4547.56,575.64,5123.2,13,Gwalior,Bangalore,Air India Cargo,train,360,2.3,"Munshi, Kant and Dar",B2B,23,retail
+166,31,12,25,26,28-07-2023,02-08-2023,528,3416.82,machinery,delivered,4285.29,445.37,4730.66,5,Meerut,Varanasi,Mahindra Logistics,truck,193,4.4,Mital PLC,B2B,22,manufacturing
+167,140,28,34,9,14-05-2025,28-05-2025,1112,4175.76,machinery,delivered,5367.93,793.64,6161.57,14,Raipur,Jaipur,DHL Express India,train,477,4.8,"Dani, Edwin and Ganesh",B2B,46,agriculture
+168,9,27,15,17,11-08-2025,29-08-2025,2086,1737.34,machinery,delayed,3726.59,535.66,4262.25,18,Visakhapatnam,Vadodara,Fedex India,air,215,2.1,Manda-Dara,B2C,43,pharma
+169,63,3,2,17,23-08-2024,30-08-2024,1044,345.78,electronics,delivered,2992.95,283.27,3276.22,7,Delhi,Vadodara,Gati Express,truck,356,4,"Halder, Dasgupta and Konda",B2B,44,retail
+170,60,21,15,36,28-08-2024,08-09-2024,1539,3774.38,machinery,delivered,5198.55,332.78,5531.33,11,Visakhapatnam,Thiruvananthapuram,Shreeram Transport,train,353,6,"Sunder, Raju and Dhawan",B2C,33,electronics
+171,57,27,50,44,03-08-2024,18-08-2024,1513,1192.15,perishables,delivered,4497.12,668.14,5165.26,15,Guntur,Bhavnagar,Fedex India,air,215,2.1,"Dhingra, Das and Nath",B2C,14,manufacturing
+172,143,5,4,37,08-12-2024,05-01-2025,2623,4399.77,raw materials,lost,7077.23,796.89,7874.12,28,Chennai,Bhubaneswar,Ecom Express,truck,57,2.9,"Kulkarni, Chand and Garg",B2B,50,agriculture
+173,39,20,23,43,02-10-2024,30-10-2024,2949,1911.96,electronics,delivered,5126.34,613.27,5739.61,28,Kanpur,Tiruchirappalli,Navata Road Transport,air,93,2.5,Khanna and Sons,B2C,43,manufacturing
+174,119,4,49,35,28-06-2023,17-07-2023,1539,1212.43,machinery,delivered,3380.78,458.95,3839.73,19,Moradabad,Kochi,Delhivery Cargo,truck,312,2.7,Parmer Inc,B2C,1,electronics
+175,116,24,27,37,29-04-2025,16-05-2025,2370,679.12,raw materials,delivered,3342.71,235.11,3577.82,17,Amritsar,Bhubaneswar,Indian Post Logistics,air,483,3.6,"Buch, Venkataraman and Sami",B2C,39,electronics
+176,49,14,47,13,05-07-2023,06-07-2023,411,1349.62,electronics,delivered,3187.79,351.59,3539.38,1,Solapur,Bhopal,Transport Corporation of India,ship,228,1.5,Shukla Ltd,B2B,4,electronics
+177,123,16,22,20,11-02-2026,14-02-2026,262,1066.92,machinery,delayed,1718.12,213.3,1931.42,3,Madurai,Nashik,Spoton Logistics,air,305,1.8,Venkatesh Inc,B2C,33,pharma
+178,92,20,14,27,12-07-2025,27-07-2025,1180,2764.88,perishables,delivered,4765.22,419.65,5184.87,15,Indore,Amritsar,Navata Road Transport,air,93,2.5,"Gandhi, Basu and Bhasin",B2B,5,retail
+179,53,24,33,32,02-03-2024,27-03-2024,2108,502.06,perishables,delivered,4890.73,474.15,5364.88,25,Jodhpur,Jabalpur,Indian Post Logistics,air,483,3.6,Patla and Sons,B2B,11,agriculture
+180,76,10,3,38,19-03-2024,01-04-2024,1539,3708.85,finished goods,delivered,3279.77,345.46,3625.23,13,Bangalore,Dehradun,VRL Logistics,air,89,1.9,Pathak Group,B2B,24,pharma
+181,66,5,15,26,08-02-2024,04-03-2024,2533,4168.48,electronics,delivered,5858.89,676.47,6535.36,25,Visakhapatnam,Varanasi,Ecom Express,truck,57,2.9,Bhatti-Mukherjee,B2B,40,manufacturing
+182,16,3,11,48,22-07-2023,06-08-2023,1642,854.64,electronics,lost,4041.7,399.45,4441.15,15,Surat,Bareilly,Gati Express,truck,356,4,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+183,39,1,43,4,21-01-2024,24-01-2024,1539,2067.84,finished goods,delivered,3821.08,279.49,4100.57,3,Tiruchirappalli,Chennai,BlueDart Logistics,truck,22,4,Khanna and Sons,B2C,43,manufacturing
+184,125,2,30,24,21-11-2023,23-11-2023,447,3093,raw materials,delivered,4070.99,454.53,4525.52,2,Howrah,Rajkot,DTDC Freight,train,124,1.6,Dua Group,B2C,36,retail
+185,5,28,36,27,03-09-2024,05-09-2024,248,93.46,finished goods,delivered,2550.61,264.18,2814.79,2,Thiruvananthapuram,Amritsar,DHL Express India,train,477,4.8,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+186,69,26,7,35,15-10-2024,20-10-2024,809,1212.43,raw materials,delivered,3302.87,248.51,3551.38,5,Kolkata,Kochi,Blue Star Logistics,truck,127,4.3,Narayanan-Gill,B2C,16,pharma
+187,9,6,26,31,14-03-2026,31-03-2026,2514,1223.61,electronics,delivered,4866.1,389.28,5255.38,17,Varanasi,Gwalior,XpressBees,truck,297,1.8,Manda-Dara,B2C,43,pharma
+188,112,22,25,37,03-01-2024,02-02-2024,2149,290.01,machinery,delayed,2387.83,160.31,2548.14,30,Meerut,Bhubaneswar,Patel Roadways,truck,321,3.5,Iyengar-Arya,B2C,2,manufacturing
+189,122,18,7,35,14-06-2024,17-06-2024,374,1156.53,raw materials,delayed,3630.65,432.88,4063.53,3,Kolkata,Kochi,Agarwal Packers,air,50,4.4,Chahal-Sheth,B2C,43,manufacturing
+190,5,14,5,45,01-03-2026,13-03-2026,1348,2408.2,machinery,delivered,5235.96,279.03,5514.99,12,Hyderabad,Warangal,Transport Corporation of India,ship,228,1.5,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+191,139,22,49,46,04-07-2025,17-07-2025,1831,4645.09,electronics,delayed,5035.54,535.76,5571.3,13,Moradabad,Aurangabad,Patel Roadways,truck,321,3.5,Mukhopadhyay-Chana,B2B,30,agriculture
+192,60,5,48,9,04-09-2024,10-09-2024,521,2508.96,perishables,delivered,4607.09,255.09,4862.18,6,Bareilly,Jaipur,Ecom Express,truck,57,2.9,"Sunder, Raju and Dhawan",B2C,33,electronics
+193,116,5,50,40,18-01-2026,10-02-2026,2639,1989.55,finished goods,delivered,5539.86,293.41,5833.27,23,Guntur,Guwahati,Ecom Express,truck,57,2.9,"Buch, Venkataraman and Sami",B2C,39,electronics
+194,64,5,36,25,22-03-2024,02-04-2024,1968,936.83,raw materials,delivered,4007.5,352.69,4360.19,11,Thiruvananthapuram,Meerut,Ecom Express,truck,57,2.9,Tella and Sons,B2C,8,electronics
+195,2,20,10,26,23-02-2025,12-03-2025,2796,779.84,electronics,delivered,4100.77,352.95,4453.72,17,Lucknow,Varanasi,Navata Road Transport,air,93,2.5,Barman-Khare,B2C,48,electronics
+196,132,27,49,18,05-06-2024,12-06-2024,618,671.21,raw materials,delivered,1798.48,170.65,1969.13,7,Moradabad,Ludhiana,Fedex India,air,215,2.1,Yogi LLC,B2C,44,retail
+197,4,19,6,24,09-09-2025,06-10-2025,2470,474.39,electronics,delivered,4208.3,346.95,4555.25,27,Pune,Rajkot,Associated Road Carriers,truck,204,2.1,Bava PLC,B2C,15,retail
+198,98,11,50,6,06-10-2025,26-10-2025,1539,4526.99,finished goods,delivered,7201.73,772,7973.73,20,Guntur,Pune,Safexpress,air,62,1.4,Devan PLC,B2B,50,electronics
+199,124,5,20,18,27-01-2024,20-02-2024,2219,738.21,perishables,delivered,3062.32,237.62,3299.94,24,Nashik,Ludhiana,Ecom Express,truck,57,2.9,"Sethi, Tella and Chad",B2C,21,agriculture
+200,78,1,16,48,07-10-2023,26-10-2023,2760,2484.05,electronics,delivered,5491.7,526.03,6017.73,19,Patna,Bareilly,BlueDart Logistics,truck,22,4,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+201,77,21,40,25,08-06-2024,17-06-2024,1549,2206.71,machinery,lost,3919.1,518.71,4437.81,9,Guwahati,Meerut,Shreeram Transport,train,353,6,"Dhar, Munshi and Chand",B2B,29,electronics
+202,126,16,45,13,21-02-2024,16-03-2024,1539,1577.77,perishables,delivered,5429.92,797.51,6227.43,24,Warangal,Bhopal,Spoton Logistics,air,305,1.8,Mittal Group,B2B,27,agriculture
+203,47,2,18,27,05-02-2025,20-02-2025,1695,578.3,electronics,lost,3554.78,388.26,3943.04,15,Ludhiana,Amritsar,DTDC Freight,train,124,1.6,Sethi PLC,B2B,18,agriculture
+204,128,9,46,14,23-07-2025,05-08-2025,1995,3990.45,perishables,delivered,6169.43,351.14,6520.57,13,Aurangabad,Indore,TCI Freight,train,367,2.7,Ganesh Inc,B2C,26,electronics
+205,123,26,17,44,20-06-2025,27-06-2025,831,3579.03,machinery,delivered,4927.01,282.79,5209.8,7,Vadodara,Bhavnagar,Blue Star Logistics,truck,127,4.3,Venkatesh Inc,B2C,33,pharma
+206,28,16,45,27,23-11-2024,10-12-2024,1539,193.46,perishables,delivered,4958.6,595.84,5554.44,17,Warangal,Amritsar,Spoton Logistics,air,305,1.8,Choudhary-Pingle,B2C,43,pharma
+207,111,7,42,40,04-12-2024,06-12-2024,381,2820.47,electronics,delivered,3827.61,438.93,4266.54,2,Mysore,Guwahati,Shadowfax Logistics,ship,122,0.1,"Suri, Saraf and Kannan",B2C,44,electronics
+208,115,24,17,15,10-12-2023,01-01-2024,2291,3736.8,electronics,delivered,5596.18,664.64,6260.82,22,Vadodara,Visakhapatnam,Indian Post Logistics,air,483,3.6,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+209,27,19,50,44,20-08-2024,19-09-2024,2610,3455.28,electronics,delayed,4692.5,702.8,5395.3,30,Guntur,Bhavnagar,Associated Road Carriers,truck,204,2.1,"Rastogi, Sahota and Shankar",B2B,46,pharma
+210,124,23,6,9,29-10-2024,05-11-2024,780,2408.2,electronics,delivered,2855.75,366.76,3222.51,7,Pune,Jaipur,Cargo Motors,train,93,2.8,"Sethi, Tella and Chad",B2C,21,agriculture
+211,6,22,29,48,19-04-2025,07-05-2025,2053,1601.36,raw materials,delivered,3693.74,483.95,4177.69,18,Ranchi,Bareilly,Patel Roadways,truck,321,3.5,Krishna-Thaman,B2B,43,electronics
+212,119,15,11,49,15-02-2024,28-02-2024,1539,2584.81,electronics,delivered,4131.38,343.31,4474.69,13,Surat,Moradabad,Om Logistics,ship,50,3.2,Parmer Inc,B2C,1,electronics
+213,116,28,12,13,02-04-2025,23-04-2025,2823,3289.97,electronics,delivered,5392.34,667.24,6059.58,21,Nagpur,Bhopal,DHL Express India,train,477,4.8,"Buch, Venkataraman and Sami",B2C,39,electronics
+214,138,12,46,14,09-12-2025,17-12-2025,1042,2408.2,perishables,delivered,3792.47,491.51,4283.98,8,Aurangabad,Indore,Mahindra Logistics,truck,193,4.4,Kannan-Nagarajan,B2B,31,electronics
+215,64,25,13,31,07-05-2024,12-05-2024,666,1319.14,machinery,delivered,3848.96,395.56,4244.52,5,Bhopal,Gwalior,Air India Cargo,train,360,2.3,Tella and Sons,B2C,8,electronics
+216,67,6,38,8,19-05-2025,30-05-2025,1625,1766.4,finished goods,delivered,3827.85,257.43,4085.28,11,Dehradun,Ahmedabad,XpressBees,truck,297,1.8,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+217,108,9,8,17,26-09-2023,09-10-2023,1450,593.58,machinery,delivered,2890.06,185.36,3075.42,13,Ahmedabad,Vadodara,TCI Freight,train,367,2.7,Mander PLC,B2C,43,pharma
+218,143,11,28,12,04-04-2024,24-04-2024,2193,3181.15,electronics,delivered,5578.56,638.89,6217.45,20,Allahabad,Nagpur,Safexpress,air,62,1.4,"Kulkarni, Chand and Garg",B2B,50,agriculture
+219,125,9,9,13,27-11-2024,04-12-2024,1488,4211.51,finished goods,delayed,5344.68,729.83,6074.51,7,Jaipur,Bhopal,TCI Freight,train,367,2.7,Dua Group,B2C,36,retail
+220,126,11,25,37,03-04-2025,02-05-2025,2270,3268.82,raw materials,delivered,4973.25,493.21,5466.46,29,Meerut,Bhubaneswar,Safexpress,air,62,1.4,Mittal Group,B2B,27,agriculture
+221,118,5,2,50,30-05-2025,08-06-2025,1103,1467.53,machinery,delivered,2803.3,290.87,3094.17,9,Delhi,Guntur,Ecom Express,truck,57,2.9,Sandal-Kumar,B2B,43,electronics
+222,11,29,8,38,21-11-2023,28-11-2023,1539,1346.77,machinery,delivered,3064.75,456.92,3521.67,7,Ahmedabad,Dehradun,UPS India,truck,118,3.6,Shanker-Sampath,B2C,50,pharma
+223,68,23,28,7,19-12-2025,17-01-2026,1539,3759.21,electronics,delivered,5425.48,813.45,6238.93,29,Allahabad,Kolkata,Cargo Motors,train,93,2.8,Comar-Viswanathan,B2C,43,retail
+224,43,9,8,17,26-06-2024,09-07-2024,1059,4055.41,finished goods,delayed,4844.71,412.11,5256.82,13,Ahmedabad,Vadodara,TCI Freight,train,367,2.7,"Mistry, Balay and Dara",B2B,4,agriculture
+225,75,19,14,4,30-03-2024,24-04-2024,1539,2408.2,machinery,delivered,4111,427.04,4538.04,25,Indore,Chennai,Associated Road Carriers,truck,204,2.1,Rastogi-Hora,B2B,23,manufacturing
+226,71,9,33,45,22-06-2024,25-06-2024,590,686.59,electronics,delivered,3190.53,290.85,3481.38,3,Jodhpur,Warangal,TCI Freight,train,367,2.7,"Buch, Menon and Saran",B2B,21,manufacturing
+227,37,18,10,47,17-06-2025,01-07-2025,1519,2408.2,electronics,delivered,5690.94,669.39,6360.33,14,Lucknow,Solapur,Agarwal Packers,air,50,4.4,Bains-Oak,B2B,35,retail
+228,95,30,29,5,10-02-2024,04-03-2024,2795,3975.05,electronics,delivered,6645.74,600.01,7245.75,23,Ranchi,Hyderabad,First Flight Couriers,ship,462,4.7,Batta and Sons,B2B,20,pharma
+229,17,26,38,1,01-03-2026,06-03-2026,581,3657.35,electronics,lost,3939.6,458.63,4398.23,5,Dehradun,Mumbai,Blue Star Logistics,truck,127,4.3,"Kapoor, Kaur and Puri",B2B,35,electronics
+230,145,5,28,14,11-01-2025,30-01-2025,2226,1350,perishables,delayed,5026.66,421.11,5447.77,19,Allahabad,Indore,Ecom Express,truck,57,2.9,Tailor-Dua,B2C,4,electronics
+231,32,11,44,50,15-08-2024,16-08-2024,398,239.26,electronics,delivered,2503.48,334.64,2838.12,1,Bhavnagar,Guntur,Safexpress,air,62,1.4,Nagar-Pal,B2B,38,retail
+232,41,18,1,29,16-02-2025,27-02-2025,1028,4978.51,raw materials,delivered,6085.17,841.06,6926.23,11,Mumbai,Ranchi,Agarwal Packers,air,50,4.4,Kata Group,B2C,28,electronics
+233,79,15,24,17,23-03-2024,29-03-2024,537,1865.5,electronics,delivered,4121.85,274.32,4396.17,6,Rajkot,Vadodara,Om Logistics,ship,50,3.2,Toor-Majumdar,B2B,43,electronics
+234,133,29,6,47,06-12-2025,10-12-2025,589,15.42,raw materials,delivered,2170.93,137.35,2308.28,4,Pune,Solapur,UPS India,truck,118,3.6,Kumer LLC,B2B,48,retail
+235,59,25,45,22,05-02-2024,08-02-2024,693,4940.89,electronics,delayed,4580.63,289.58,4870.21,3,Warangal,Madurai,Air India Cargo,train,360,2.3,Badal-Kaul,B2B,4,electronics
+236,37,5,7,8,23-05-2025,01-06-2025,1483,1844.13,machinery,delivered,3356.6,296.29,3652.89,9,Kolkata,Ahmedabad,Ecom Express,truck,57,2.9,Bains-Oak,B2B,35,retail
+237,106,29,1,41,29-01-2025,17-02-2025,2862,828.94,finished goods,delivered,4082.04,291.07,4373.11,19,Mumbai,Chandigarh,UPS India,truck,118,3.6,"Sarna, Kapur and Solanki",B2C,20,electronics
+238,36,16,7,10,03-03-2025,08-03-2025,704,2951.97,perishables,delivered,3499.26,512.03,4011.29,5,Kolkata,Lucknow,Spoton Logistics,air,305,1.8,Arya-Singhal,B2B,18,agriculture
+239,78,14,6,17,15-05-2024,30-05-2024,2466,3008.99,machinery,delivered,5780.24,453.7,6233.94,15,Pune,Vadodara,Transport Corporation of India,ship,228,1.5,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+240,127,25,33,13,23-03-2024,02-04-2024,1804,1484.75,raw materials,delivered,2822,394.49,3216.49,10,Jodhpur,Bhopal,Air India Cargo,train,360,2.3,Kapoor Ltd,B2B,40,electronics
+241,82,9,32,42,15-08-2023,10-09-2023,2632,364.35,electronics,delayed,5009.59,256.52,5266.11,26,Jabalpur,Mysore,TCI Freight,train,367,2.7,Bhalla Group,B2B,48,electronics
+242,5,5,37,27,14-10-2024,22-10-2024,1696,2736.32,raw materials,delivered,3656.89,355.09,4011.98,8,Bhubaneswar,Amritsar,Ecom Express,truck,57,2.9,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+243,129,27,14,3,04-01-2026,07-01-2026,447,4743.91,electronics,delayed,4224.49,332.25,4556.74,3,Indore,Bangalore,Fedex India,air,215,2.1,Dass PLC,B2B,43,pharma
+244,21,14,26,6,15-12-2023,08-01-2024,2823,2687.46,finished goods,delivered,5642.25,438.67,6080.92,24,Varanasi,Pune,Transport Corporation of India,ship,228,1.5,Anne Inc,B2B,16,electronics
+245,80,28,21,27,21-09-2024,08-10-2024,2602,2408.2,finished goods,delivered,6255.48,738.81,6994.29,17,Coimbatore,Amritsar,DHL Express India,train,477,4.8,Bajwa-Dey,B2C,43,manufacturing
+246,31,1,16,6,05-11-2025,14-11-2025,1979,588.77,finished goods,delayed,3908.33,216.92,4125.25,9,Patna,Pune,BlueDart Logistics,truck,22,4,Mital PLC,B2B,22,manufacturing
+247,43,24,1,12,11-08-2024,03-09-2024,2233,4765.55,finished goods,delayed,5976.69,766.8,6743.49,23,Mumbai,Nagpur,Indian Post Logistics,air,483,3.6,"Mistry, Balay and Dara",B2B,4,agriculture
+248,135,5,50,18,10-02-2025,15-02-2025,683,3859.44,perishables,delayed,3049.51,398.6,3448.11,5,Guntur,Ludhiana,Ecom Express,truck,57,2.9,"Bahl, Chada and Sandal",B2C,6,retail
+249,43,24,37,42,08-03-2024,15-03-2024,1539,2408.2,finished goods,delivered,3431.84,190.62,3622.46,7,Bhubaneswar,Mysore,Indian Post Logistics,air,483,3.6,"Mistry, Balay and Dara",B2B,4,agriculture
+250,12,1,50,7,14-11-2023,29-11-2023,2550,3373.86,finished goods,delivered,4515.26,560.24,5075.5,15,Guntur,Kolkata,BlueDart Logistics,truck,22,4,Puri Ltd,B2B,19,agriculture
+251,142,27,31,24,06-06-2025,13-06-2025,1768,4601.93,finished goods,delivered,4662.77,680.92,5343.69,7,Gwalior,Rajkot,Fedex India,air,215,2.1,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+252,14,12,16,28,11-11-2023,26-11-2023,1510,1363.58,finished goods,delayed,2584.51,225.58,2810.09,15,Patna,Allahabad,Mahindra Logistics,truck,193,4.4,Dhillon-Balan,B2C,33,retail
+253,84,6,34,3,14-11-2025,25-11-2025,1842,2408.2,machinery,delivered,3313.31,259.2,3572.51,11,Raipur,Bangalore,XpressBees,truck,297,1.8,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+254,119,24,1,25,06-09-2025,16-09-2025,1021,1465.06,machinery,lost,4010.6,497.14,4507.74,10,Mumbai,Meerut,Indian Post Logistics,air,483,3.6,Parmer Inc,B2C,1,electronics
+255,7,15,32,13,09-03-2024,06-04-2024,2438,3804.81,machinery,delivered,4965.62,251.45,5217.07,28,Jabalpur,Bhopal,Om Logistics,ship,50,3.2,Narasimhan-Lad,B2C,39,manufacturing
+256,79,7,41,46,07-09-2023,10-09-2023,239,4755.44,electronics,delivered,3072.58,355.59,3428.17,3,Chandigarh,Aurangabad,Shadowfax Logistics,ship,122,0.1,Toor-Majumdar,B2B,43,electronics
+257,24,3,16,28,03-08-2024,26-08-2024,2215,4806.31,finished goods,delayed,7106.55,456.51,7563.06,23,Patna,Allahabad,Gati Express,truck,356,4,Atwal Inc,B2B,9,agriculture
+258,35,26,34,27,07-11-2025,22-11-2025,1725,2297.71,raw materials,delivered,4898.6,529.43,5428.03,15,Raipur,Amritsar,Blue Star Logistics,truck,127,4.3,Setty Inc,B2C,5,electronics
+259,101,21,37,4,20-07-2025,01-08-2025,1981,3315.6,perishables,delivered,4069.37,322.16,4391.53,12,Bhubaneswar,Chennai,Shreeram Transport,train,353,6,Cherian-Borde,B2C,2,retail
+260,40,7,18,15,31-05-2023,03-06-2023,1539,4718.34,finished goods,delivered,3603.45,457.69,4061.14,3,Ludhiana,Visakhapatnam,Shadowfax Logistics,ship,122,0.1,Narula-Chopra,B2B,43,agriculture
+261,79,30,30,21,06-02-2024,20-02-2024,1865,612.48,perishables,delayed,3193.96,405.74,3599.7,14,Howrah,Coimbatore,First Flight Couriers,ship,462,4.7,Toor-Majumdar,B2B,43,electronics
+262,11,14,8,6,10-01-2025,17-01-2025,845,4039.91,perishables,delivered,3956.49,476.64,4433.13,7,Ahmedabad,Pune,Transport Corporation of India,ship,228,1.5,Shanker-Sampath,B2C,50,pharma
+263,67,12,6,47,22-09-2024,03-10-2024,1216,2408.2,electronics,lost,4884.57,268.14,5152.71,11,Pune,Solapur,Mahindra Logistics,truck,193,4.4,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+264,32,1,26,30,11-02-2025,02-03-2025,2477,2408.2,raw materials,delayed,4977.69,478.88,5456.57,19,Varanasi,Howrah,BlueDart Logistics,truck,22,4,Nagar-Pal,B2B,38,retail
+265,150,17,50,15,31-08-2024,03-09-2024,735,998.68,raw materials,delivered,2588.79,307.1,2895.89,3,Guntur,Visakhapatnam,Varuna Group,truck,228,3.6,Naidu-Nagi,B2B,48,agriculture
+266,32,3,5,14,25-01-2024,19-02-2024,2845,2222.72,electronics,delivered,4209.34,591.45,4800.79,25,Hyderabad,Indore,Gati Express,truck,356,4,Nagar-Pal,B2B,38,retail
+267,45,23,11,38,26-09-2024,09-10-2024,1974,4110.21,finished goods,delayed,5121.8,271.19,5392.99,13,Surat,Dehradun,Cargo Motors,train,93,2.8,Sankaran-Shan,B2B,13,electronics
+268,76,5,12,19,10-11-2025,20-11-2025,1346,2235.6,electronics,delayed,3066.18,341.61,3407.79,10,Nagpur,Agra,Ecom Express,truck,57,2.9,Pathak Group,B2B,24,pharma
+269,135,16,36,31,01-01-2024,04-01-2024,1539,447.73,machinery,delayed,2040.6,187.58,2228.18,3,Thiruvananthapuram,Gwalior,Spoton Logistics,air,305,1.8,"Bahl, Chada and Sandal",B2C,6,retail
+270,83,25,2,26,02-01-2025,17-01-2025,1670,2403.63,perishables,delivered,4991.4,421.29,5412.69,15,Delhi,Varanasi,Air India Cargo,train,360,2.3,Baral LLC,B2B,18,pharma
+271,121,23,2,22,01-02-2024,17-02-2024,2645,1102.91,machinery,delivered,5406.87,691.29,6098.16,16,Delhi,Madurai,Cargo Motors,train,93,2.8,"Chana, Bath and Mall",B2B,43,pharma
+272,57,25,11,7,10-01-2024,17-01-2024,1215,3287.75,perishables,lost,3782.19,497.84,4280.03,7,Surat,Kolkata,Air India Cargo,train,360,2.3,"Dhingra, Das and Nath",B2C,14,manufacturing
+273,91,10,12,13,04-01-2025,11-01-2025,1168,2966.67,machinery,lost,4933.26,590.82,5524.08,7,Nagpur,Bhopal,VRL Logistics,air,89,1.9,Rastogi Ltd,B2C,36,manufacturing
+274,57,2,13,33,10-01-2026,01-02-2026,2420,2408.2,machinery,delivered,4438.18,261.97,4700.15,22,Bhopal,Jodhpur,DTDC Freight,train,124,1.6,"Dhingra, Das and Nath",B2C,14,manufacturing
+275,16,2,1,23,18-12-2024,12-01-2025,2715,1015.31,finished goods,delivered,3505.88,426.64,3932.52,25,Mumbai,Kanpur,DTDC Freight,train,124,1.6,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+276,102,7,46,10,13-01-2025,18-01-2025,654,4233.94,perishables,delivered,5291.84,772.9,6064.74,5,Aurangabad,Lucknow,Shadowfax Logistics,ship,122,0.1,"Bose, Sura and Madan",B2C,43,retail
+277,82,12,21,9,23-11-2025,29-11-2025,845,3664.44,machinery,delayed,4100.39,467.14,4567.53,6,Coimbatore,Jaipur,Mahindra Logistics,truck,193,4.4,Bhalla Group,B2B,48,electronics
+278,33,12,40,23,07-01-2026,18-01-2026,1114,3331,raw materials,lost,5092.84,447.35,5540.19,11,Guwahati,Kanpur,Mahindra Logistics,truck,193,4.4,Dhar-Dugar,B2B,5,manufacturing
+279,82,15,45,37,31-05-2025,09-06-2025,1803,4255.28,machinery,delivered,5997.12,640.18,6637.3,9,Warangal,Bhubaneswar,Om Logistics,ship,50,3.2,Bhalla Group,B2B,48,electronics
+280,23,22,32,10,25-11-2023,04-12-2023,1556,3729.26,electronics,delivered,4204.42,623.25,4827.67,9,Jabalpur,Lucknow,Patel Roadways,truck,321,3.5,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+281,13,25,17,14,04-10-2025,11-10-2025,1539,3468.95,electronics,delayed,4088.28,526.17,4614.45,7,Vadodara,Indore,Air India Cargo,train,360,2.3,Borra-Joshi,B2B,30,manufacturing
+282,123,15,27,11,17-09-2025,25-09-2025,1895,2470.48,finished goods,delivered,4198.02,439.12,4637.14,8,Amritsar,Surat,Om Logistics,ship,50,3.2,Venkatesh Inc,B2C,33,pharma
+283,44,25,5,3,05-02-2024,17-02-2024,1407,110.19,finished goods,delayed,2333.51,141.11,2474.62,12,Hyderabad,Bangalore,Air India Cargo,train,360,2.3,Sekhon-Batra,B2C,7,retail
+284,111,11,5,37,04-04-2025,07-04-2025,1539,1696.37,machinery,delayed,4276.18,595.77,4871.95,3,Hyderabad,Bhubaneswar,Safexpress,air,62,1.4,"Suri, Saraf and Kannan",B2C,44,electronics
+285,142,17,28,11,25-12-2023,28-12-2023,419,515.28,perishables,delivered,1606.72,110.86,1717.58,3,Allahabad,Surat,Varuna Group,truck,228,3.6,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+286,93,1,16,7,20-03-2024,21-03-2024,403,1970.58,electronics,delivered,3181.85,315.3,3497.15,1,Patna,Kolkata,BlueDart Logistics,truck,22,4,Choudhry LLC,B2B,24,electronics
+287,75,6,19,44,11-11-2025,01-12-2025,2760,3005.08,electronics,delayed,4709.73,247.61,4957.34,20,Agra,Bhavnagar,XpressBees,truck,297,1.8,Rastogi-Hora,B2B,23,manufacturing
+288,100,12,8,21,08-02-2025,23-02-2025,1828,2360.01,perishables,delayed,5379.6,411.54,5791.14,15,Ahmedabad,Coimbatore,Mahindra Logistics,truck,193,4.4,"Balan, Kakar and Zachariah",B2B,11,retail
+289,69,4,25,24,05-01-2024,09-01-2024,964,2234.42,finished goods,delayed,3046.65,294.02,3340.67,4,Meerut,Rajkot,Delhivery Cargo,truck,312,2.7,Narayanan-Gill,B2C,16,pharma
+290,59,4,45,43,29-05-2023,05-06-2023,596,437.68,electronics,delayed,2055.12,214.03,2269.15,7,Warangal,Tiruchirappalli,Delhivery Cargo,truck,312,2.7,Badal-Kaul,B2B,4,electronics
+291,122,20,34,27,24-05-2024,15-06-2024,2393,3438.47,raw materials,delivered,6474.54,694.53,7169.07,22,Raipur,Amritsar,Navata Road Transport,air,93,2.5,Chahal-Sheth,B2C,43,manufacturing
+292,31,29,46,3,24-11-2025,13-12-2025,2256,2860.39,finished goods,lost,5027.04,538.64,5565.68,19,Aurangabad,Bangalore,UPS India,truck,118,3.6,Mital PLC,B2B,22,manufacturing
+293,52,10,11,15,06-01-2025,12-01-2025,989,2408.2,machinery,delivered,2669.47,397.29,3066.76,6,Surat,Visakhapatnam,VRL Logistics,air,89,1.9,Hari-Mody,B2C,14,agriculture
+294,134,30,21,48,22-09-2023,24-09-2023,474,2408.2,raw materials,delayed,2492.25,262.2,2754.45,2,Coimbatore,Bareilly,First Flight Couriers,ship,462,4.7,Dora-Ganesh,B2B,19,electronics
+295,146,7,45,40,31-08-2025,19-09-2025,2606,2617.58,raw materials,delivered,4942.57,451.97,5394.54,19,Warangal,Guwahati,Shadowfax Logistics,ship,122,0.1,Shukla and Sons,B2B,43,agriculture
+296,99,5,50,7,24-06-2024,05-07-2024,1371,4338.7,machinery,delivered,5966.49,822.12,6788.61,11,Guntur,Kolkata,Ecom Express,truck,57,2.9,"Sahni, Dada and Sheth",B2C,40,retail
+297,10,26,31,3,30-09-2025,06-10-2025,905,1384.32,perishables,delayed,2275.79,252.31,2528.1,6,Gwalior,Bangalore,Blue Star Logistics,truck,127,4.3,Chacko-Bhandari,B2B,44,manufacturing
+298,80,18,16,4,29-06-2023,23-07-2023,1539,4604.97,electronics,delayed,6761.86,351.77,7113.63,24,Patna,Chennai,Agarwal Packers,air,50,4.4,Bajwa-Dey,B2C,43,manufacturing
+299,83,18,45,44,11-06-2025,17-06-2025,602,4862.76,electronics,delivered,3982.87,318.82,4301.69,6,Warangal,Bhavnagar,Agarwal Packers,air,50,4.4,Baral LLC,B2B,18,pharma
+300,133,24,42,6,27-06-2025,03-07-2025,969,2214.17,raw materials,delivered,4665.87,423.27,5089.14,6,Mysore,Pune,Indian Post Logistics,air,483,3.6,Kumer LLC,B2B,48,retail
+301,146,2,11,5,23-01-2024,07-02-2024,1539,3550.75,electronics,delivered,4463.04,571.5,5034.54,15,Surat,Hyderabad,DTDC Freight,train,124,1.6,Shukla and Sons,B2B,43,agriculture
+302,71,24,13,4,06-07-2024,16-07-2024,1221,175.02,electronics,delivered,1690.71,145.46,1836.17,10,Bhopal,Chennai,Indian Post Logistics,air,483,3.6,"Buch, Menon and Saran",B2B,21,manufacturing
+303,46,15,26,42,15-09-2025,21-09-2025,707,3409.06,machinery,delivered,3374.98,333.71,3708.69,6,Varanasi,Mysore,Om Logistics,ship,50,3.2,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+304,73,2,23,24,28-03-2024,31-03-2024,869,4189.89,electronics,delivered,3936.79,523.94,4460.73,3,Kanpur,Rajkot,DTDC Freight,train,124,1.6,Choudhary PLC,B2B,5,electronics
+305,105,2,11,38,27-11-2025,08-12-2025,1077,4286.98,raw materials,delivered,5123.54,603.4,5726.94,11,Surat,Dehradun,DTDC Freight,train,124,1.6,Mander PLC,B2B,13,agriculture
+306,71,28,9,43,09-11-2024,14-11-2024,909,3009.7,electronics,delayed,2753.21,207.15,2960.36,5,Jaipur,Tiruchirappalli,DHL Express India,train,477,4.8,"Buch, Menon and Saran",B2B,21,manufacturing
+307,150,7,23,31,08-10-2023,21-10-2023,1539,1098.86,raw materials,delivered,2790.39,284.8,3075.19,13,Kanpur,Gwalior,Shadowfax Logistics,ship,122,0.1,Naidu-Nagi,B2B,48,agriculture
+308,124,5,43,24,02-02-2026,20-02-2026,2499,3240.24,perishables,delivered,5641.95,450.5,6092.45,18,Tiruchirappalli,Rajkot,Ecom Express,truck,57,2.9,"Sethi, Tella and Chad",B2C,21,agriculture
+309,49,10,41,21,24-07-2025,04-08-2025,1334,2408.2,machinery,delayed,4001.49,557.16,4558.65,11,Chandigarh,Coimbatore,VRL Logistics,air,89,1.9,Shukla Ltd,B2B,4,electronics
+310,128,19,16,4,17-01-2024,01-02-2024,2657,2026.45,electronics,delayed,4437.79,283.99,4721.78,15,Patna,Chennai,Associated Road Carriers,truck,204,2.1,Ganesh Inc,B2C,26,electronics
+311,88,15,27,26,04-08-2025,14-08-2025,1790,3686.29,machinery,delivered,5232.7,782.16,6014.86,10,Amritsar,Varanasi,Om Logistics,ship,50,3.2,"Nori, Tata and Borde",B2C,43,electronics
+312,47,19,31,44,29-11-2025,14-12-2025,1668,2541.5,raw materials,delivered,5218.7,699.64,5918.34,15,Gwalior,Bhavnagar,Associated Road Carriers,truck,204,2.1,Sethi PLC,B2B,18,agriculture
+313,23,15,9,49,09-01-2024,21-01-2024,1259,3628.68,perishables,delivered,4719.12,666.63,5385.75,12,Jaipur,Moradabad,Om Logistics,ship,50,3.2,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+314,119,8,48,20,23-08-2024,03-09-2024,1922,3942.57,electronics,delivered,4837.18,367.9,5205.08,11,Bareilly,Nashik,Rivigo Transport,air,424,2.9,Parmer Inc,B2C,1,electronics
+315,98,20,41,38,12-02-2024,01-03-2024,2576,4722.06,electronics,delivered,5099.87,708.59,5808.46,18,Chandigarh,Dehradun,Navata Road Transport,air,93,2.5,Devan PLC,B2B,50,electronics
+316,37,21,10,9,24-03-2025,07-04-2025,1020,1719.92,finished goods,delayed,4643.94,646.83,5290.77,14,Lucknow,Jaipur,Shreeram Transport,train,353,6,Bains-Oak,B2B,35,retail
+317,116,18,6,33,12-02-2025,19-02-2025,1562,3158.85,finished goods,delayed,3771.09,427.83,4198.92,7,Pune,Jodhpur,Agarwal Packers,air,50,4.4,"Buch, Venkataraman and Sami",B2C,39,electronics
+318,34,28,50,11,22-01-2025,08-02-2025,2560,3824.77,electronics,delivered,5684.33,718.25,6402.58,17,Guntur,Surat,DHL Express India,train,477,4.8,Nagarajan Ltd,B2B,5,manufacturing
+319,83,13,28,32,02-05-2025,09-05-2025,1539,33.3,raw materials,delivered,3267.11,402.07,3669.18,7,Allahabad,Jabalpur,Allcargo Logistics,air,423,1.2,Baral LLC,B2B,18,pharma
+320,99,20,1,42,20-03-2024,28-03-2024,1219,1139.07,finished goods,delivered,4237.2,344.1,4581.3,8,Mumbai,Mysore,Navata Road Transport,air,93,2.5,"Sahni, Dada and Sheth",B2C,40,retail
+321,35,22,3,21,17-09-2023,30-09-2023,1391,2408.2,electronics,delivered,4056.06,415.39,4471.45,13,Bangalore,Coimbatore,Patel Roadways,truck,321,3.5,Setty Inc,B2C,5,electronics
+322,58,9,49,13,27-03-2025,31-03-2025,875,2408.2,finished goods,delayed,5865.98,529.93,6395.91,4,Moradabad,Bhopal,TCI Freight,train,367,2.7,"Srinivasan, Kara and Karpe",B2B,48,pharma
+323,97,17,2,39,21-06-2023,07-07-2023,2266,853.23,machinery,delivered,3655.89,420.62,4076.51,16,Delhi,Shimla,Varuna Group,truck,228,3.6,Prabhu and Sons,B2B,43,manufacturing
+324,30,27,4,40,06-04-2025,09-04-2025,396,3313.23,electronics,delivered,4107.33,213.48,4320.81,3,Chennai,Guwahati,Fedex India,air,215,2.1,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+325,78,27,8,37,19-11-2024,26-11-2024,1235,2377.24,raw materials,delivered,3059.44,365.66,3425.1,7,Ahmedabad,Bhubaneswar,Fedex India,air,215,2.1,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+326,131,8,34,18,27-11-2024,15-12-2024,2750,3032.12,perishables,delivered,4558.97,606.64,5165.61,18,Raipur,Ludhiana,Rivigo Transport,air,424,2.9,Prashad-Devan,B2C,30,agriculture
+327,92,27,7,33,14-05-2023,24-05-2023,1013,3048.92,perishables,delivered,4779.76,636.42,5416.18,10,Kolkata,Jodhpur,Fedex India,air,215,2.1,"Gandhi, Basu and Bhasin",B2B,5,retail
+328,1,1,3,37,19-10-2025,10-11-2025,2233,4552.68,raw materials,delayed,6283.25,616.18,6899.43,22,Bangalore,Bhubaneswar,BlueDart Logistics,truck,22,4,Sheth-Chaudhary,B2C,43,retail
+329,26,17,8,38,08-02-2025,25-02-2025,2940,2475.58,finished goods,delivered,6463.41,827.01,7290.42,17,Ahmedabad,Dehradun,Varuna Group,truck,228,3.6,"Mand, Ramesh and Sharma",B2C,14,electronics
+330,93,21,19,17,05-12-2025,29-12-2025,2101,259.9,electronics,delayed,4343.7,596.89,4940.59,24,Agra,Vadodara,Shreeram Transport,train,353,6,Choudhry LLC,B2B,24,electronics
+331,92,29,8,7,25-07-2025,27-07-2025,387,58.26,electronics,delivered,1184.72,135.91,1320.63,2,Ahmedabad,Kolkata,UPS India,truck,118,3.6,"Gandhi, Basu and Bhasin",B2B,5,retail
+332,70,25,47,6,27-09-2023,11-10-2023,1726,2408.2,electronics,delayed,4376.31,394.21,4770.52,14,Solapur,Pune,Air India Cargo,train,360,2.3,Nazareth-Mall,B2C,9,pharma
+333,27,27,27,43,15-11-2025,19-11-2025,883,574.15,electronics,delivered,3233.9,180.66,3414.56,4,Amritsar,Tiruchirappalli,Fedex India,air,215,2.1,"Rastogi, Sahota and Shankar",B2B,46,pharma
+334,34,15,37,45,06-07-2023,13-07-2023,1994,2408.2,electronics,delivered,3501.82,300.67,3802.49,7,Bhubaneswar,Warangal,Om Logistics,ship,50,3.2,Nagarajan Ltd,B2B,5,manufacturing
+335,135,15,27,30,19-04-2025,22-04-2025,388,2408.2,perishables,delivered,2610.86,133.77,2744.63,3,Amritsar,Howrah,Om Logistics,ship,50,3.2,"Bahl, Chada and Sandal",B2C,6,retail
+336,99,10,34,46,09-11-2024,05-12-2024,2732,485.26,machinery,delayed,4582.51,343.04,4925.55,26,Raipur,Aurangabad,VRL Logistics,air,89,1.9,"Sahni, Dada and Sheth",B2C,40,retail
+337,43,5,40,4,28-02-2025,02-03-2025,1539,3220.56,electronics,delivered,2700.2,364.22,3064.42,2,Guwahati,Chennai,Ecom Express,truck,57,2.9,"Mistry, Balay and Dara",B2B,4,agriculture
+338,61,6,16,23,12-06-2023,25-06-2023,1339,261.25,electronics,delivered,2258.59,258.23,2516.82,13,Patna,Kanpur,XpressBees,truck,297,1.8,Reddy Inc,B2B,4,electronics
+339,5,7,37,29,31-07-2025,06-08-2025,560,4284.38,electronics,delivered,4207.86,260.34,4468.2,6,Bhubaneswar,Ranchi,Shadowfax Logistics,ship,122,0.1,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+340,131,14,3,37,25-11-2024,19-12-2024,2449,10.85,electronics,lost,2691.86,297.24,2989.1,24,Bangalore,Bhubaneswar,Transport Corporation of India,ship,228,1.5,Prashad-Devan,B2C,30,agriculture
+341,71,15,22,25,23-08-2023,26-08-2023,422,4084.78,perishables,delayed,4990.78,415.22,5406,3,Madurai,Meerut,Om Logistics,ship,50,3.2,"Buch, Menon and Saran",B2B,21,manufacturing
+342,141,24,29,8,14-11-2025,19-11-2025,599,2408.2,electronics,delivered,3433.07,288.84,3721.91,5,Ranchi,Ahmedabad,Indian Post Logistics,air,483,3.6,"Rama, Chokshi and Choudhary",B2C,26,retail
+343,51,13,11,33,09-05-2025,14-05-2025,1539,4110.97,raw materials,lost,5031.76,457.49,5489.25,5,Surat,Jodhpur,Allcargo Logistics,air,423,1.2,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+344,12,8,26,14,30-12-2025,27-01-2026,2072,4124.53,electronics,delivered,4696.31,393.52,5089.83,28,Varanasi,Indore,Rivigo Transport,air,424,2.9,Puri Ltd,B2B,19,agriculture
+345,142,28,43,38,06-04-2025,22-04-2025,2265,681.83,machinery,delivered,3899.99,401.84,4301.83,16,Tiruchirappalli,Dehradun,DHL Express India,train,477,4.8,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+346,130,25,33,12,12-11-2023,07-12-2023,2569,876.51,electronics,delivered,5031.57,303.68,5335.25,25,Jodhpur,Nagpur,Air India Cargo,train,360,2.3,Om PLC,B2B,28,electronics
+347,35,9,45,50,18-09-2023,02-10-2023,1216,2408.2,electronics,delivered,4569.4,671.93,5241.33,14,Warangal,Guntur,TCI Freight,train,367,2.7,Setty Inc,B2C,5,electronics
+348,52,14,45,49,10-12-2024,31-12-2024,2298,1501.58,electronics,delayed,4842.93,658.98,5501.91,21,Warangal,Moradabad,Transport Corporation of India,ship,228,1.5,Hari-Mody,B2C,14,agriculture
+349,129,21,19,45,16-05-2025,25-05-2025,1614,4606.75,raw materials,delayed,4426.25,535.75,4962,9,Agra,Warangal,Shreeram Transport,train,353,6,Dass PLC,B2B,43,pharma
+350,109,1,23,37,01-05-2025,25-05-2025,2167,2918.2,machinery,delivered,6049.38,732.05,6781.43,24,Kanpur,Bhubaneswar,BlueDart Logistics,truck,22,4,Borah-Desai,B2B,50,pharma
+351,74,17,2,26,28-10-2024,01-11-2024,795,274.79,finished goods,delayed,1414.91,108.52,1523.43,4,Delhi,Varanasi,Varuna Group,truck,228,3.6,Kashyap-Sarna,B2B,33,pharma
+352,27,15,4,46,01-03-2025,15-03-2025,1408,1027.96,machinery,delivered,3493.31,299.96,3793.27,14,Chennai,Aurangabad,Om Logistics,ship,50,3.2,"Rastogi, Sahota and Shankar",B2B,46,pharma
+353,81,4,16,34,31-05-2025,13-06-2025,1378,3467.75,raw materials,delayed,3453.72,304.47,3758.19,13,Patna,Raipur,Delhivery Cargo,truck,312,2.7,Mani LLC,B2B,17,manufacturing
+354,95,13,17,13,14-01-2026,05-02-2026,1539,4345.56,finished goods,delivered,7016.69,661.72,7678.41,22,Vadodara,Bhopal,Allcargo Logistics,air,423,1.2,Batta and Sons,B2B,20,pharma
+355,97,3,29,12,05-08-2025,23-08-2025,2996,381.6,electronics,delivered,5493.79,678.53,6172.32,18,Ranchi,Nagpur,Gati Express,truck,356,4,Prabhu and Sons,B2B,43,manufacturing
+356,40,3,36,17,04-06-2025,10-06-2025,732,813.03,finished goods,lost,3607.15,182.39,3789.54,6,Thiruvananthapuram,Vadodara,Gati Express,truck,356,4,Narula-Chopra,B2B,43,agriculture
+357,126,23,21,40,11-06-2024,13-06-2024,408,3870.57,raw materials,delayed,4325.1,580.92,4906.02,2,Coimbatore,Guwahati,Cargo Motors,train,93,2.8,Mittal Group,B2B,27,agriculture
+358,107,26,46,21,19-07-2023,08-08-2023,1539,1107.61,raw materials,delivered,3395.08,192.9,3587.98,20,Aurangabad,Coimbatore,Blue Star Logistics,truck,127,4.3,Ganesan-Rao,B2B,2,retail
+359,144,1,15,14,20-10-2023,19-11-2023,2917,1666.1,raw materials,delivered,4568.64,328.23,4896.87,30,Visakhapatnam,Indore,BlueDart Logistics,truck,22,4,Chhabra and Sons,B2B,12,electronics
+360,83,25,23,30,23-05-2024,30-05-2024,1184,4523.44,raw materials,delivered,5243.17,587.83,5831,7,Kanpur,Howrah,Air India Cargo,train,360,2.3,Baral LLC,B2B,18,pharma
+361,131,29,17,36,12-10-2023,27-10-2023,1358,133.28,electronics,delivered,2945.21,374.19,3319.4,15,Vadodara,Thiruvananthapuram,UPS India,truck,118,3.6,Prashad-Devan,B2C,30,agriculture
+362,137,1,19,43,29-11-2023,06-12-2023,1539,1608.36,electronics,delivered,2300.44,137.1,2437.54,7,Agra,Tiruchirappalli,BlueDart Logistics,truck,22,4,"Pandya, Shan and Apte",B2B,2,manufacturing
+363,112,5,43,41,26-06-2024,11-07-2024,1073,4326.1,finished goods,delivered,4581.97,276.72,4858.69,15,Tiruchirappalli,Chandigarh,Ecom Express,truck,57,2.9,Iyengar-Arya,B2C,2,manufacturing
+364,143,5,30,47,01-03-2024,12-03-2024,1558,199.05,machinery,delayed,2029.05,137.57,2166.62,11,Howrah,Solapur,Ecom Express,truck,57,2.9,"Kulkarni, Chand and Garg",B2B,50,agriculture
+365,100,8,15,18,28-02-2025,07-03-2025,1869,1946.28,machinery,delivered,4543.88,423.96,4967.84,7,Visakhapatnam,Ludhiana,Rivigo Transport,air,424,2.9,"Balan, Kakar and Zachariah",B2B,11,retail
+366,92,7,42,48,22-10-2025,08-11-2025,2732,325.56,perishables,delayed,4713.26,257.12,4970.38,17,Mysore,Bareilly,Shadowfax Logistics,ship,122,0.1,"Gandhi, Basu and Bhasin",B2B,5,retail
+367,8,15,44,20,10-09-2024,07-10-2024,2684,441.66,finished goods,delivered,4781.22,448.32,5229.54,27,Bhavnagar,Nashik,Om Logistics,ship,50,3.2,"Agate, Kar and Patil",B2C,25,electronics
+368,77,24,15,9,16-04-2025,25-04-2025,1801,3985.88,raw materials,delivered,6057.41,481.55,6538.96,9,Visakhapatnam,Jaipur,Indian Post Logistics,air,483,3.6,"Dhar, Munshi and Chand",B2B,29,electronics
+369,22,20,36,10,18-04-2024,25-04-2024,704,218.45,finished goods,delayed,2604.22,232.84,2837.06,7,Thiruvananthapuram,Lucknow,Navata Road Transport,air,93,2.5,"Bora, Nair and Guha",B2B,6,agriculture
+370,42,12,48,47,17-04-2025,26-04-2025,1608,2408.2,finished goods,delivered,4583.76,619.48,5203.24,9,Bareilly,Solapur,Mahindra Logistics,truck,193,4.4,Mann PLC,B2C,47,manufacturing
+371,119,5,17,13,09-06-2024,16-06-2024,1539,914.98,perishables,delivered,3491.84,472.18,3964.02,7,Vadodara,Bhopal,Ecom Express,truck,57,2.9,Parmer Inc,B2C,1,electronics
+372,33,16,5,18,30-07-2025,04-08-2025,602,995.11,raw materials,delivered,2930.64,425.39,3356.03,5,Hyderabad,Ludhiana,Spoton Logistics,air,305,1.8,Dhar-Dugar,B2B,5,manufacturing
+373,150,10,40,5,29-06-2025,04-07-2025,1539,2408.2,machinery,delivered,3218.09,359.25,3577.34,5,Guwahati,Hyderabad,VRL Logistics,air,89,1.9,Naidu-Nagi,B2B,48,agriculture
+374,71,24,24,21,20-12-2023,02-01-2024,1954,851.51,finished goods,delivered,3271.99,420.67,3692.66,13,Rajkot,Coimbatore,Indian Post Logistics,air,483,3.6,"Buch, Menon and Saran",B2B,21,manufacturing
+375,45,6,47,22,26-04-2024,14-05-2024,2165,2319.61,perishables,delayed,4288.66,345.44,4634.1,18,Solapur,Madurai,XpressBees,truck,297,1.8,Sankaran-Shan,B2B,13,electronics
+376,5,2,9,36,21-02-2024,29-02-2024,1004,1323.54,machinery,delivered,4180.81,241.01,4421.82,8,Jaipur,Thiruvananthapuram,DTDC Freight,train,124,1.6,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+377,121,10,26,39,18-12-2025,02-01-2026,1071,4532.45,perishables,delivered,5002.01,521.94,5523.95,15,Varanasi,Shimla,VRL Logistics,air,89,1.9,"Chana, Bath and Mall",B2B,43,pharma
+378,129,1,15,39,05-07-2025,17-07-2025,1391,678.07,finished goods,delayed,3204.64,189.25,3393.89,12,Visakhapatnam,Shimla,BlueDart Logistics,truck,22,4,Dass PLC,B2B,43,pharma
+379,145,10,40,45,07-02-2026,14-02-2026,879,3788.46,electronics,lost,3448.36,227.32,3675.68,7,Guwahati,Warangal,VRL Logistics,air,89,1.9,Tailor-Dua,B2C,4,electronics
+380,11,14,23,3,19-11-2024,29-11-2024,1096,3809.75,machinery,delayed,3861.05,295.12,4156.17,10,Kanpur,Bangalore,Transport Corporation of India,ship,228,1.5,Shanker-Sampath,B2C,50,pharma
+381,27,18,24,26,17-06-2025,12-07-2025,2123,4590.33,electronics,delivered,6697.44,361.6,7059.04,25,Rajkot,Varanasi,Agarwal Packers,air,50,4.4,"Rastogi, Sahota and Shankar",B2B,46,pharma
+382,133,17,35,38,11-09-2025,14-09-2025,912,1889.53,electronics,lost,3120.66,339.43,3460.09,3,Kochi,Dehradun,Varuna Group,truck,228,3.6,Kumer LLC,B2B,48,retail
+383,2,9,15,35,01-06-2025,15-06-2025,1862,1770.96,electronics,delivered,5044.38,497.81,5542.19,14,Visakhapatnam,Kochi,TCI Freight,train,367,2.7,Barman-Khare,B2C,48,electronics
+384,31,15,15,5,19-04-2025,15-05-2025,2307,2408.2,electronics,delayed,4484.87,308.07,4792.94,26,Visakhapatnam,Hyderabad,Om Logistics,ship,50,3.2,Mital PLC,B2B,22,manufacturing
+385,106,2,22,48,29-11-2024,03-12-2024,664,2412.77,finished goods,delivered,3434.62,244.1,3678.72,4,Madurai,Bareilly,DTDC Freight,train,124,1.6,"Sarna, Kapur and Solanki",B2C,20,electronics
+386,15,11,9,38,22-12-2023,10-01-2024,2626,814.03,perishables,delayed,4581.67,247.04,4828.71,19,Jaipur,Dehradun,Safexpress,air,62,1.4,Date PLC,B2B,41,pharma
+387,22,14,12,35,17-09-2024,28-09-2024,1860,3000.79,electronics,delivered,4897.41,253.99,5151.4,11,Nagpur,Kochi,Transport Corporation of India,ship,228,1.5,"Bora, Nair and Guha",B2B,6,agriculture
+388,47,17,31,32,13-02-2024,20-02-2024,898,2408.2,finished goods,delayed,2797.63,179.81,2977.44,7,Gwalior,Jabalpur,Varuna Group,truck,228,3.6,Sethi PLC,B2B,18,agriculture
+389,28,2,44,22,07-02-2026,26-02-2026,2057,2986.7,finished goods,delivered,3811.06,334.69,4145.75,19,Bhavnagar,Madurai,DTDC Freight,train,124,1.6,Choudhary-Pingle,B2C,43,pharma
+390,137,8,33,45,19-02-2026,26-02-2026,1919,4134.31,electronics,delivered,5616.13,380.45,5996.58,7,Jodhpur,Warangal,Rivigo Transport,air,424,2.9,"Pandya, Shan and Apte",B2B,2,manufacturing
+391,134,27,43,9,30-11-2025,28-12-2025,2671,2701.04,perishables,delayed,3990.32,573.7,4564.02,28,Tiruchirappalli,Jaipur,Fedex India,air,215,2.1,Dora-Ganesh,B2B,19,electronics
+392,90,7,3,46,11-02-2026,10-03-2026,2370,2150.49,electronics,delivered,5817.3,571.33,6388.63,27,Bangalore,Aurangabad,Shadowfax Logistics,ship,122,0.1,Dalal PLC,B2C,43,agriculture
+393,105,17,17,32,22-06-2023,07-07-2023,1152,4551.33,finished goods,delivered,3906.81,429.08,4335.89,15,Vadodara,Jabalpur,Varuna Group,truck,228,3.6,Mander PLC,B2B,13,agriculture
+394,53,21,46,49,29-06-2025,02-07-2025,229,2894.16,electronics,delivered,2424.85,122.99,2547.84,3,Aurangabad,Moradabad,Shreeram Transport,train,353,6,Patla and Sons,B2B,11,agriculture
+395,145,24,7,11,23-11-2024,06-12-2024,1945,3261.36,machinery,delivered,4320.76,585.45,4906.21,13,Kolkata,Surat,Indian Post Logistics,air,483,3.6,Tailor-Dua,B2C,4,electronics
+396,144,15,44,26,18-01-2024,30-01-2024,1539,2072.01,perishables,delivered,4322.68,424.69,4747.37,12,Bhavnagar,Varanasi,Om Logistics,ship,50,3.2,Chhabra and Sons,B2B,12,electronics
+397,115,11,37,23,14-12-2023,24-12-2023,1539,3681.55,raw materials,delivered,5942.27,688.88,6631.15,10,Bhubaneswar,Kanpur,Safexpress,air,62,1.4,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+398,42,25,33,26,25-08-2025,01-09-2025,1586,4006.26,raw materials,delayed,5306.99,628.65,5935.64,7,Jodhpur,Varanasi,Air India Cargo,train,360,2.3,Mann PLC,B2C,47,manufacturing
+399,95,6,6,11,11-03-2026,02-04-2026,2131,4630.05,machinery,delivered,5608.27,316.35,5924.62,22,Pune,Surat,XpressBees,truck,297,1.8,Batta and Sons,B2B,20,pharma
+400,45,5,47,25,05-06-2024,12-06-2024,1841,3073.69,electronics,delivered,4812.16,583.04,5395.2,7,Solapur,Meerut,Ecom Express,truck,57,2.9,Sankaran-Shan,B2B,13,electronics
+401,44,3,13,44,07-08-2025,29-08-2025,2322,1437.17,perishables,delivered,3160.21,347.47,3507.68,22,Bhopal,Bhavnagar,Gati Express,truck,356,4,Sekhon-Batra,B2C,7,retail
+402,104,13,42,1,23-01-2025,29-01-2025,844,443.35,machinery,delivered,2086.72,187.69,2274.41,6,Mysore,Mumbai,Allcargo Logistics,air,423,1.2,Varkey-Khanna,B2C,43,agriculture
+403,150,23,48,46,25-07-2025,28-07-2025,481,4596.7,perishables,lost,4557.13,558.77,5115.9,3,Bareilly,Aurangabad,Cargo Motors,train,93,2.8,Naidu-Nagi,B2B,48,agriculture
+404,67,12,18,15,19-01-2025,03-02-2025,2683,2408.2,electronics,delivered,6191.13,559.65,6750.78,15,Ludhiana,Visakhapatnam,Mahindra Logistics,truck,193,4.4,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+405,66,17,7,37,23-12-2023,26-12-2023,1539,2408.2,electronics,lost,3007.12,185.54,3192.66,3,Kolkata,Bhubaneswar,Varuna Group,truck,228,3.6,Bhatti-Mukherjee,B2B,40,manufacturing
+406,118,2,25,38,12-04-2025,11-05-2025,2180,3852.14,electronics,delivered,6063.75,886.06,6949.81,29,Meerut,Dehradun,DTDC Freight,train,124,1.6,Sandal-Kumar,B2B,43,electronics
+407,81,27,17,5,09-08-2025,19-08-2025,1767,3171.97,perishables,delivered,5985.08,704.39,6689.47,10,Vadodara,Hyderabad,Fedex India,air,215,2.1,Mani LLC,B2B,17,manufacturing
+408,20,12,35,1,21-11-2023,03-12-2023,1278,1248.81,electronics,delivered,2379.33,279.26,2658.59,12,Kochi,Mumbai,Mahindra Logistics,truck,193,4.4,Bail Group,B2C,20,retail
+409,128,13,23,14,09-02-2024,01-03-2024,2549,1352.69,finished goods,delayed,5583.34,660.57,6243.91,21,Kanpur,Indore,Allcargo Logistics,air,423,1.2,Ganesh Inc,B2C,26,electronics
+410,40,7,16,18,10-12-2024,22-12-2024,1046,1153.75,raw materials,delayed,4001.03,534.67,4535.7,12,Patna,Ludhiana,Shadowfax Logistics,ship,122,0.1,Narula-Chopra,B2B,43,agriculture
+411,124,24,6,45,07-09-2025,23-09-2025,2917,2468.4,electronics,delivered,4084.36,554.28,4638.64,16,Pune,Warangal,Indian Post Logistics,air,483,3.6,"Sethi, Tella and Chad",B2C,21,agriculture
+412,102,15,32,38,19-09-2023,30-09-2023,1325,2459.12,machinery,delivered,5250.55,743.48,5994.03,11,Jabalpur,Dehradun,Om Logistics,ship,50,3.2,"Bose, Sura and Madan",B2C,43,retail
+413,45,30,4,35,27-03-2024,09-04-2024,1933,2396.82,raw materials,delayed,4596.73,460.81,5057.54,13,Chennai,Kochi,First Flight Couriers,ship,462,4.7,Sankaran-Shan,B2B,13,electronics
+414,84,24,34,30,25-05-2024,02-06-2024,1492,3449.16,machinery,delayed,3447.73,245.05,3692.78,8,Raipur,Howrah,Indian Post Logistics,air,483,3.6,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+415,94,12,17,12,26-06-2023,21-07-2023,2446,1321.62,electronics,delivered,3791.13,552.95,4344.08,25,Vadodara,Nagpur,Mahindra Logistics,truck,193,4.4,Wali-Anand,B2B,28,electronics
+416,148,15,14,28,02-05-2023,11-05-2023,1724,1831.74,raw materials,delayed,3796.55,360.95,4157.5,9,Indore,Allahabad,Om Logistics,ship,50,3.2,Rastogi LLC,B2C,49,agriculture
+417,122,1,18,16,21-03-2026,09-04-2026,2474,2166.77,finished goods,delivered,4514.79,291.58,4806.37,19,Ludhiana,Patna,BlueDart Logistics,truck,22,4,Chahal-Sheth,B2C,43,manufacturing
+418,65,4,32,9,29-10-2024,22-11-2024,2783,2589.86,electronics,delivered,5822.73,748.41,6571.14,24,Jabalpur,Jaipur,Delhivery Cargo,truck,312,2.7,Mohan-Rama,B2B,38,electronics
+419,116,22,45,11,14-12-2023,15-12-2023,445,1085.18,perishables,delivered,2034.31,272.39,2306.7,1,Warangal,Surat,Patel Roadways,truck,321,3.5,"Buch, Venkataraman and Sami",B2C,39,electronics
+420,90,13,24,37,07-03-2025,25-03-2025,2483,4659.9,machinery,delivered,5460.64,283.86,5744.5,18,Rajkot,Bhubaneswar,Allcargo Logistics,air,423,1.2,Dalal PLC,B2C,43,agriculture
+421,115,6,42,43,02-06-2024,02-07-2024,2405,880.95,electronics,delivered,4815.25,411.76,5227.01,30,Mysore,Tiruchirappalli,XpressBees,truck,297,1.8,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+422,108,26,19,31,19-01-2026,13-02-2026,2787,4783.41,electronics,delivered,7291.95,831.71,8123.66,25,Agra,Gwalior,Blue Star Logistics,truck,127,4.3,Mander PLC,B2C,43,pharma
+423,70,29,11,23,04-12-2023,17-12-2023,1134,1574.28,perishables,delayed,3826.87,463.22,4290.09,13,Surat,Kanpur,UPS India,truck,118,3.6,Nazareth-Mall,B2C,9,pharma
+424,65,6,38,34,21-02-2025,15-03-2025,1539,2075.81,finished goods,delivered,3632.82,190.03,3822.85,22,Dehradun,Raipur,XpressBees,truck,297,1.8,Mohan-Rama,B2B,38,electronics
+425,102,6,26,7,19-05-2023,22-05-2023,591,328.32,raw materials,delivered,3333.69,349.52,3683.21,3,Varanasi,Kolkata,XpressBees,truck,297,1.8,"Bose, Sura and Madan",B2C,43,retail
+426,73,29,40,10,29-09-2025,03-10-2025,545,3277.62,finished goods,delivered,4788.49,387.57,5176.06,4,Guwahati,Lucknow,UPS India,truck,118,3.6,Choudhary PLC,B2B,5,electronics
+427,120,18,34,11,02-02-2025,04-02-2025,317,185.42,machinery,delivered,1738.41,246.03,1984.44,2,Raipur,Surat,Agarwal Packers,air,50,4.4,Bhakta-Badami,B2B,24,agriculture
+428,135,20,9,46,02-02-2024,01-03-2024,2408,893.41,perishables,delivered,4367.07,493.94,4861.01,28,Jaipur,Aurangabad,Navata Road Transport,air,93,2.5,"Bahl, Chada and Sandal",B2C,6,retail
+429,3,1,35,15,21-02-2026,26-02-2026,566,2214.88,machinery,delayed,2974.7,226.02,3200.72,5,Kochi,Visakhapatnam,BlueDart Logistics,truck,22,4,"Naidu, Dani and Varty",B2C,43,agriculture
+430,123,20,49,9,28-01-2024,11-02-2024,1608,1440.94,raw materials,delayed,3844.62,456.65,4301.27,14,Moradabad,Jaipur,Navata Road Transport,air,93,2.5,Venkatesh Inc,B2C,33,pharma
+431,144,28,28,19,12-10-2025,09-11-2025,2645,1163.76,electronics,delivered,3215.92,280.96,3496.88,28,Allahabad,Agra,DHL Express India,train,477,4.8,Chhabra and Sons,B2B,12,electronics
+432,62,18,11,47,12-02-2026,12-03-2026,2845,1954.72,perishables,delivered,4699.26,358.54,5057.8,28,Surat,Solapur,Agarwal Packers,air,50,4.4,"Kara, Kunda and Kamdar",B2B,12,manufacturing
+433,29,30,48,35,17-12-2025,28-12-2025,1301,2070.39,machinery,delivered,4709.7,321.39,5031.09,11,Bareilly,Kochi,First Flight Couriers,ship,462,4.7,Chowdhury-Pau,B2C,34,agriculture
+434,48,7,18,46,03-06-2025,18-06-2025,2750,2465.06,perishables,delivered,4734.14,308.74,5042.88,15,Ludhiana,Aurangabad,Shadowfax Logistics,ship,122,0.1,"Nair, Deol and Ghose",B2B,5,agriculture
+435,56,22,9,47,16-06-2025,30-06-2025,1995,3638.26,electronics,delivered,4497.16,292.62,4789.78,14,Jaipur,Solapur,Patel Roadways,truck,321,3.5,Dayal-Patel,B2C,43,retail
+436,15,18,32,24,10-02-2026,01-03-2026,2099,3487.7,electronics,delivered,4002.39,232.23,4234.62,19,Jabalpur,Rajkot,Agarwal Packers,air,50,4.4,Date PLC,B2B,41,pharma
+437,32,16,35,31,12-11-2023,15-11-2023,943,969.04,electronics,delayed,3842.77,506.19,4348.96,3,Kochi,Gwalior,Spoton Logistics,air,305,1.8,Nagar-Pal,B2B,38,retail
+438,54,15,29,16,15-03-2025,18-03-2025,337,1003.91,electronics,delivered,3109.86,184.71,3294.57,3,Ranchi,Patna,Om Logistics,ship,50,3.2,"Pathak, Pall and Manne",B2B,25,pharma
+439,32,17,20,22,11-03-2024,18-03-2024,849,3149.53,electronics,delivered,2859.43,411.02,3270.45,7,Nashik,Madurai,Varuna Group,truck,228,3.6,Nagar-Pal,B2B,38,retail
+440,61,28,20,13,23-02-2025,03-03-2025,1539,4438.72,perishables,delivered,6219.3,446.41,6665.71,8,Nashik,Bhopal,DHL Express India,train,477,4.8,Reddy Inc,B2B,4,electronics
+441,149,15,11,19,27-03-2024,12-04-2024,2594,607.05,electronics,delivered,4851.58,246.91,5098.49,16,Surat,Agra,Om Logistics,ship,50,3.2,Bhatia-Sami,B2C,36,agriculture
+442,16,23,24,6,06-05-2024,13-05-2024,1218,2408.2,finished goods,delayed,2101.36,235.07,2336.43,7,Rajkot,Pune,Cargo Motors,train,93,2.8,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+443,113,13,35,7,01-05-2025,06-05-2025,715,2444.34,raw materials,delayed,3086.02,326.61,3412.63,5,Kochi,Kolkata,Allcargo Logistics,air,423,1.2,"Grover, Dora and Chakraborty",B2C,12,electronics
+444,76,5,25,23,13-11-2024,20-11-2024,751,1260.97,finished goods,delivered,1830.01,220.81,2050.82,7,Meerut,Kanpur,Ecom Express,truck,57,2.9,Pathak Group,B2B,24,pharma
+445,42,5,12,36,27-08-2024,11-09-2024,1624,1625.17,machinery,delivered,3782.77,517.36,4300.13,15,Nagpur,Thiruvananthapuram,Ecom Express,truck,57,2.9,Mann PLC,B2C,47,manufacturing
+446,98,12,29,19,03-08-2023,18-08-2023,1278,2712.61,electronics,delivered,4013.9,512.14,4526.04,15,Ranchi,Agra,Mahindra Logistics,truck,193,4.4,Devan PLC,B2B,50,electronics
+447,49,5,24,41,24-08-2023,06-09-2023,1178,1610.26,machinery,delivered,2405.88,352.98,2758.86,13,Rajkot,Chandigarh,Ecom Express,truck,57,2.9,Shukla Ltd,B2B,4,electronics
+448,12,9,40,19,03-11-2023,11-11-2023,1521,2054.92,finished goods,delayed,3549.32,211.63,3760.95,8,Guwahati,Agra,TCI Freight,train,367,2.7,Puri Ltd,B2B,19,agriculture
+449,126,17,3,14,06-04-2025,12-04-2025,638,2432,raw materials,delivered,2473.28,264.89,2738.17,6,Bangalore,Indore,Varuna Group,truck,228,3.6,Mittal Group,B2B,27,agriculture
+450,120,4,15,40,28-05-2023,29-05-2023,1539,75.3,perishables,delivered,3232.24,373.57,3605.81,1,Visakhapatnam,Guwahati,Delhivery Cargo,truck,312,2.7,Bhakta-Badami,B2B,24,agriculture
+451,11,5,48,27,11-02-2026,26-02-2026,1711,3973.31,perishables,delivered,4001.21,446.91,4448.12,15,Bareilly,Amritsar,Ecom Express,truck,57,2.9,Shanker-Sampath,B2C,50,pharma
+452,135,16,14,35,10-06-2025,14-06-2025,597,515.11,machinery,delivered,1812.7,160.48,1973.18,4,Indore,Kochi,Spoton Logistics,air,305,1.8,"Bahl, Chada and Sandal",B2C,6,retail
+453,118,28,12,37,27-03-2024,22-04-2024,2486,2081.77,raw materials,delivered,3793.47,431.93,4225.4,26,Nagpur,Bhubaneswar,DHL Express India,train,477,4.8,Sandal-Kumar,B2B,43,electronics
+454,91,21,12,37,10-07-2023,24-07-2023,1844,2528.42,machinery,delivered,4883.24,504.88,5388.12,14,Nagpur,Bhubaneswar,Shreeram Transport,train,353,6,Rastogi Ltd,B2C,36,manufacturing
+455,97,17,24,28,31-05-2023,21-06-2023,2793,2408.2,perishables,lost,5628.38,623.86,6252.24,21,Rajkot,Allahabad,Varuna Group,truck,228,3.6,Prabhu and Sons,B2B,43,manufacturing
+456,133,9,29,30,19-11-2024,26-11-2024,1539,10.98,perishables,delivered,2052.95,161.05,2214,7,Ranchi,Howrah,TCI Freight,train,367,2.7,Kumer LLC,B2B,48,retail
+457,142,10,20,15,06-08-2025,17-08-2025,1079,4280.04,raw materials,delivered,3557.47,470.28,4027.75,11,Nashik,Visakhapatnam,VRL Logistics,air,89,1.9,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+458,66,20,30,23,14-02-2024,18-02-2024,839,700.66,raw materials,delivered,2439.24,263.96,2703.2,4,Howrah,Kanpur,Navata Road Transport,air,93,2.5,Bhatti-Mukherjee,B2B,40,manufacturing
+459,125,7,26,38,30-10-2023,08-11-2023,1539,3673.99,machinery,delivered,5017.95,648.77,5666.72,9,Varanasi,Dehradun,Shadowfax Logistics,ship,122,0.1,Dua Group,B2C,36,retail
+460,90,28,20,3,16-12-2024,10-01-2025,2560,2408.2,electronics,lost,5455.26,775.67,6230.93,25,Nashik,Bangalore,DHL Express India,train,477,4.8,Dalal PLC,B2C,43,agriculture
+461,14,20,8,16,22-03-2026,18-04-2026,2873,4248.9,machinery,delivered,7244.48,821.44,8065.92,27,Ahmedabad,Patna,Navata Road Transport,air,93,2.5,Dhillon-Balan,B2C,33,retail
+462,101,29,21,36,06-03-2026,22-03-2026,2513,756.4,machinery,delivered,4144.6,298.74,4443.34,16,Coimbatore,Thiruvananthapuram,UPS India,truck,118,3.6,Cherian-Borde,B2C,2,retail
+463,22,15,33,6,01-07-2025,13-07-2025,1109,2165.36,electronics,delayed,4435.8,287.45,4723.25,12,Jodhpur,Pune,Om Logistics,ship,50,3.2,"Bora, Nair and Guha",B2B,6,agriculture
+464,35,15,4,37,12-06-2024,21-06-2024,1835,1320.16,machinery,delivered,3624.4,338.7,3963.1,9,Chennai,Bhubaneswar,Om Logistics,ship,50,3.2,Setty Inc,B2C,5,electronics
+465,63,5,32,26,18-05-2025,09-06-2025,2871,2860.94,perishables,delayed,5630.19,842.88,6473.07,22,Jabalpur,Varanasi,Ecom Express,truck,57,2.9,"Halder, Dasgupta and Konda",B2B,44,retail
+466,49,21,28,21,30-04-2024,26-05-2024,2559,457.08,perishables,delivered,4455.11,411.45,4866.56,26,Allahabad,Coimbatore,Shreeram Transport,train,353,6,Shukla Ltd,B2B,4,electronics
+467,38,29,42,2,06-11-2025,20-11-2025,1448,854.58,raw materials,delayed,2959.98,391.19,3351.17,14,Mysore,Delhi,UPS India,truck,118,3.6,Manne-Bahri,B2C,16,agriculture
+468,63,10,15,13,02-02-2026,09-02-2026,1731,788.4,perishables,delivered,4100.22,240.2,4340.42,7,Visakhapatnam,Bhopal,VRL Logistics,air,89,1.9,"Halder, Dasgupta and Konda",B2B,44,retail
+469,55,14,22,46,06-10-2025,13-10-2025,655,1532.54,machinery,delivered,2968.25,246.92,3215.17,7,Madurai,Aurangabad,Transport Corporation of India,ship,228,1.5,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+470,97,3,49,17,10-11-2025,25-11-2025,2447,2420.3,perishables,delivered,5492.56,352.26,5844.82,15,Moradabad,Vadodara,Gati Express,truck,356,4,Prabhu and Sons,B2B,43,manufacturing
+471,18,25,4,20,24-09-2024,01-10-2024,1022,3948.05,perishables,delivered,4836.54,267.5,5104.04,7,Chennai,Nashik,Air India Cargo,train,360,2.3,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+472,98,7,43,24,28-12-2023,01-01-2024,641,105.2,perishables,delivered,3233.93,371.71,3605.64,4,Tiruchirappalli,Rajkot,Shadowfax Logistics,ship,122,0.1,Devan PLC,B2B,50,electronics
+473,11,16,39,35,20-09-2024,23-09-2024,560,940.22,machinery,delivered,2669.74,255.76,2925.5,3,Shimla,Kochi,Spoton Logistics,air,305,1.8,Shanker-Sampath,B2C,50,pharma
+474,78,16,22,33,10-05-2023,22-05-2023,1811,3724.51,machinery,delivered,3856.99,456.79,4313.78,12,Madurai,Jodhpur,Spoton Logistics,air,305,1.8,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+475,143,18,4,42,16-04-2024,23-04-2024,1255,4394.6,finished goods,delivered,5927.31,779.36,6706.67,7,Chennai,Mysore,Agarwal Packers,air,50,4.4,"Kulkarni, Chand and Garg",B2B,50,agriculture
+476,107,16,22,27,30-08-2023,21-09-2023,2890,694.93,machinery,delivered,4984.19,508.75,5492.94,22,Madurai,Amritsar,Spoton Logistics,air,305,1.8,Ganesan-Rao,B2B,2,retail
+477,149,13,28,20,31-01-2025,19-02-2025,2679,1653.13,finished goods,delivered,4825.35,341.04,5166.39,19,Allahabad,Nashik,Allcargo Logistics,air,423,1.2,Bhatia-Sami,B2C,36,agriculture
+478,145,11,45,47,09-03-2024,28-03-2024,2345,4548.72,perishables,delivered,5725.52,806.73,6532.25,19,Warangal,Solapur,Safexpress,air,62,1.4,Tailor-Dua,B2C,4,electronics
+479,82,27,36,35,17-03-2026,20-03-2026,684,928.83,electronics,delivered,3610.42,233.06,3843.48,3,Thiruvananthapuram,Kochi,Fedex India,air,215,2.1,Bhalla Group,B2B,48,electronics
+480,34,12,29,49,20-10-2024,07-11-2024,2808,4666.92,raw materials,delayed,5764.35,737.32,6501.67,18,Ranchi,Moradabad,Mahindra Logistics,truck,193,4.4,Nagarajan Ltd,B2B,5,manufacturing
+481,7,23,40,41,17-10-2025,27-10-2025,1293,3031.97,electronics,delayed,4581.29,502.27,5083.56,10,Guwahati,Chandigarh,Cargo Motors,train,93,2.8,Narasimhan-Lad,B2C,39,manufacturing
+482,48,25,50,31,29-09-2023,04-10-2023,749,2516.6,electronics,delivered,3869.28,468.96,4338.24,5,Guntur,Gwalior,Air India Cargo,train,360,2.3,"Nair, Deol and Ghose",B2B,5,agriculture
+483,106,15,9,12,01-06-2023,06-06-2023,1539,1139.1,finished goods,delayed,2883.82,423.58,3307.4,5,Jaipur,Nagpur,Om Logistics,ship,50,3.2,"Sarna, Kapur and Solanki",B2C,20,electronics
+484,84,30,14,5,12-06-2024,18-06-2024,925,4636.24,finished goods,delivered,6022.19,823.31,6845.5,6,Indore,Hyderabad,First Flight Couriers,ship,462,4.7,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+485,134,7,26,3,18-05-2024,03-06-2024,2690,3679.31,electronics,delivered,5442.59,442.43,5885.02,16,Varanasi,Bangalore,Shadowfax Logistics,ship,122,0.1,Dora-Ganesh,B2B,19,electronics
+486,133,4,3,17,05-10-2025,01-11-2025,2324,2693.97,finished goods,delivered,6165.76,332.49,6498.25,27,Bangalore,Vadodara,Delhivery Cargo,truck,312,2.7,Kumer LLC,B2B,48,retail
+487,14,10,29,26,12-11-2024,23-11-2024,1447,3870.65,electronics,delayed,4307.71,287.1,4594.81,11,Ranchi,Varanasi,VRL Logistics,air,89,1.9,Dhillon-Balan,B2C,33,retail
+488,35,26,42,29,21-11-2024,28-11-2024,570,3616.01,electronics,delivered,3046.93,389.62,3436.55,7,Mysore,Ranchi,Blue Star Logistics,truck,127,4.3,Setty Inc,B2C,5,electronics
+489,24,17,29,2,05-02-2024,11-02-2024,932,2273.87,perishables,delayed,4624.08,645.43,5269.51,6,Ranchi,Delhi,Varuna Group,truck,228,3.6,Atwal Inc,B2B,9,agriculture
+490,93,6,42,47,29-04-2024,05-05-2024,871,3594.69,machinery,delayed,3303.01,202.86,3505.87,6,Mysore,Solapur,XpressBees,truck,297,1.8,Choudhry LLC,B2B,24,electronics
+491,44,22,25,48,03-01-2024,19-01-2024,2295,3064.24,machinery,delayed,4267.87,448.27,4716.14,16,Meerut,Bareilly,Patel Roadways,truck,321,3.5,Sekhon-Batra,B2C,7,retail
+492,79,20,43,10,19-05-2024,25-05-2024,1539,4345.4,electronics,delivered,3811.07,461.92,4272.99,6,Tiruchirappalli,Lucknow,Navata Road Transport,air,93,2.5,Toor-Majumdar,B2B,43,electronics
+493,4,30,41,12,28-12-2023,02-01-2024,681,4493.72,electronics,delayed,5692.74,286.65,5979.39,5,Chandigarh,Nagpur,First Flight Couriers,ship,462,4.7,Bava PLC,B2C,15,retail
+494,122,30,32,36,03-12-2025,06-12-2025,223,3043.84,electronics,delivered,3433.99,246.17,3680.16,3,Jabalpur,Thiruvananthapuram,First Flight Couriers,ship,462,4.7,Chahal-Sheth,B2C,43,manufacturing
+495,13,12,6,40,10-09-2023,01-10-2023,2658,2408.2,finished goods,delivered,4853.22,377.64,5230.86,21,Pune,Guwahati,Mahindra Logistics,truck,193,4.4,Borra-Joshi,B2B,30,manufacturing
+496,77,22,42,23,17-01-2026,20-01-2026,350,735.42,raw materials,delivered,1228.79,132.47,1361.26,3,Mysore,Kanpur,Patel Roadways,truck,321,3.5,"Dhar, Munshi and Chand",B2B,29,electronics
+497,147,12,7,28,12-01-2026,19-01-2026,930,815.06,electronics,delayed,2362.48,274.27,2636.75,7,Kolkata,Allahabad,Mahindra Logistics,truck,193,4.4,Char-Rajagopal,B2B,43,electronics
+498,18,28,38,24,22-10-2024,24-10-2024,346,474.7,electronics,delivered,1762.39,153.08,1915.47,2,Dehradun,Rajkot,DHL Express India,train,477,4.8,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+499,135,14,19,32,09-10-2024,15-10-2024,751,618.9,finished goods,delivered,3558.77,295.1,3853.87,6,Agra,Jabalpur,Transport Corporation of India,ship,228,1.5,"Bahl, Chada and Sandal",B2C,6,retail
+500,74,28,4,8,25-02-2025,27-03-2025,2540,3651.35,machinery,delayed,5930.12,881.92,6812.04,30,Chennai,Ahmedabad,DHL Express India,train,477,4.8,Kashyap-Sarna,B2B,33,pharma
+501,134,5,21,17,18-08-2025,17-09-2025,2352,2879.96,electronics,delayed,5379.69,767.74,6147.43,30,Coimbatore,Vadodara,Ecom Express,truck,57,2.9,Dora-Ganesh,B2B,19,electronics
+502,120,8,12,41,20-01-2024,27-01-2024,1153,3545.85,finished goods,delayed,5643.47,283.07,5926.54,7,Nagpur,Chandigarh,Rivigo Transport,air,424,2.9,Bhakta-Badami,B2B,24,agriculture
+503,3,13,40,27,04-05-2023,14-05-2023,1895,237.01,perishables,delivered,3008.63,392.94,3401.57,10,Guwahati,Amritsar,Allcargo Logistics,air,423,1.2,"Naidu, Dani and Varty",B2C,43,agriculture
+504,88,26,5,21,25-04-2025,07-05-2025,1429,2538.38,machinery,delivered,3722.2,188.39,3910.59,12,Hyderabad,Coimbatore,Blue Star Logistics,truck,127,4.3,"Nori, Tata and Borde",B2C,43,electronics
+505,10,9,2,13,23-05-2024,29-05-2024,994,1659.27,electronics,delivered,2969.68,348.19,3317.87,6,Delhi,Bhopal,TCI Freight,train,367,2.7,Chacko-Bhandari,B2B,44,manufacturing
+506,134,20,41,30,25-03-2026,10-04-2026,2399,2408.2,machinery,delayed,5815.72,764.28,6580,16,Chandigarh,Howrah,Navata Road Transport,air,93,2.5,Dora-Ganesh,B2B,19,electronics
+507,17,10,44,21,13-05-2024,08-06-2024,2474,2684.07,perishables,delayed,4341.89,514.73,4856.62,26,Bhavnagar,Coimbatore,VRL Logistics,air,89,1.9,"Kapoor, Kaur and Puri",B2B,35,electronics
+508,48,8,2,23,18-01-2024,31-01-2024,1736,3136.29,perishables,delayed,5562.96,595.78,6158.74,13,Delhi,Kanpur,Rivigo Transport,air,424,2.9,"Nair, Deol and Ghose",B2B,5,agriculture
+509,116,20,21,47,22-06-2025,24-06-2025,329,1364.77,finished goods,delivered,1662.58,228.95,1891.53,2,Coimbatore,Solapur,Navata Road Transport,air,93,2.5,"Buch, Venkataraman and Sami",B2C,39,electronics
+510,114,2,20,12,27-08-2025,30-08-2025,659,1877.34,electronics,delayed,2059.36,144.59,2203.95,3,Nashik,Nagpur,DTDC Freight,train,124,1.6,Sant-Ramachandran,B2C,3,manufacturing
+511,84,10,33,10,12-11-2024,17-11-2024,1539,1707.18,raw materials,delayed,3345.47,459.63,3805.1,5,Jodhpur,Lucknow,VRL Logistics,air,89,1.9,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+512,30,1,34,45,07-11-2023,14-11-2023,743,1033.88,perishables,lost,1702.72,151.13,1853.85,7,Raipur,Warangal,BlueDart Logistics,truck,22,4,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+513,134,20,3,45,14-03-2026,01-04-2026,2634,4360.66,raw materials,delivered,5620.75,780.83,6401.58,18,Bangalore,Warangal,Navata Road Transport,air,93,2.5,Dora-Ganesh,B2B,19,electronics
+514,137,21,49,20,16-09-2023,09-10-2023,1539,4461.76,electronics,delivered,5785.88,400.7,6186.58,23,Moradabad,Nashik,Shreeram Transport,train,353,6,"Pandya, Shan and Apte",B2B,2,manufacturing
+515,132,7,8,19,23-08-2024,30-08-2024,811,795.91,finished goods,delivered,1832.91,267.29,2100.2,7,Ahmedabad,Agra,Shadowfax Logistics,ship,122,0.1,Yogi LLC,B2C,44,retail
+516,44,5,23,37,21-02-2025,03-03-2025,1504,1362.55,perishables,delivered,4742.67,618.45,5361.12,10,Kanpur,Bhubaneswar,Ecom Express,truck,57,2.9,Sekhon-Batra,B2C,7,retail
+517,28,25,22,36,20-07-2024,05-08-2024,2017,263.12,raw materials,delivered,2317.64,325.23,2642.87,16,Madurai,Thiruvananthapuram,Air India Cargo,train,360,2.3,Choudhary-Pingle,B2C,43,pharma
+518,92,20,28,26,30-07-2025,05-08-2025,1539,3526.34,perishables,delayed,5237.76,591.59,5829.35,6,Allahabad,Varanasi,Navata Road Transport,air,93,2.5,"Gandhi, Basu and Bhasin",B2B,5,retail
+519,146,9,13,47,10-09-2023,09-10-2023,2947,4048.41,raw materials,delayed,5078.17,722.51,5800.68,29,Bhopal,Solapur,TCI Freight,train,367,2.7,Shukla and Sons,B2B,43,agriculture
+520,121,15,45,30,19-12-2025,25-12-2025,598,2283.37,finished goods,delivered,3831.28,463.67,4294.95,6,Warangal,Howrah,Om Logistics,ship,50,3.2,"Chana, Bath and Mall",B2B,43,pharma
+521,117,5,40,17,14-05-2025,26-05-2025,1688,1966.46,raw materials,delivered,4582.67,533.96,5116.63,12,Guwahati,Vadodara,Ecom Express,truck,57,2.9,"Ahuja, Bali and Pingle",B2B,25,electronics
+522,148,9,31,8,26-01-2026,07-02-2026,1639,2398.47,machinery,delivered,5124.85,400.9,5525.75,12,Gwalior,Ahmedabad,TCI Freight,train,367,2.7,Rastogi LLC,B2C,49,agriculture
+523,119,26,26,47,07-06-2024,14-06-2024,638,1636.09,machinery,delivered,3452.07,446.16,3898.23,7,Varanasi,Solapur,Blue Star Logistics,truck,127,4.3,Parmer Inc,B2C,1,electronics
+524,54,28,16,41,14-12-2023,26-12-2023,1198,2744.27,electronics,delivered,5265.26,465.35,5730.61,12,Patna,Chandigarh,DHL Express India,train,477,4.8,"Pathak, Pall and Manne",B2B,25,pharma
+525,30,30,22,36,11-08-2024,25-08-2024,1539,873.7,perishables,delivered,3544.46,439.29,3983.75,14,Madurai,Thiruvananthapuram,First Flight Couriers,ship,462,4.7,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+526,98,21,7,30,06-01-2025,13-01-2025,1539,1547.1,electronics,delivered,3024.83,332.2,3357.03,7,Kolkata,Howrah,Shreeram Transport,train,353,6,Devan PLC,B2B,50,electronics
+527,38,10,43,4,19-02-2024,22-02-2024,570,2408.2,electronics,delivered,1851.23,200.07,2051.3,3,Tiruchirappalli,Chennai,VRL Logistics,air,89,1.9,Manne-Bahri,B2C,16,agriculture
+528,77,20,19,26,17-06-2024,12-07-2024,2721,2893.88,electronics,delayed,4612.91,545.02,5157.93,25,Agra,Varanasi,Navata Road Transport,air,93,2.5,"Dhar, Munshi and Chand",B2B,29,electronics
+529,76,4,23,6,10-07-2023,29-07-2023,2586,50.52,perishables,delayed,5060.11,457.53,5517.64,19,Kanpur,Pune,Delhivery Cargo,truck,312,2.7,Pathak Group,B2B,24,pharma
+530,8,16,36,4,03-03-2025,05-03-2025,203,3519.74,electronics,delayed,4474.15,384.44,4858.59,2,Thiruvananthapuram,Chennai,Spoton Logistics,air,305,1.8,"Agate, Kar and Patil",B2C,25,electronics
+531,45,15,38,26,21-01-2025,11-02-2025,2760,1597.46,finished goods,delivered,4463.7,393.5,4857.2,21,Dehradun,Varanasi,Om Logistics,ship,50,3.2,Sankaran-Shan,B2B,13,electronics
+532,35,1,36,25,25-01-2025,03-02-2025,1675,4201.41,raw materials,delivered,4326.37,647.85,4974.22,9,Thiruvananthapuram,Meerut,BlueDart Logistics,truck,22,4,Setty Inc,B2C,5,electronics
+533,107,30,2,11,06-04-2024,25-04-2024,2193,3293.05,machinery,lost,6338.36,402.98,6741.34,19,Delhi,Surat,First Flight Couriers,ship,462,4.7,Ganesan-Rao,B2B,2,retail
+534,91,15,28,41,11-06-2025,17-06-2025,936,2277.43,finished goods,delivered,3447.83,455.14,3902.97,6,Allahabad,Chandigarh,Om Logistics,ship,50,3.2,Rastogi Ltd,B2C,36,manufacturing
+535,106,24,39,1,16-09-2023,09-10-2023,2567,2495.8,raw materials,delivered,5628.78,682.28,6311.06,23,Shimla,Mumbai,Indian Post Logistics,air,483,3.6,"Sarna, Kapur and Solanki",B2C,20,electronics
+536,135,18,37,31,30-05-2025,08-06-2025,1709,2408.2,electronics,delivered,3358.38,399.81,3758.19,9,Bhubaneswar,Gwalior,Agarwal Packers,air,50,4.4,"Bahl, Chada and Sandal",B2C,6,retail
+537,139,20,6,35,17-10-2024,03-11-2024,2698,451.35,machinery,delivered,4065.2,504.77,4569.97,17,Pune,Kochi,Navata Road Transport,air,93,2.5,Mukhopadhyay-Chana,B2B,30,agriculture
+538,85,27,22,36,14-01-2024,17-01-2024,244,2349.66,perishables,lost,3151.69,305.47,3457.16,3,Madurai,Thiruvananthapuram,Fedex India,air,215,2.1,Varma LLC,B2B,44,pharma
+539,67,4,19,20,29-06-2024,06-07-2024,886,186.28,electronics,delivered,3609.1,450.93,4060.03,7,Agra,Nashik,Delhivery Cargo,truck,312,2.7,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+540,74,5,11,38,01-06-2024,02-06-2024,1539,3285.04,raw materials,delivered,3200.7,396.05,3596.75,1,Surat,Dehradun,Ecom Express,truck,57,2.9,Kashyap-Sarna,B2B,33,pharma
+541,4,8,33,5,20-09-2024,01-10-2024,1338,1267.73,electronics,delivered,3743.76,290.22,4033.98,11,Jodhpur,Hyderabad,Rivigo Transport,air,424,2.9,Bava PLC,B2C,15,retail
+542,125,12,38,49,27-05-2025,31-05-2025,819,3299.19,machinery,delayed,3729.21,251.87,3981.08,4,Dehradun,Moradabad,Mahindra Logistics,truck,193,4.4,Dua Group,B2C,36,retail
+543,106,25,3,23,05-10-2025,11-10-2025,545,4837.05,finished goods,delivered,4843.39,640.16,5483.55,6,Bangalore,Kanpur,Air India Cargo,train,360,2.3,"Sarna, Kapur and Solanki",B2C,20,electronics
+544,68,8,29,48,12-07-2024,28-07-2024,2811,844.74,raw materials,delivered,4615.56,619.33,5234.89,16,Ranchi,Bareilly,Rivigo Transport,air,424,2.9,Comar-Viswanathan,B2C,43,retail
+545,98,25,30,26,15-12-2023,06-01-2024,2150,1513.82,electronics,delivered,4842.29,606.46,5448.75,22,Howrah,Varanasi,Air India Cargo,train,360,2.3,Devan PLC,B2B,50,electronics
+546,136,3,10,35,24-03-2026,05-04-2026,1980,2408.2,raw materials,delayed,4436.66,420.96,4857.62,12,Lucknow,Kochi,Gati Express,truck,356,4,Narayan-Jaggi,B2C,15,retail
+547,86,18,35,42,01-01-2026,12-01-2026,1649,4781.36,electronics,delayed,5289.34,750.05,6039.39,11,Kochi,Mysore,Agarwal Packers,air,50,4.4,Minhas-Pathak,B2C,17,manufacturing
+548,116,13,7,18,11-09-2024,03-10-2024,2880,2408.2,machinery,delivered,5419.29,636.92,6056.21,22,Kolkata,Ludhiana,Allcargo Logistics,air,423,1.2,"Buch, Venkataraman and Sami",B2C,39,electronics
+549,4,27,44,46,30-08-2023,02-09-2023,936,1573.22,raw materials,delivered,2061.85,104.84,2166.69,3,Bhavnagar,Aurangabad,Fedex India,air,215,2.1,Bava PLC,B2C,15,retail
+550,7,6,7,45,31-05-2023,16-06-2023,2026,1764.07,raw materials,lost,4815.96,362.11,5178.07,16,Kolkata,Warangal,XpressBees,truck,297,1.8,Narasimhan-Lad,B2C,39,manufacturing
+551,23,9,39,44,10-03-2026,18-03-2026,1088,4752.94,electronics,delivered,5342.08,645.36,5987.44,8,Shimla,Bhavnagar,TCI Freight,train,367,2.7,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+552,65,19,49,42,24-10-2025,13-11-2025,2518,4017.97,electronics,delivered,4985.31,304.53,5289.84,20,Moradabad,Mysore,Associated Road Carriers,truck,204,2.1,Mohan-Rama,B2B,38,electronics
+553,66,11,5,42,24-09-2024,19-10-2024,2057,4614.25,raw materials,delivered,5143.68,476.81,5620.49,25,Hyderabad,Mysore,Safexpress,air,62,1.4,Bhatti-Mukherjee,B2B,40,manufacturing
+554,46,29,50,4,08-02-2024,19-02-2024,1767,1949.07,raw materials,delivered,5378.03,407.78,5785.81,11,Guntur,Chennai,UPS India,truck,118,3.6,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+555,56,7,13,41,09-12-2023,22-12-2023,1808,2408.2,electronics,delayed,3626.76,233.52,3860.28,13,Bhopal,Chandigarh,Shadowfax Logistics,ship,122,0.1,Dayal-Patel,B2C,43,retail
+556,5,5,17,7,21-12-2023,23-12-2023,342,373.87,finished goods,delivered,2388.9,179.31,2568.21,2,Vadodara,Kolkata,Ecom Express,truck,57,2.9,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+557,148,1,41,1,25-06-2023,27-06-2023,1539,3326.38,electronics,delayed,3112.48,373.51,3485.99,2,Chandigarh,Mumbai,BlueDart Logistics,truck,22,4,Rastogi LLC,B2C,49,agriculture
+558,139,15,50,32,07-03-2024,24-03-2024,2158,2185.93,raw materials,delivered,5429.49,695.48,6124.97,17,Guntur,Jabalpur,Om Logistics,ship,50,3.2,Mukhopadhyay-Chana,B2B,30,agriculture
+559,103,4,45,31,04-02-2024,09-02-2024,696,2840.55,raw materials,delivered,4814.68,413.54,5228.22,5,Warangal,Gwalior,Delhivery Cargo,truck,312,2.7,Sagar and Sons,B2C,11,manufacturing
+560,46,3,35,22,13-08-2024,17-08-2024,529,4207.5,electronics,delivered,4928.08,389.3,5317.38,4,Kochi,Madurai,Gati Express,truck,356,4,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+561,113,13,13,21,26-06-2024,04-07-2024,1797,4483.34,finished goods,delivered,5755.81,494.57,6250.38,8,Bhopal,Coimbatore,Allcargo Logistics,air,423,1.2,"Grover, Dora and Chakraborty",B2C,12,electronics
+562,128,29,13,2,24-11-2023,18-12-2023,2628,2408.2,raw materials,delivered,4174.34,539.63,4713.97,24,Bhopal,Delhi,UPS India,truck,118,3.6,Ganesh Inc,B2C,26,electronics
+563,118,10,22,4,20-01-2026,04-02-2026,1583,3941.01,machinery,delivered,3843.94,237.63,4081.57,15,Madurai,Chennai,VRL Logistics,air,89,1.9,Sandal-Kumar,B2B,43,electronics
+564,12,16,5,3,01-03-2025,08-03-2025,779,2449.58,finished goods,delivered,2395.65,337.11,2732.76,7,Hyderabad,Bangalore,Spoton Logistics,air,305,1.8,Puri Ltd,B2B,19,agriculture
+565,44,5,12,42,08-12-2025,11-12-2025,404,2408.2,raw materials,delivered,5137.18,306.84,5444.02,3,Nagpur,Mysore,Ecom Express,truck,57,2.9,Sekhon-Batra,B2C,7,retail
+566,84,8,32,40,19-11-2025,16-12-2025,2721,1110.66,machinery,delivered,5243.26,485.64,5728.9,27,Jabalpur,Guwahati,Rivigo Transport,air,424,2.9,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+567,71,10,9,22,28-12-2023,05-01-2024,1073,3823.5,electronics,delivered,4752.86,397.1,5149.96,8,Jaipur,Madurai,VRL Logistics,air,89,1.9,"Buch, Menon and Saran",B2B,21,manufacturing
+568,26,25,45,24,06-03-2026,25-03-2026,2466,833.38,finished goods,delivered,3498.6,378.54,3877.14,19,Warangal,Rajkot,Air India Cargo,train,360,2.3,"Mand, Ramesh and Sharma",B2C,14,electronics
+569,73,27,32,6,06-10-2024,09-10-2024,226,46.05,electronics,delayed,3019.17,364.34,3383.51,3,Jabalpur,Pune,Fedex India,air,215,2.1,Choudhary PLC,B2B,5,electronics
+570,10,12,9,15,14-10-2024,18-10-2024,786,2408.2,electronics,delivered,4037.88,368.27,4406.15,4,Jaipur,Visakhapatnam,Mahindra Logistics,truck,193,4.4,Chacko-Bhandari,B2B,44,manufacturing
+571,136,7,6,42,13-07-2023,21-07-2023,1539,1745.79,machinery,delivered,2530.72,186.17,2716.89,8,Pune,Mysore,Shadowfax Logistics,ship,122,0.1,Narayan-Jaggi,B2C,15,retail
+572,14,13,49,35,06-09-2023,29-09-2023,2278,1104.19,raw materials,delayed,4800.32,556.51,5356.83,23,Moradabad,Kochi,Allcargo Logistics,air,423,1.2,Dhillon-Balan,B2C,33,retail
+573,94,19,10,45,15-01-2025,31-01-2025,2143,2492.6,finished goods,delivered,3860.1,549.17,4409.27,16,Lucknow,Warangal,Associated Road Carriers,truck,204,2.1,Wali-Anand,B2B,28,electronics
+574,138,12,17,23,07-10-2023,23-10-2023,2726,2408.2,finished goods,delayed,6590.68,358.08,6948.76,16,Vadodara,Kanpur,Mahindra Logistics,truck,193,4.4,Kannan-Nagarajan,B2B,31,electronics
+575,108,13,2,33,27-11-2023,22-12-2023,2309,589.16,perishables,delivered,4879.48,595.98,5475.46,25,Delhi,Jodhpur,Allcargo Logistics,air,423,1.2,Mander PLC,B2C,43,pharma
+576,97,15,50,8,19-10-2024,29-10-2024,1535,1146.63,raw materials,delivered,2894.11,264.12,3158.23,10,Guntur,Ahmedabad,Om Logistics,ship,50,3.2,Prabhu and Sons,B2B,43,manufacturing
+577,46,25,38,32,26-06-2023,28-06-2023,422,4453.54,perishables,delivered,3426.72,489.3,3916.02,2,Dehradun,Jabalpur,Air India Cargo,train,360,2.3,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+578,9,4,30,48,19-02-2026,23-02-2026,995,3163.79,perishables,delivered,5316.78,373.35,5690.13,4,Howrah,Bareilly,Delhivery Cargo,truck,312,2.7,Manda-Dara,B2C,43,pharma
+579,41,11,8,31,03-04-2024,27-04-2024,2078,2096.94,machinery,lost,5111.72,367.97,5479.69,24,Ahmedabad,Gwalior,Safexpress,air,62,1.4,Kata Group,B2C,28,electronics
+580,67,15,36,15,15-12-2024,19-12-2024,554,2064.36,electronics,delivered,3279.8,446.77,3726.57,4,Thiruvananthapuram,Visakhapatnam,Om Logistics,ship,50,3.2,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+581,67,10,1,48,05-06-2024,15-06-2024,1953,3683.53,machinery,delayed,4520.8,374,4894.8,10,Mumbai,Bareilly,VRL Logistics,air,89,1.9,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+582,109,26,1,28,14-07-2025,15-07-2025,1539,209.89,electronics,delayed,2086.38,264.68,2351.06,1,Mumbai,Allahabad,Blue Star Logistics,truck,127,4.3,Borah-Desai,B2B,50,pharma
+583,56,9,45,7,11-11-2024,09-12-2024,2053,2481.47,perishables,delivered,3590.86,449.96,4040.82,28,Warangal,Kolkata,TCI Freight,train,367,2.7,Dayal-Patel,B2C,43,retail
+584,147,2,16,43,28-09-2023,04-10-2023,571,89.49,electronics,delivered,2674.13,176.97,2851.1,6,Patna,Tiruchirappalli,DTDC Freight,train,124,1.6,Char-Rajagopal,B2B,43,electronics
+585,19,25,50,9,09-11-2023,16-11-2023,1860,932.88,perishables,delivered,4633.32,522.09,5155.41,7,Guntur,Jaipur,Air India Cargo,train,360,2.3,Saini-Dugal,B2C,2,manufacturing
+586,21,22,3,20,09-05-2023,19-05-2023,1944,3766.91,raw materials,delivered,5683.79,632.32,6316.11,10,Bangalore,Nashik,Patel Roadways,truck,321,3.5,Anne Inc,B2B,16,electronics
+587,94,12,44,24,01-05-2024,03-05-2024,411,563.72,electronics,delayed,2024.64,226.58,2251.22,2,Bhavnagar,Rajkot,Mahindra Logistics,truck,193,4.4,Wali-Anand,B2B,28,electronics
+588,149,14,5,37,22-10-2025,05-11-2025,1539,700.64,finished goods,delivered,2518.04,261.78,2779.82,14,Hyderabad,Bhubaneswar,Transport Corporation of India,ship,228,1.5,Bhatia-Sami,B2C,36,agriculture
+589,116,5,23,18,24-12-2025,19-01-2026,1539,3404.33,electronics,delivered,4704.63,265.04,4969.67,26,Kanpur,Ludhiana,Ecom Express,truck,57,2.9,"Buch, Venkataraman and Sami",B2C,39,electronics
+590,17,13,8,32,31-08-2025,26-09-2025,2378,3394.76,electronics,delivered,5431.92,430.35,5862.27,26,Ahmedabad,Jabalpur,Allcargo Logistics,air,423,1.2,"Kapoor, Kaur and Puri",B2B,35,electronics
+591,29,10,6,27,04-08-2024,09-08-2024,932,1448.98,electronics,delivered,4361.66,265.78,4627.44,5,Pune,Amritsar,VRL Logistics,air,89,1.9,Chowdhury-Pau,B2C,34,agriculture
+592,122,23,14,35,12-06-2023,01-07-2023,2769,123.22,electronics,delivered,3818.15,451.46,4269.61,19,Indore,Kochi,Cargo Motors,train,93,2.8,Chahal-Sheth,B2C,43,manufacturing
+593,134,22,48,42,12-09-2024,13-09-2024,287,1464.67,electronics,delivered,1619.31,222.14,1841.45,1,Bareilly,Mysore,Patel Roadways,truck,321,3.5,Dora-Ganesh,B2B,19,electronics
+594,118,20,22,43,11-10-2024,09-11-2024,1539,3936.25,machinery,delivered,5960.3,694.88,6655.18,29,Madurai,Tiruchirappalli,Navata Road Transport,air,93,2.5,Sandal-Kumar,B2B,43,electronics
+595,38,23,20,11,15-03-2025,22-03-2025,1264,1141.64,electronics,delivered,3011.78,237.37,3249.15,7,Nashik,Surat,Cargo Motors,train,93,2.8,Manne-Bahri,B2C,16,agriculture
+596,42,16,11,41,21-02-2025,25-02-2025,858,3561.94,raw materials,delivered,3680.49,542.21,4222.7,4,Surat,Chandigarh,Spoton Logistics,air,305,1.8,Mann PLC,B2C,47,manufacturing
+597,82,23,21,38,14-04-2024,17-04-2024,1539,2210.03,finished goods,delivered,3103.6,218.85,3322.45,3,Coimbatore,Dehradun,Cargo Motors,train,93,2.8,Bhalla Group,B2B,48,electronics
+598,38,30,29,36,24-12-2024,30-12-2024,865,2672.88,perishables,delivered,2832.17,148.67,2980.84,6,Ranchi,Thiruvananthapuram,First Flight Couriers,ship,462,4.7,Manne-Bahri,B2C,16,agriculture
+599,75,10,1,49,16-02-2025,18-03-2025,2437,4878.25,machinery,delayed,5716.93,689.15,6406.08,30,Mumbai,Moradabad,VRL Logistics,air,89,1.9,Rastogi-Hora,B2B,23,manufacturing
+600,30,20,29,22,24-08-2025,31-08-2025,660,3660.89,raw materials,delivered,5108.88,326.67,5435.55,7,Ranchi,Madurai,Navata Road Transport,air,93,2.5,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+601,150,15,40,15,27-07-2024,17-08-2024,2026,1793.39,perishables,delivered,3833.41,424.8,4258.21,21,Guwahati,Visakhapatnam,Om Logistics,ship,50,3.2,Naidu-Nagi,B2B,48,agriculture
+602,50,5,2,7,12-11-2025,09-12-2025,2405,4248.76,perishables,delivered,6241.04,909.71,7150.75,27,Delhi,Kolkata,Ecom Express,truck,57,2.9,Dara-Mand,B2B,6,retail
+603,95,25,39,33,28-10-2023,30-10-2023,429,2408.2,perishables,delivered,4017.44,260.31,4277.75,2,Shimla,Jodhpur,Air India Cargo,train,360,2.3,Batta and Sons,B2B,20,pharma
+604,114,27,19,24,05-06-2025,15-06-2025,1639,1547.35,electronics,delivered,3698.82,392.46,4091.28,10,Agra,Rajkot,Fedex India,air,215,2.1,Sant-Ramachandran,B2C,3,manufacturing
+605,37,14,11,48,22-08-2025,30-08-2025,1936,3645.74,perishables,delivered,4907.15,655.36,5562.51,8,Surat,Bareilly,Transport Corporation of India,ship,228,1.5,Bains-Oak,B2B,35,retail
+606,105,18,34,22,15-11-2024,16-11-2024,470,4666.43,electronics,delivered,4685.91,410.38,5096.29,1,Raipur,Madurai,Agarwal Packers,air,50,4.4,Mander PLC,B2B,13,agriculture
+607,75,5,36,30,24-10-2025,20-11-2025,1539,2408.2,raw materials,delayed,4752.45,326.02,5078.47,27,Thiruvananthapuram,Howrah,Ecom Express,truck,57,2.9,Rastogi-Hora,B2B,23,manufacturing
+608,40,17,20,39,20-08-2025,27-08-2025,1444,2475.56,perishables,lost,4742.62,343.61,5086.23,7,Nashik,Shimla,Varuna Group,truck,228,3.6,Narula-Chopra,B2B,43,agriculture
+609,126,16,41,42,27-04-2025,17-05-2025,2135,629.64,electronics,delivered,4187.6,329.85,4517.45,20,Chandigarh,Mysore,Spoton Logistics,air,305,1.8,Mittal Group,B2B,27,agriculture
+610,145,28,49,18,09-03-2025,08-04-2025,1539,4971.72,perishables,delivered,4927.87,613.8,5541.67,30,Moradabad,Ludhiana,DHL Express India,train,477,4.8,Tailor-Dua,B2C,4,electronics
+611,42,4,44,31,03-08-2024,08-08-2024,689,1872.28,finished goods,delivered,3819.73,197.69,4017.42,5,Bhavnagar,Gwalior,Delhivery Cargo,truck,312,2.7,Mann PLC,B2C,47,manufacturing
+612,13,19,30,46,18-04-2025,23-04-2025,1539,1793.35,perishables,delivered,2132.1,183.61,2315.71,5,Howrah,Aurangabad,Associated Road Carriers,truck,204,2.1,Borra-Joshi,B2B,30,manufacturing
+613,140,21,41,5,05-09-2025,25-09-2025,1539,977.14,perishables,delayed,4401.84,556.7,4958.54,20,Chandigarh,Hyderabad,Shreeram Transport,train,353,6,"Dani, Edwin and Ganesh",B2B,46,agriculture
+614,37,1,44,20,21-12-2024,02-01-2025,1311,3430.36,electronics,delivered,4984.85,297.01,5281.86,12,Bhavnagar,Nashik,BlueDart Logistics,truck,22,4,Bains-Oak,B2B,35,retail
+615,40,15,19,25,27-10-2023,17-11-2023,2186,2065.85,finished goods,delayed,5583.99,370.23,5954.22,21,Agra,Meerut,Om Logistics,ship,50,3.2,Narula-Chopra,B2B,43,agriculture
+616,107,30,36,41,15-08-2023,02-09-2023,2353,4231.89,raw materials,delivered,6279.71,754.99,7034.7,18,Thiruvananthapuram,Chandigarh,First Flight Couriers,ship,462,4.7,Ganesan-Rao,B2B,2,retail
+617,64,22,9,2,14-08-2024,12-09-2024,2164,1747.57,finished goods,delayed,4832.61,308.81,5141.42,29,Jaipur,Delhi,Patel Roadways,truck,321,3.5,Tella and Sons,B2C,8,electronics
+618,79,9,20,2,25-05-2025,29-05-2025,685,2408.2,finished goods,delivered,3749.82,240.87,3990.69,4,Nashik,Delhi,TCI Freight,train,367,2.7,Toor-Majumdar,B2B,43,electronics
+619,51,7,6,29,07-06-2024,10-06-2024,657,2408.2,electronics,delayed,3161.28,397.48,3558.76,3,Pune,Ranchi,Shadowfax Logistics,ship,122,0.1,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+620,78,1,43,33,06-06-2024,23-06-2024,2629,305.73,raw materials,delayed,3053.37,229.92,3283.29,17,Tiruchirappalli,Jodhpur,BlueDart Logistics,truck,22,4,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+621,24,10,8,40,14-04-2025,21-04-2025,1041,2408.2,electronics,lost,3303.93,386.76,3690.69,7,Ahmedabad,Guwahati,VRL Logistics,air,89,1.9,Atwal Inc,B2B,9,agriculture
+622,130,5,38,23,19-10-2025,29-10-2025,1642,811.18,raw materials,delayed,3470.78,426.4,3897.18,10,Dehradun,Kanpur,Ecom Express,truck,57,2.9,Om PLC,B2B,28,electronics
+623,138,1,38,50,28-06-2023,29-06-2023,257,2648.91,raw materials,delayed,3819.58,559.29,4378.87,1,Dehradun,Guntur,BlueDart Logistics,truck,22,4,Kannan-Nagarajan,B2B,31,electronics
+624,47,23,14,34,19-02-2025,09-03-2025,1539,1838.65,electronics,delivered,4607.98,433,5040.98,18,Indore,Raipur,Cargo Motors,train,93,2.8,Sethi PLC,B2B,18,agriculture
+625,29,9,14,34,13-08-2023,27-08-2023,1132,2043.81,electronics,delayed,4331.03,352.67,4683.7,14,Indore,Raipur,TCI Freight,train,367,2.7,Chowdhury-Pau,B2C,34,agriculture
+626,99,19,24,47,06-03-2025,14-03-2025,1539,2790.09,electronics,delivered,3100.57,256.76,3357.33,8,Rajkot,Solapur,Associated Road Carriers,truck,204,2.1,"Sahni, Dada and Sheth",B2C,40,retail
+627,49,5,48,20,20-02-2025,20-03-2025,2018,1137.11,electronics,lost,3701.16,549.61,4250.77,28,Bareilly,Nashik,Ecom Express,truck,57,2.9,Shukla Ltd,B2B,4,electronics
+628,113,6,44,24,14-06-2023,20-06-2023,934,73.8,raw materials,delivered,2969.5,348.05,3317.55,6,Bhavnagar,Rajkot,XpressBees,truck,297,1.8,"Grover, Dora and Chakraborty",B2C,12,electronics
+629,17,24,26,27,29-07-2025,18-08-2025,2618,4888.08,finished goods,delivered,6892.02,397.385,7289.41,20,Varanasi,Amritsar,Indian Post Logistics,air,483,3.6,"Kapoor, Kaur and Puri",B2B,35,electronics
+630,149,18,13,40,28-12-2023,08-01-2024,1855,2408.2,electronics,delivered,4390.56,537.93,4928.49,11,Bhopal,Guwahati,Agarwal Packers,air,50,4.4,Bhatia-Sami,B2C,36,agriculture
+631,117,7,31,44,04-08-2023,23-08-2023,2670,4751.19,electronics,delivered,7480.4,756.58,8236.98,19,Gwalior,Bhavnagar,Shadowfax Logistics,ship,122,0.1,"Ahuja, Bali and Pingle",B2B,25,electronics
+632,18,5,32,33,18-06-2025,25-06-2025,1145,3145.57,raw materials,lost,3325.31,199.39,3524.7,7,Jabalpur,Jodhpur,Ecom Express,truck,57,2.9,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+633,20,5,12,26,05-10-2024,23-10-2024,2676,3399.23,electronics,delivered,4722.26,529.82,5252.08,18,Nagpur,Varanasi,Ecom Express,truck,57,2.9,Bail Group,B2C,20,retail
+634,9,28,19,44,15-06-2023,30-06-2023,1539,2456.35,raw materials,delivered,4173.54,352.09,4525.63,15,Agra,Bhavnagar,DHL Express India,train,477,4.8,Manda-Dara,B2C,43,pharma
+635,43,5,29,21,05-04-2024,16-04-2024,1741,2218.36,electronics,delivered,3091.93,209.28,3301.21,11,Ranchi,Coimbatore,Ecom Express,truck,57,2.9,"Mistry, Balay and Dara",B2B,4,agriculture
+636,139,15,20,47,14-11-2023,29-11-2023,1793,2442.4,electronics,delivered,3429.05,402.92,3831.97,15,Nashik,Solapur,Om Logistics,ship,50,3.2,Mukhopadhyay-Chana,B2B,30,agriculture
+637,91,19,11,34,18-09-2024,21-09-2024,428,1963.01,electronics,delivered,3060.63,450.18,3510.81,3,Surat,Raipur,Associated Road Carriers,truck,204,2.1,Rastogi Ltd,B2C,36,manufacturing
+638,7,22,2,39,19-12-2025,22-12-2025,384,649.71,electronics,delivered,2048.08,268.21,2316.29,3,Delhi,Shimla,Patel Roadways,truck,321,3.5,Narasimhan-Lad,B2C,39,manufacturing
+639,80,6,28,23,08-09-2025,18-09-2025,1663,2065.53,raw materials,delayed,3004.29,223.59,3227.88,10,Allahabad,Kanpur,XpressBees,truck,297,1.8,Bajwa-Dey,B2C,43,manufacturing
+640,146,27,20,8,27-12-2023,09-01-2024,1582,857.2,perishables,delivered,3540.24,190.24,3730.48,13,Nashik,Ahmedabad,Fedex India,air,215,2.1,Shukla and Sons,B2B,43,agriculture
+641,147,7,45,31,23-04-2024,18-05-2024,2608,120.96,electronics,delivered,3438.17,368.01,3806.18,25,Warangal,Gwalior,Shadowfax Logistics,ship,122,0.1,Char-Rajagopal,B2B,43,electronics
+642,43,20,45,44,29-06-2023,11-07-2023,1539,1686.48,perishables,lost,3434.56,434.44,3869,12,Warangal,Bhavnagar,Navata Road Transport,air,93,2.5,"Mistry, Balay and Dara",B2B,4,agriculture
+643,74,17,28,13,07-08-2023,28-08-2023,1539,3180.87,raw materials,delivered,6313.7,363.24,6676.94,21,Allahabad,Bhopal,Varuna Group,truck,228,3.6,Kashyap-Sarna,B2B,33,pharma
+644,67,22,37,26,27-08-2025,04-09-2025,1125,3126.62,perishables,delivered,5358.16,652.47,6010.63,8,Bhubaneswar,Varanasi,Patel Roadways,truck,321,3.5,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+645,130,20,37,34,18-06-2023,12-07-2023,2146,2141.26,electronics,delivered,4155.72,239.64,4395.36,24,Bhubaneswar,Raipur,Navata Road Transport,air,93,2.5,Om PLC,B2B,28,electronics
+646,47,2,35,21,23-11-2025,08-12-2025,1019,2077.43,machinery,delayed,2982.08,302.79,3284.87,15,Kochi,Coimbatore,DTDC Freight,train,124,1.6,Sethi PLC,B2B,18,agriculture
+647,69,28,12,38,21-05-2025,19-06-2025,2244,1072.63,machinery,delayed,5236.81,650.52,5887.33,29,Nagpur,Dehradun,DHL Express India,train,477,4.8,Narayanan-Gill,B2C,16,pharma
+648,112,27,41,4,13-02-2026,09-03-2026,2339,1011.23,perishables,delayed,4033.03,298.6,4331.63,24,Chandigarh,Chennai,Fedex India,air,215,2.1,Iyengar-Arya,B2C,2,manufacturing
+649,66,16,5,42,29-10-2023,07-11-2023,1033,4231.38,electronics,delivered,4109.43,323.43,4432.86,9,Hyderabad,Mysore,Spoton Logistics,air,305,1.8,Bhatti-Mukherjee,B2B,40,manufacturing
+650,144,28,8,11,26-10-2023,01-11-2023,986,148.24,electronics,delivered,3355.53,271.98,3627.51,6,Ahmedabad,Surat,DHL Express India,train,477,4.8,Chhabra and Sons,B2B,12,electronics
+651,141,12,3,14,24-12-2024,29-12-2024,852,2408.2,raw materials,lost,1939.87,250.18,2190.05,5,Bangalore,Indore,Mahindra Logistics,truck,193,4.4,"Rama, Chokshi and Choudhary",B2C,26,retail
+652,17,27,47,32,20-02-2024,22-02-2024,281,286.08,perishables,delivered,3109.1,253.05,3362.15,2,Solapur,Jabalpur,Fedex India,air,215,2.1,"Kapoor, Kaur and Puri",B2B,35,electronics
+653,147,8,43,6,12-05-2024,20-05-2024,1825,2408.2,machinery,delivered,6128.78,392.59,6521.37,8,Tiruchirappalli,Pune,Rivigo Transport,air,424,2.9,Char-Rajagopal,B2B,43,electronics
+654,85,25,38,34,04-10-2023,16-10-2023,1231,2487.29,finished goods,lost,2954.07,324.89,3278.96,12,Dehradun,Raipur,Air India Cargo,train,360,2.3,Varma LLC,B2B,44,pharma
+655,66,4,28,14,24-05-2023,30-05-2023,790,2408.2,electronics,delivered,1938.77,150.17,2088.94,6,Allahabad,Indore,Delhivery Cargo,truck,312,2.7,Bhatti-Mukherjee,B2B,40,manufacturing
+656,38,24,24,46,15-05-2023,20-05-2023,662,1589.28,electronics,delayed,2883.69,341.07,3224.76,5,Rajkot,Aurangabad,Indian Post Logistics,air,483,3.6,Manne-Bahri,B2C,16,agriculture
+657,14,16,24,20,02-10-2025,05-10-2025,286,3230.53,perishables,delivered,4607.14,246.39,4853.53,3,Rajkot,Nashik,Spoton Logistics,air,305,1.8,Dhillon-Balan,B2C,33,retail
+658,137,16,25,20,09-08-2025,27-08-2025,2817,4792.83,electronics,delivered,6057.15,794.85,6852,18,Meerut,Nashik,Spoton Logistics,air,305,1.8,"Pandya, Shan and Apte",B2B,2,manufacturing
+659,54,11,1,27,09-12-2025,20-12-2025,1246,1511.43,electronics,delivered,4593.32,577.23,5170.55,11,Mumbai,Amritsar,Safexpress,air,62,1.4,"Pathak, Pall and Manne",B2B,25,pharma
+660,121,27,21,43,16-12-2023,30-12-2023,1864,3948.69,perishables,delayed,4650.64,269.78,4920.42,14,Coimbatore,Tiruchirappalli,Fedex India,air,215,2.1,"Chana, Bath and Mall",B2B,43,pharma
+661,141,21,28,7,04-02-2026,11-02-2026,856,3495.43,electronics,delayed,4198.35,357.64,4555.99,7,Allahabad,Kolkata,Shreeram Transport,train,353,6,"Rama, Chokshi and Choudhary",B2C,26,retail
+662,35,1,2,50,30-08-2024,02-09-2024,1539,3210.45,electronics,delivered,2894.97,273.11,3168.08,3,Delhi,Guntur,BlueDart Logistics,truck,22,4,Setty Inc,B2C,5,electronics
+663,64,27,41,20,15-03-2025,24-03-2025,1539,2883.29,perishables,delivered,3406.72,255.37,3662.09,9,Chandigarh,Nashik,Fedex India,air,215,2.1,Tella and Sons,B2C,8,electronics
+664,51,6,31,49,22-03-2025,27-03-2025,746,1310.79,electronics,delivered,3470.86,460.5,3931.36,5,Gwalior,Moradabad,XpressBees,truck,297,1.8,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+665,143,15,12,27,14-12-2024,21-12-2024,1745,2408.2,raw materials,lost,6469.02,468.67,6937.69,7,Nagpur,Amritsar,Om Logistics,ship,50,3.2,"Kulkarni, Chand and Garg",B2B,50,agriculture
+666,71,17,30,13,16-06-2024,29-06-2024,1272,2408.2,finished goods,delivered,3694.13,332.85,4026.98,13,Howrah,Bhopal,Varuna Group,truck,228,3.6,"Buch, Menon and Saran",B2B,21,manufacturing
+667,127,8,24,11,24-10-2023,22-11-2023,2523,595.58,finished goods,delayed,4612.65,431.36,5044.01,29,Rajkot,Surat,Rivigo Transport,air,424,2.9,Kapoor Ltd,B2B,40,electronics
+668,71,14,14,13,23-07-2025,02-08-2025,1290,1446.93,perishables,delayed,3490.89,220,3710.89,10,Indore,Bhopal,Transport Corporation of India,ship,228,1.5,"Buch, Menon and Saran",B2B,21,manufacturing
+669,61,29,44,13,04-06-2024,15-06-2024,1913,910.05,finished goods,delivered,4466.58,236.18,4702.76,11,Bhavnagar,Bhopal,UPS India,truck,118,3.6,Reddy Inc,B2B,4,electronics
+670,102,14,38,45,20-06-2024,15-07-2024,2851,2296.24,electronics,delayed,3954.72,250.41,4205.13,25,Dehradun,Warangal,Transport Corporation of India,ship,228,1.5,"Bose, Sura and Madan",B2C,43,retail
+671,61,15,28,49,13-12-2025,07-01-2026,2646,1288.57,perishables,delivered,3499.28,195.52,3694.8,25,Allahabad,Moradabad,Om Logistics,ship,50,3.2,Reddy Inc,B2B,4,electronics
+672,95,9,43,39,11-01-2024,13-01-2024,386,36.75,machinery,delivered,2088.53,183.99,2272.52,2,Tiruchirappalli,Shimla,TCI Freight,train,367,2.7,Batta and Sons,B2B,20,pharma
+673,34,6,38,12,09-06-2024,23-06-2024,1539,2408.2,perishables,delayed,3173.71,266.33,3440.04,14,Dehradun,Nagpur,XpressBees,truck,297,1.8,Nagarajan Ltd,B2B,5,manufacturing
+674,72,24,34,28,12-03-2025,18-03-2025,780,1309.43,electronics,delivered,2561.89,378.78,2940.67,6,Raipur,Allahabad,Indian Post Logistics,air,483,3.6,"Nazareth, Pandya and Baral",B2B,30,electronics
+675,39,29,17,41,27-11-2024,11-12-2024,1280,2589.69,raw materials,delivered,3908.28,259.89,4168.17,14,Vadodara,Chandigarh,UPS India,truck,118,3.6,Khanna and Sons,B2C,43,manufacturing
+676,112,8,10,4,18-02-2024,03-03-2024,1141,923.88,electronics,delivered,3050.36,202.41,3252.77,14,Lucknow,Chennai,Rivigo Transport,air,424,2.9,Iyengar-Arya,B2C,2,manufacturing
+677,32,23,29,23,18-10-2023,06-11-2023,2497,2431.15,raw materials,delivered,4945.65,665.6,5611.25,19,Ranchi,Kanpur,Cargo Motors,train,93,2.8,Nagar-Pal,B2B,38,retail
+678,55,1,19,12,22-11-2023,29-11-2023,889,3752.18,machinery,delayed,5143.72,546.9,5690.62,7,Agra,Nagpur,BlueDart Logistics,truck,22,4,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+679,85,2,37,12,21-02-2025,01-03-2025,1905,4602.86,electronics,delivered,4940.82,493.15,5433.97,8,Bhubaneswar,Nagpur,DTDC Freight,train,124,1.6,Varma LLC,B2B,44,pharma
+680,40,2,44,8,09-11-2024,21-11-2024,1814,1874.06,raw materials,delivered,5211.1,315.83,5526.93,12,Bhavnagar,Ahmedabad,DTDC Freight,train,124,1.6,Narula-Chopra,B2B,43,agriculture
+681,85,3,46,43,12-01-2024,27-01-2024,2165,2408.2,machinery,lost,5757.87,630.03,6387.9,15,Aurangabad,Tiruchirappalli,Gati Express,truck,356,4,Varma LLC,B2B,44,pharma
+682,83,4,29,21,25-02-2026,21-03-2026,2531,655.31,raw materials,delivered,5010.65,652.17,5662.82,24,Ranchi,Coimbatore,Delhivery Cargo,truck,312,2.7,Baral LLC,B2B,18,pharma
+683,23,2,39,25,01-10-2024,07-10-2024,579,2000.3,finished goods,delivered,2408.38,352.84,2761.22,6,Shimla,Meerut,DTDC Freight,train,124,1.6,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+684,126,28,25,27,05-09-2025,16-09-2025,1367,2408.2,perishables,delayed,5599.37,366.27,5965.64,11,Meerut,Amritsar,DHL Express India,train,477,4.8,Mittal Group,B2B,27,agriculture
+685,126,29,44,39,24-05-2024,28-05-2024,737,1801.63,electronics,delivered,2230.69,193.5,2424.19,4,Bhavnagar,Shimla,UPS India,truck,118,3.6,Mittal Group,B2B,27,agriculture
+686,112,28,18,38,12-04-2025,02-05-2025,2658,2121.12,raw materials,delivered,5578.19,731.3,6309.49,20,Ludhiana,Dehradun,DHL Express India,train,477,4.8,Iyengar-Arya,B2C,2,manufacturing
+687,135,6,33,22,27-05-2025,26-06-2025,2098,3385.44,perishables,delivered,5490.15,666.3,6156.45,30,Jodhpur,Madurai,XpressBees,truck,297,1.8,"Bahl, Chada and Sandal",B2C,6,retail
+688,64,28,28,6,29-02-2024,24-03-2024,2156,1508.96,perishables,delivered,5439.75,644.24,6083.99,24,Allahabad,Pune,DHL Express India,train,477,4.8,Tella and Sons,B2C,8,electronics
+689,25,30,4,37,13-12-2023,19-12-2023,513,2408.2,machinery,delayed,4487.61,453.54,4941.15,6,Chennai,Bhubaneswar,First Flight Couriers,ship,462,4.7,Subramanian and Sons,B2B,17,electronics
+690,46,12,17,24,05-10-2024,19-10-2024,1243,2931.98,electronics,delivered,4882.01,252.04,5134.05,14,Vadodara,Rajkot,Mahindra Logistics,truck,193,4.4,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+691,68,22,6,28,09-05-2023,23-05-2023,1419,1576.59,finished goods,delivered,4233.73,532.33,4766.06,14,Pune,Allahabad,Patel Roadways,truck,321,3.5,Comar-Viswanathan,B2C,43,retail
+692,2,26,12,6,21-05-2023,05-06-2023,2674,1304,raw materials,delivered,4974.72,464.54,5439.26,15,Nagpur,Pune,Blue Star Logistics,truck,127,4.3,Barman-Khare,B2C,48,electronics
+693,78,24,11,43,24-03-2024,23-04-2024,2154,2306.21,electronics,delayed,4389.03,508.13,4897.16,30,Surat,Tiruchirappalli,Indian Post Logistics,air,483,3.6,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+694,7,14,20,6,29-05-2023,02-06-2023,712,684.22,electronics,delivered,1888.72,248.55,2137.27,4,Nashik,Pune,Transport Corporation of India,ship,228,1.5,Narasimhan-Lad,B2C,39,manufacturing
+695,23,20,10,43,02-11-2024,12-11-2024,1190,2184.58,electronics,delivered,4109.44,530.12,4639.56,10,Lucknow,Tiruchirappalli,Navata Road Transport,air,93,2.5,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+696,125,15,31,28,10-09-2023,12-09-2023,289,591.13,raw materials,delayed,3282.8,406.67,3689.47,2,Gwalior,Allahabad,Om Logistics,ship,50,3.2,Dua Group,B2C,36,retail
+697,86,1,29,39,20-04-2024,27-04-2024,1193,1014.68,raw materials,delivered,3385.32,451.55,3836.87,7,Ranchi,Shimla,BlueDart Logistics,truck,22,4,Minhas-Pathak,B2C,17,manufacturing
+698,75,3,46,28,12-03-2024,27-03-2024,1902,4244.6,electronics,delivered,5986.6,656.04,6642.64,15,Aurangabad,Allahabad,Gati Express,truck,356,4,Rastogi-Hora,B2B,23,manufacturing
+699,60,4,32,34,21-09-2025,21-10-2025,2620,3625.82,machinery,delivered,6747.11,397.385,7144.5,30,Jabalpur,Raipur,Delhivery Cargo,truck,312,2.7,"Sunder, Raju and Dhawan",B2C,33,electronics
+700,30,5,28,38,30-06-2023,14-07-2023,1493,2770.75,machinery,lost,3749.4,430.54,4179.94,14,Allahabad,Dehradun,Ecom Express,truck,57,2.9,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+701,121,23,42,23,07-11-2025,28-11-2025,2036,3490.6,electronics,delivered,3926.12,309.38,4235.5,21,Mysore,Kanpur,Cargo Motors,train,93,2.8,"Chana, Bath and Mall",B2B,43,pharma
+702,34,19,33,15,16-06-2023,15-07-2023,2607,4546.26,electronics,lost,5706.61,628.93,6335.54,29,Jodhpur,Visakhapatnam,Associated Road Carriers,truck,204,2.1,Nagarajan Ltd,B2B,5,manufacturing
+703,54,19,27,45,01-07-2023,21-07-2023,2872,3675.58,raw materials,delivered,6625.32,861.13,7486.45,20,Amritsar,Warangal,Associated Road Carriers,truck,204,2.1,"Pathak, Pall and Manne",B2B,25,pharma
+704,127,20,31,9,14-07-2023,20-07-2023,909,1005.43,finished goods,delivered,3244.29,194.95,3439.24,6,Gwalior,Jaipur,Navata Road Transport,air,93,2.5,Kapoor Ltd,B2B,40,electronics
+705,129,3,36,4,30-10-2023,31-10-2023,274,1800.35,raw materials,delivered,2271.4,267.33,2538.73,1,Thiruvananthapuram,Chennai,Gati Express,truck,356,4,Dass PLC,B2B,43,pharma
+706,91,3,28,8,05-04-2025,30-04-2025,2729,1141.18,electronics,delivered,4658.74,459.52,5118.26,25,Allahabad,Ahmedabad,Gati Express,truck,356,4,Rastogi Ltd,B2C,36,manufacturing
+707,118,8,10,46,31-05-2024,29-06-2024,2311,3025.4,raw materials,delayed,4121.86,226.88,4348.74,29,Lucknow,Aurangabad,Rivigo Transport,air,424,2.9,Sandal-Kumar,B2B,43,electronics
+708,53,24,40,41,16-10-2025,19-10-2025,617,4119.82,electronics,delayed,3158.43,191.21,3349.64,3,Guwahati,Chandigarh,Indian Post Logistics,air,483,3.6,Patla and Sons,B2B,11,agriculture
+709,94,22,19,47,18-11-2023,07-12-2023,2008,3812.2,finished goods,delivered,5258.48,720.67,5979.15,19,Agra,Solapur,Patel Roadways,truck,321,3.5,Wali-Anand,B2B,28,electronics
+710,88,19,13,30,27-02-2024,12-03-2024,1902,3848.4,machinery,delivered,3962.27,528.89,4491.16,14,Bhopal,Howrah,Associated Road Carriers,truck,204,2.1,"Nori, Tata and Borde",B2C,43,electronics
+711,39,27,6,19,03-12-2025,13-12-2025,1725,3578.85,finished goods,delivered,4706.95,531.62,5238.57,10,Pune,Agra,Fedex India,air,215,2.1,Khanna and Sons,B2C,43,manufacturing
+712,8,29,28,27,13-01-2026,25-01-2026,1876,4491.35,electronics,delayed,6626.08,673.31,7299.39,12,Allahabad,Amritsar,UPS India,truck,118,3.6,"Agate, Kar and Patil",B2C,25,electronics
+713,112,4,1,47,25-08-2023,14-09-2023,2319,4718.78,electronics,delayed,4926.54,401.42,5327.96,20,Mumbai,Solapur,Delhivery Cargo,truck,312,2.7,Iyengar-Arya,B2C,2,manufacturing
+714,108,26,3,44,05-09-2025,29-09-2025,2827,763.25,machinery,delayed,4579.62,676.75,5256.37,24,Bangalore,Bhavnagar,Blue Star Logistics,truck,127,4.3,Mander PLC,B2C,43,pharma
+715,38,26,20,48,09-10-2024,24-10-2024,1539,4547.06,electronics,delivered,3980.49,310.39,4290.88,15,Nashik,Bareilly,Blue Star Logistics,truck,127,4.3,Manne-Bahri,B2C,16,agriculture
+716,51,20,14,36,03-10-2025,30-10-2025,2757,3943.82,raw materials,delivered,6307.6,755.32,7062.92,27,Indore,Thiruvananthapuram,Navata Road Transport,air,93,2.5,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+717,73,14,35,22,28-05-2024,12-06-2024,1797,3628.24,raw materials,delivered,5601.85,350.68,5952.53,15,Kochi,Madurai,Transport Corporation of India,ship,228,1.5,Choudhary PLC,B2B,5,electronics
+718,62,20,36,20,11-05-2024,03-06-2024,2335,1710.14,electronics,delivered,4812.28,251.89,5064.17,23,Thiruvananthapuram,Nashik,Navata Road Transport,air,93,2.5,"Kara, Kunda and Kamdar",B2B,12,manufacturing
+719,13,8,8,48,03-08-2023,04-08-2023,445,4209.5,electronics,delivered,3610.14,363.72,3973.86,1,Ahmedabad,Bareilly,Rivigo Transport,air,424,2.9,Borra-Joshi,B2B,30,manufacturing
+720,145,15,37,49,26-02-2024,29-02-2024,221,2271.2,perishables,delivered,4269.78,557.37,4827.15,3,Bhubaneswar,Moradabad,Om Logistics,ship,50,3.2,Tailor-Dua,B2C,4,electronics
+721,27,21,19,44,30-03-2024,21-04-2024,2546,2408.2,machinery,delivered,6005.4,612.35,6617.75,22,Agra,Bhavnagar,Shreeram Transport,train,353,6,"Rastogi, Sahota and Shankar",B2B,46,pharma
+722,24,4,13,25,10-12-2023,27-12-2023,2060,498.96,electronics,delayed,4176.58,554.83,4731.41,17,Bhopal,Meerut,Delhivery Cargo,truck,312,2.7,Atwal Inc,B2B,9,agriculture
+723,133,26,9,32,13-08-2024,28-08-2024,1079,2236.36,perishables,delivered,3404.62,349.4,3754.02,15,Jaipur,Jabalpur,Blue Star Logistics,truck,127,4.3,Kumer LLC,B2B,48,retail
+724,42,10,32,42,19-05-2025,01-06-2025,1934,4982.59,electronics,delivered,6261.04,906.49,7167.53,13,Jabalpur,Mysore,VRL Logistics,air,89,1.9,Mann PLC,B2C,47,manufacturing
+725,55,30,32,47,27-07-2025,14-08-2025,2074,2408.2,electronics,delivered,4248.33,579.16,4827.49,18,Jabalpur,Solapur,First Flight Couriers,ship,462,4.7,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+726,29,8,48,11,22-07-2024,19-08-2024,1539,1852.97,perishables,delivered,5797.24,638.62,6435.86,28,Bareilly,Surat,Rivigo Transport,air,424,2.9,Chowdhury-Pau,B2C,34,agriculture
+727,76,5,19,3,26-03-2026,19-04-2026,2341,774.99,raw materials,delayed,3688.96,550.03,4238.99,24,Agra,Bangalore,Ecom Express,truck,57,2.9,Pathak Group,B2B,24,pharma
+728,56,12,10,11,01-11-2025,25-11-2025,2615,2114.57,electronics,delivered,5991.34,482.4,6473.74,24,Lucknow,Surat,Mahindra Logistics,truck,193,4.4,Dayal-Patel,B2C,43,retail
+729,145,29,8,37,25-11-2024,06-12-2024,1628,347.15,perishables,delayed,2087.68,204.84,2292.52,11,Ahmedabad,Bhubaneswar,UPS India,truck,118,3.6,Tailor-Dua,B2C,4,electronics
+730,115,10,25,32,16-01-2024,14-02-2024,2680,672.72,perishables,delivered,3326.67,378.06,3704.73,29,Meerut,Jabalpur,VRL Logistics,air,89,1.9,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+731,114,18,40,44,02-10-2023,18-10-2023,2754,2054.05,raw materials,delayed,4312.28,386.12,4698.4,16,Guwahati,Bhavnagar,Agarwal Packers,air,50,4.4,Sant-Ramachandran,B2C,3,manufacturing
+732,32,6,11,47,20-10-2023,23-10-2023,301,2864.25,finished goods,lost,4163.32,502.68,4666,3,Surat,Solapur,XpressBees,truck,297,1.8,Nagar-Pal,B2B,38,retail
+733,129,2,40,35,01-11-2023,01-12-2023,2562,3790.5,electronics,delivered,6838.08,698.68,7536.76,30,Guwahati,Kochi,DTDC Freight,train,124,1.6,Dass PLC,B2B,43,pharma
+734,114,6,35,12,24-05-2025,27-05-2025,277,1382.06,machinery,delivered,1927.14,256.25,2183.39,3,Kochi,Nagpur,XpressBees,truck,297,1.8,Sant-Ramachandran,B2C,3,manufacturing
+735,47,27,21,27,24-08-2024,21-09-2024,2612,234.47,raw materials,delayed,4861.77,254.4,5116.17,28,Coimbatore,Amritsar,Fedex India,air,215,2.1,Sethi PLC,B2B,18,agriculture
+736,74,10,34,21,01-04-2024,10-04-2024,1764,1293.32,electronics,delivered,2844.47,170.48,3014.95,9,Raipur,Coimbatore,VRL Logistics,air,89,1.9,Kashyap-Sarna,B2B,33,pharma
+737,84,12,50,6,24-09-2025,01-10-2025,1539,2408.2,raw materials,delayed,2953.44,197.64,3151.08,7,Guntur,Pune,Mahindra Logistics,truck,193,4.4,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+738,97,8,4,21,12-01-2024,23-01-2024,1797,502.73,raw materials,delivered,2545.12,354.54,2899.66,11,Chennai,Coimbatore,Rivigo Transport,air,424,2.9,Prabhu and Sons,B2B,43,manufacturing
+739,30,18,16,50,28-12-2025,24-01-2026,2645,2934.29,raw materials,delivered,5315.59,665.72,5981.31,27,Patna,Guntur,Agarwal Packers,air,50,4.4,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+740,69,7,30,37,04-04-2025,11-04-2025,1539,336.64,finished goods,delayed,2234.19,253.25,2487.44,7,Howrah,Bhubaneswar,Shadowfax Logistics,ship,122,0.1,Narayanan-Gill,B2C,16,pharma
+741,53,10,36,43,13-12-2025,20-12-2025,714,2408.2,perishables,delivered,2853.07,166.59,3019.66,7,Thiruvananthapuram,Tiruchirappalli,VRL Logistics,air,89,1.9,Patla and Sons,B2B,11,agriculture
+742,1,30,11,17,18-02-2024,05-03-2024,2401,2408.2,machinery,delivered,7205.95,760.34,7966.29,16,Surat,Vadodara,First Flight Couriers,ship,462,4.7,Sheth-Chaudhary,B2C,43,retail
+743,98,23,42,11,07-12-2023,09-12-2023,202,310.27,electronics,delivered,3121.26,241.37,3362.63,2,Mysore,Surat,Cargo Motors,train,93,2.8,Devan PLC,B2B,50,electronics
+744,102,8,33,19,20-06-2023,21-06-2023,386,815.47,finished goods,delayed,2551.76,145.43,2697.19,1,Jodhpur,Agra,Rivigo Transport,air,424,2.9,"Bose, Sura and Madan",B2C,43,retail
+745,67,29,36,18,22-08-2023,03-09-2023,1969,2408.2,perishables,delivered,3868.32,503.68,4372,12,Thiruvananthapuram,Ludhiana,UPS India,truck,118,3.6,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+746,1,15,43,21,12-03-2025,21-03-2025,1539,1061.01,raw materials,delayed,4707.19,389.97,5097.16,9,Tiruchirappalli,Coimbatore,Om Logistics,ship,50,3.2,Sheth-Chaudhary,B2C,43,retail
+747,138,6,1,45,21-07-2024,27-07-2024,910,2071.68,electronics,delivered,4502.01,541.73,5043.74,6,Mumbai,Warangal,XpressBees,truck,297,1.8,Kannan-Nagarajan,B2B,31,electronics
+748,100,12,2,44,15-08-2024,10-09-2024,2023,3364.51,raw materials,delivered,4683.14,614.79,5297.93,26,Delhi,Bhavnagar,Mahindra Logistics,truck,193,4.4,"Balan, Kakar and Zachariah",B2B,11,retail
+749,92,13,30,24,18-12-2024,23-12-2024,990,2228.44,raw materials,delayed,2960.02,153.86,3113.88,5,Howrah,Rajkot,Allcargo Logistics,air,423,1.2,"Gandhi, Basu and Bhasin",B2B,5,retail
+750,10,18,40,42,26-02-2026,10-03-2026,1539,4043.99,electronics,delayed,4227.66,625.74,4853.4,12,Guwahati,Mysore,Agarwal Packers,air,50,4.4,Chacko-Bhandari,B2B,44,manufacturing
+751,29,18,46,47,05-08-2023,01-09-2023,2682,1053.34,machinery,delivered,3662.49,483.86,4146.35,27,Aurangabad,Solapur,Agarwal Packers,air,50,4.4,Chowdhury-Pau,B2C,34,agriculture
+752,17,9,32,11,25-07-2023,14-08-2023,2460,976.91,raw materials,delivered,4803.49,563.05,5366.54,20,Jabalpur,Surat,TCI Freight,train,367,2.7,"Kapoor, Kaur and Puri",B2B,35,electronics
+753,137,17,17,38,21-06-2023,28-06-2023,1133,4406.21,machinery,delayed,5431.75,420.6,5852.35,7,Vadodara,Dehradun,Varuna Group,truck,228,3.6,"Pandya, Shan and Apte",B2B,2,manufacturing
+754,111,27,30,1,03-02-2026,15-02-2026,1949,3208.42,perishables,delivered,6021.1,332.28,6353.38,12,Howrah,Mumbai,Fedex India,air,215,2.1,"Suri, Saraf and Kannan",B2C,44,electronics
+755,13,18,44,34,29-05-2025,20-06-2025,2111,2482.92,electronics,delivered,4723.4,256.7,4980.1,22,Bhavnagar,Raipur,Agarwal Packers,air,50,4.4,Borra-Joshi,B2B,30,manufacturing
+756,58,28,29,21,21-11-2023,22-11-2023,221,1965.38,raw materials,delayed,2496.25,344.51,2840.76,1,Ranchi,Coimbatore,DHL Express India,train,477,4.8,"Srinivasan, Kara and Karpe",B2B,48,pharma
+757,123,28,16,13,01-04-2025,04-04-2025,873,1652.83,raw materials,delivered,2181.93,245.53,2427.46,3,Patna,Bhopal,DHL Express India,train,477,4.8,Venkatesh Inc,B2C,33,pharma
+758,86,16,41,22,09-07-2025,16-07-2025,1225,1243.3,raw materials,delayed,3285.59,479.3,3764.89,7,Chandigarh,Madurai,Spoton Logistics,air,305,1.8,Minhas-Pathak,B2C,17,manufacturing
+759,16,3,39,41,18-11-2024,26-11-2024,1539,3822.85,electronics,delivered,5571.6,601.14,6172.74,8,Shimla,Chandigarh,Gati Express,truck,356,4,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+760,111,5,45,5,13-08-2025,20-08-2025,722,319.39,raw materials,delivered,3243.26,179.93,3423.19,7,Warangal,Hyderabad,Ecom Express,truck,57,2.9,"Suri, Saraf and Kannan",B2C,44,electronics
+761,60,1,4,37,12-07-2023,14-07-2023,413,1481.63,electronics,delivered,2524.85,150.44,2675.29,2,Chennai,Bhubaneswar,BlueDart Logistics,truck,22,4,"Sunder, Raju and Dhawan",B2C,33,electronics
+762,117,22,30,28,10-02-2024,25-02-2024,2740,3099.96,machinery,delivered,5091.02,731.88,5822.9,15,Howrah,Allahabad,Patel Roadways,truck,321,3.5,"Ahuja, Bali and Pingle",B2B,25,electronics
+763,147,9,7,8,15-04-2024,16-04-2024,250,2979.92,machinery,delivered,2358.82,304.15,2662.97,1,Kolkata,Ahmedabad,TCI Freight,train,367,2.7,Char-Rajagopal,B2B,43,electronics
+764,16,9,23,28,27-12-2024,12-01-2025,2171,3625.87,perishables,delivered,5161.3,383.56,5544.86,16,Kanpur,Allahabad,TCI Freight,train,367,2.7,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
+765,38,15,28,34,30-07-2023,18-08-2023,1539,3774.32,perishables,delivered,5460.33,756.38,6216.71,19,Allahabad,Raipur,Om Logistics,ship,50,3.2,Manne-Bahri,B2C,16,agriculture
+766,15,16,22,19,08-10-2023,17-10-2023,1710,4851.65,machinery,delayed,5588.03,646.91,6234.94,9,Madurai,Agra,Spoton Logistics,air,305,1.8,Date PLC,B2B,41,pharma
+767,18,22,36,4,21-10-2023,31-10-2023,1928,1725.64,finished goods,delivered,5346.5,609.8,5956.3,10,Thiruvananthapuram,Chennai,Patel Roadways,truck,321,3.5,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+768,77,27,31,46,06-10-2024,31-10-2024,2114,3002.81,perishables,delivered,4520.47,487.49,5007.96,25,Gwalior,Aurangabad,Fedex India,air,215,2.1,"Dhar, Munshi and Chand",B2B,29,electronics
+769,59,30,7,31,11-01-2026,14-01-2026,372,2484.69,machinery,delivered,4339.83,494.21,4834.04,3,Kolkata,Gwalior,First Flight Couriers,ship,462,4.7,Badal-Kaul,B2B,4,electronics
+770,93,1,16,32,01-09-2023,08-09-2023,1557,4038.28,raw materials,delivered,4704.52,423.55,5128.07,7,Patna,Jabalpur,BlueDart Logistics,truck,22,4,Choudhry LLC,B2B,24,electronics
+771,12,2,2,37,07-07-2025,12-07-2025,671,720.59,finished goods,delivered,2498.12,282.62,2780.74,5,Delhi,Bhubaneswar,DTDC Freight,train,124,1.6,Puri Ltd,B2B,19,agriculture
+772,63,12,19,12,05-03-2025,20-03-2025,1096,2408.2,finished goods,delivered,5387.92,452.49,5840.41,15,Agra,Nagpur,Mahindra Logistics,truck,193,4.4,"Halder, Dasgupta and Konda",B2B,44,retail
+773,87,14,12,18,19-12-2025,22-12-2025,614,114.76,electronics,delivered,2742.21,241.02,2983.23,3,Nagpur,Ludhiana,Transport Corporation of India,ship,228,1.5,Chopra-Deshmukh,B2B,41,agriculture
+774,17,8,16,25,11-01-2026,24-01-2026,1725,3307.93,finished goods,delayed,5886.87,869.55,6756.42,13,Patna,Meerut,Rivigo Transport,air,424,2.9,"Kapoor, Kaur and Puri",B2B,35,electronics
+775,63,3,9,14,16-02-2026,22-02-2026,985,2667.45,machinery,delivered,4357.61,356.43,4714.04,6,Jaipur,Indore,Gati Express,truck,356,4,"Halder, Dasgupta and Konda",B2B,44,retail
+776,33,5,13,36,09-10-2024,20-10-2024,1404,3950.04,finished goods,delayed,4417.42,244.4,4661.82,11,Bhopal,Thiruvananthapuram,Ecom Express,truck,57,2.9,Dhar-Dugar,B2B,5,manufacturing
+777,128,30,6,32,20-08-2023,15-09-2023,2917,3078.28,finished goods,delivered,4791.32,425.52,5216.84,26,Pune,Jabalpur,First Flight Couriers,ship,462,4.7,Ganesh Inc,B2C,26,electronics
+778,149,26,46,24,25-02-2026,20-03-2026,1539,3475.6,machinery,delivered,5908.52,587.77,6496.29,23,Aurangabad,Rajkot,Blue Star Logistics,truck,127,4.3,Bhatia-Sami,B2C,36,agriculture
+779,79,28,3,15,21-06-2025,01-07-2025,1099,4475.47,electronics,delivered,4747.14,348.62,5095.76,10,Bangalore,Visakhapatnam,DHL Express India,train,477,4.8,Toor-Majumdar,B2B,43,electronics
+780,133,23,11,25,19-04-2024,03-05-2024,1242,2757.25,finished goods,delivered,3208.05,187.36,3395.41,14,Surat,Meerut,Cargo Motors,train,93,2.8,Kumer LLC,B2B,48,retail
+781,95,5,3,31,16-05-2025,13-06-2025,2298,3109.42,perishables,delivered,4958.37,479.75,5438.12,28,Bangalore,Gwalior,Ecom Express,truck,57,2.9,Batta and Sons,B2B,20,pharma
+782,76,6,25,2,24-09-2025,27-09-2025,935,2214.03,perishables,delayed,3019.08,173.87,3192.95,3,Meerut,Delhi,XpressBees,truck,297,1.8,Pathak Group,B2B,24,pharma
+783,85,17,15,7,05-08-2025,09-08-2025,685,366.03,perishables,delayed,1326.72,92.91,1419.63,4,Visakhapatnam,Kolkata,Varuna Group,truck,228,3.6,Varma LLC,B2B,44,pharma
+784,67,1,50,44,26-03-2024,10-04-2024,1324,961.31,perishables,delivered,3549.94,226.44,3776.38,15,Guntur,Bhavnagar,BlueDart Logistics,truck,22,4,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+785,39,26,23,27,29-07-2025,13-08-2025,1861,4111.09,finished goods,delivered,5938.86,304,6242.86,15,Kanpur,Amritsar,Blue Star Logistics,truck,127,4.3,Khanna and Sons,B2C,43,manufacturing
+786,119,22,47,49,01-06-2025,15-06-2025,1059,2377.45,raw materials,delivered,3825.49,491.95,4317.44,14,Solapur,Moradabad,Patel Roadways,truck,321,3.5,Parmer Inc,B2C,1,electronics
+787,36,9,13,29,24-06-2025,06-07-2025,1910,1055.83,perishables,lost,3680.84,389.6,4070.44,12,Bhopal,Ranchi,TCI Freight,train,367,2.7,Arya-Singhal,B2B,18,agriculture
+788,109,26,48,1,25-05-2024,22-06-2024,2247,4053.9,machinery,delivered,6410.3,538.35,6948.65,28,Bareilly,Mumbai,Blue Star Logistics,truck,127,4.3,Borah-Desai,B2B,50,pharma
+789,146,26,21,39,18-09-2025,20-09-2025,1539,2842.21,electronics,delivered,2237.63,143.01,2380.64,2,Coimbatore,Shimla,Blue Star Logistics,truck,127,4.3,Shukla and Sons,B2B,43,agriculture
+790,78,6,26,5,23-08-2024,21-09-2024,2389,1938.3,finished goods,delivered,4567.29,378.56,4945.85,29,Varanasi,Hyderabad,XpressBees,truck,297,1.8,"Salvi, Majumdar and Sekhon",B2C,40,electronics
+791,51,5,44,36,28-02-2026,04-03-2026,927,2408.2,electronics,delivered,3049.15,301.44,3350.59,4,Bhavnagar,Thiruvananthapuram,Ecom Express,truck,57,2.9,"Chaudhari, Edwin and Ravi",B2B,27,agriculture
+792,3,11,14,16,15-03-2025,30-03-2025,1392,3301.25,perishables,delayed,3439.17,191.72,3630.89,15,Indore,Patna,Safexpress,air,62,1.4,"Naidu, Dani and Varty",B2C,43,agriculture
+793,100,14,27,26,22-06-2025,25-06-2025,843,4948.08,finished goods,delayed,3971.28,364.73,4336.01,3,Amritsar,Varanasi,Transport Corporation of India,ship,228,1.5,"Balan, Kakar and Zachariah",B2B,11,retail
+794,116,13,14,21,12-03-2024,23-03-2024,1970,4091.3,electronics,delayed,5783.63,381.01,6164.64,11,Indore,Coimbatore,Allcargo Logistics,air,423,1.2,"Buch, Venkataraman and Sami",B2C,39,electronics
+795,64,22,44,30,08-10-2023,21-10-2023,1328,2408.2,machinery,delayed,4548.36,430.15,4978.51,13,Bhavnagar,Howrah,Patel Roadways,truck,321,3.5,Tella and Sons,B2C,8,electronics
+796,89,20,32,30,30-07-2024,28-08-2024,2095,2884.9,electronics,delivered,5461.68,430.33,5892.01,29,Jabalpur,Howrah,Navata Road Transport,air,93,2.5,Mukhopadhyay Group,B2C,50,retail
+797,47,7,12,28,05-05-2023,18-05-2023,1220,906.09,electronics,delayed,3473.39,323.75,3797.14,13,Nagpur,Allahabad,Shadowfax Logistics,ship,122,0.1,Sethi PLC,B2B,18,agriculture
+798,56,5,3,17,06-06-2023,09-06-2023,846,1376.14,electronics,delayed,3435.08,272.02,3707.1,3,Bangalore,Vadodara,Ecom Express,truck,57,2.9,Dayal-Patel,B2C,43,retail
+799,105,29,36,8,27-07-2023,08-08-2023,1710,391.9,finished goods,delivered,2327.01,294.72,2621.73,12,Thiruvananthapuram,Ahmedabad,UPS India,truck,118,3.6,Mander PLC,B2B,13,agriculture
+800,119,25,14,34,04-10-2024,07-10-2024,382,2316.22,perishables,delayed,2146.7,256.42,2403.12,3,Indore,Raipur,Air India Cargo,train,360,2.3,Parmer Inc,B2C,1,electronics
+801,84,30,26,13,04-04-2024,13-04-2024,1824,198.5,electronics,delivered,2684.96,324.64,3009.6,9,Varanasi,Bhopal,First Flight Couriers,ship,462,4.7,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+802,72,11,5,7,12-01-2025,11-02-2025,2446,3288.54,finished goods,delayed,5885.02,551.85,6436.87,30,Hyderabad,Kolkata,Safexpress,air,62,1.4,"Nazareth, Pandya and Baral",B2B,30,electronics
+803,20,1,2,40,24-04-2025,28-04-2025,611,894.41,perishables,delivered,1746.38,216.8,1963.18,4,Delhi,Guwahati,BlueDart Logistics,truck,22,4,Bail Group,B2C,20,retail
+804,114,4,29,23,04-08-2024,08-08-2024,928,1091.2,machinery,delivered,1874.11,220.22,2094.33,4,Ranchi,Kanpur,Delhivery Cargo,truck,312,2.7,Sant-Ramachandran,B2C,3,manufacturing
+805,71,1,43,47,13-06-2023,29-06-2023,2903,4486.08,raw materials,delayed,6041.99,488.39,6530.38,16,Tiruchirappalli,Solapur,BlueDart Logistics,truck,22,4,"Buch, Menon and Saran",B2B,21,manufacturing
+806,8,1,25,13,26-05-2023,08-06-2023,1222,1879.48,perishables,delayed,3013.69,178.23,3191.92,13,Meerut,Bhopal,BlueDart Logistics,truck,22,4,"Agate, Kar and Patil",B2C,25,electronics
+807,43,3,13,45,13-04-2024,03-05-2024,1539,325.23,electronics,delivered,5411.48,322.85,5734.33,20,Bhopal,Warangal,Gati Express,truck,356,4,"Mistry, Balay and Dara",B2B,4,agriculture
+808,102,28,7,22,03-09-2024,18-09-2024,1521,2814.65,raw materials,delivered,3597.99,254.42,3852.41,15,Kolkata,Madurai,DHL Express India,train,477,4.8,"Bose, Sura and Madan",B2C,43,retail
+809,100,14,14,7,27-05-2023,03-06-2023,1660,1623.61,electronics,delivered,2677.29,308.96,2986.25,7,Indore,Kolkata,Transport Corporation of India,ship,228,1.5,"Balan, Kakar and Zachariah",B2B,11,retail
+810,106,20,5,44,05-03-2025,15-03-2025,1340,3253.23,machinery,delivered,4121.06,233.8,4354.86,10,Hyderabad,Bhavnagar,Navata Road Transport,air,93,2.5,"Sarna, Kapur and Solanki",B2C,20,electronics
+811,25,21,7,47,28-07-2023,20-08-2023,2396,3958.39,electronics,delivered,6701.55,716.53,7418.08,23,Kolkata,Solapur,Shreeram Transport,train,353,6,Subramanian and Sons,B2B,17,electronics
+812,124,5,50,45,17-06-2025,22-06-2025,744,1666.91,electronics,delivered,3517.04,486.75,4003.79,5,Guntur,Warangal,Ecom Express,truck,57,2.9,"Sethi, Tella and Chad",B2C,21,agriculture
+813,60,2,39,38,11-08-2023,26-08-2023,2038,1918.03,machinery,delayed,4690.89,343.57,5034.46,15,Shimla,Dehradun,DTDC Freight,train,124,1.6,"Sunder, Raju and Dhawan",B2C,33,electronics
+814,36,24,8,21,12-09-2023,19-09-2023,1168,3692.19,electronics,delivered,5173.61,579.32,5752.93,7,Ahmedabad,Coimbatore,Indian Post Logistics,air,483,3.6,Arya-Singhal,B2B,18,agriculture
+815,85,9,13,10,21-06-2024,05-07-2024,1739,1029.88,perishables,delivered,2500.91,355.98,2856.89,14,Bhopal,Lucknow,TCI Freight,train,367,2.7,Varma LLC,B2B,44,pharma
+816,7,15,42,50,29-02-2024,02-03-2024,362,2609.16,perishables,delivered,4538.1,520.99,5059.09,2,Mysore,Guntur,Om Logistics,ship,50,3.2,Narasimhan-Lad,B2C,39,manufacturing
+817,98,21,16,14,21-12-2024,12-01-2025,1539,279.83,finished goods,delivered,4861.31,723.55,5584.86,22,Patna,Indore,Shreeram Transport,train,353,6,Devan PLC,B2B,50,electronics
+818,37,14,41,1,06-11-2024,09-11-2024,464,4350.64,finished goods,delivered,3221.48,223.08,3444.56,3,Chandigarh,Mumbai,Transport Corporation of India,ship,228,1.5,Bains-Oak,B2B,35,retail
+819,110,30,12,39,24-05-2025,10-06-2025,2448,4157.79,perishables,delivered,6866.83,505.61,7372.44,17,Nagpur,Shimla,First Flight Couriers,ship,462,4.7,Hans Group,B2C,42,electronics
+820,52,18,47,13,11-08-2024,25-08-2024,1203,2125.84,electronics,delivered,4039.95,324.45,4364.4,14,Solapur,Bhopal,Agarwal Packers,air,50,4.4,Hari-Mody,B2C,14,agriculture
+821,40,15,24,27,20-05-2025,02-06-2025,1747,847.15,raw materials,delayed,3424.62,344.27,3768.89,13,Rajkot,Amritsar,Om Logistics,ship,50,3.2,Narula-Chopra,B2B,43,agriculture
+822,142,12,25,29,04-02-2024,08-02-2024,540,3796.7,perishables,delivered,5134.18,562.29,5696.47,4,Meerut,Ranchi,Mahindra Logistics,truck,193,4.4,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+823,35,15,30,20,28-07-2025,22-08-2025,2057,1423.3,finished goods,delivered,4262.61,418.1,4680.71,25,Howrah,Nashik,Om Logistics,ship,50,3.2,Setty Inc,B2C,5,electronics
+824,107,26,13,1,11-02-2025,13-02-2025,252,4309.66,perishables,delivered,4682.35,409.36,5091.71,2,Bhopal,Mumbai,Blue Star Logistics,truck,127,4.3,Ganesan-Rao,B2B,2,retail
+825,99,11,32,20,16-09-2024,04-10-2024,2825,4937.74,finished goods,delayed,5406.96,748.86,6155.82,18,Jabalpur,Nashik,Safexpress,air,62,1.4,"Sahni, Dada and Sheth",B2C,40,retail
+826,99,28,28,17,23-12-2023,30-12-2023,1539,2552.95,finished goods,delivered,4299.63,511.01,4810.64,7,Allahabad,Vadodara,DHL Express India,train,477,4.8,"Sahni, Dada and Sheth",B2C,40,retail
+827,67,30,31,3,25-02-2025,06-03-2025,1680,3158.45,electronics,delivered,5114.29,612.42,5726.71,9,Gwalior,Bangalore,First Flight Couriers,ship,462,4.7,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+828,99,26,16,40,22-02-2024,10-03-2024,2568,4759.37,machinery,lost,7037.87,360.58,7398.45,17,Patna,Guwahati,Blue Star Logistics,truck,127,4.3,"Sahni, Dada and Sheth",B2C,40,retail
+829,129,25,6,35,19-04-2025,24-04-2025,973,4381.27,machinery,delivered,3883.59,359.96,4243.55,5,Pune,Kochi,Air India Cargo,train,360,2.3,Dass PLC,B2B,43,pharma
+830,69,14,47,27,22-06-2024,26-06-2024,564,555.28,electronics,delayed,2660.37,345.19,3005.56,4,Solapur,Amritsar,Transport Corporation of India,ship,228,1.5,Narayanan-Gill,B2C,16,pharma
+831,135,27,20,1,18-05-2025,24-05-2025,889,4083.78,perishables,delayed,3257.04,185.6,3442.64,6,Nashik,Mumbai,Fedex India,air,215,2.1,"Bahl, Chada and Sandal",B2C,6,retail
+832,129,8,28,11,17-10-2023,21-10-2023,922,1879.51,electronics,delivered,3937.47,274.84,4212.31,4,Allahabad,Surat,Rivigo Transport,air,424,2.9,Dass PLC,B2B,43,pharma
+833,105,29,14,12,08-08-2024,19-08-2024,1023,304.32,electronics,delivered,1927.38,242.69,2170.07,11,Indore,Nagpur,UPS India,truck,118,3.6,Mander PLC,B2B,13,agriculture
+834,8,16,41,11,11-09-2025,16-09-2025,526,2408.2,electronics,delivered,2601.47,202.07,2803.54,5,Chandigarh,Surat,Spoton Logistics,air,305,1.8,"Agate, Kar and Patil",B2C,25,electronics
+835,11,7,44,50,26-02-2024,04-03-2024,612,57.44,electronics,delivered,1683.52,244.99,1928.51,7,Bhavnagar,Guntur,Shadowfax Logistics,ship,122,0.1,Shanker-Sampath,B2C,50,pharma
+836,122,22,1,26,23-09-2025,23-10-2025,2669,2605.17,machinery,delivered,6342.93,485.76,6828.69,30,Mumbai,Varanasi,Patel Roadways,truck,321,3.5,Chahal-Sheth,B2C,43,manufacturing
+837,103,25,22,25,28-05-2025,23-06-2025,1539,4451.86,machinery,delivered,7618.14,397.385,8015.52,26,Madurai,Meerut,Air India Cargo,train,360,2.3,Sagar and Sons,B2C,11,manufacturing
+838,7,8,23,22,31-07-2023,04-08-2023,610,25.39,machinery,delivered,3177.05,286.51,3463.56,4,Kanpur,Madurai,Rivigo Transport,air,424,2.9,Narasimhan-Lad,B2C,39,manufacturing
+839,132,27,45,50,06-11-2025,20-11-2025,1539,1848.47,finished goods,delayed,3944.51,457.12,4401.63,14,Warangal,Guntur,Fedex India,air,215,2.1,Yogi LLC,B2C,44,retail
+840,84,29,41,21,15-12-2023,18-12-2023,268,2408.2,finished goods,delivered,4484.26,659.01,5143.27,3,Chandigarh,Coimbatore,UPS India,truck,118,3.6,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+841,26,25,32,26,04-08-2025,03-09-2025,2709,3971.86,perishables,delivered,5523.96,794.94,6318.9,30,Jabalpur,Varanasi,Air India Cargo,train,360,2.3,"Mand, Ramesh and Sharma",B2C,14,electronics
+842,9,9,13,47,22-07-2024,29-07-2024,786,4350.6,electronics,delayed,5494.69,705.99,6200.68,7,Bhopal,Solapur,TCI Freight,train,367,2.7,Manda-Dara,B2C,43,pharma
+843,30,15,6,21,17-02-2025,18-03-2025,2956,4981.56,machinery,delivered,4269.53,756.39,5025.92,29,Pune,Coimbatore,Om Logistics,ship,50,3.2,"Bhakta, Randhawa and Sridhar",B2B,16,retail
+844,8,11,16,14,29-06-2025,05-07-2025,1539,3768.73,perishables,delayed,4752.13,280.11,5032.24,6,Patna,Indore,Safexpress,air,62,1.4,"Agate, Kar and Patil",B2C,25,electronics
+845,35,5,25,18,31-01-2026,08-02-2026,1102,3598.68,raw materials,delayed,4845.77,703.37,5549.14,8,Meerut,Ludhiana,Ecom Express,truck,57,2.9,Setty Inc,B2C,5,electronics
+846,97,25,45,22,28-11-2023,10-12-2023,1116,4659.58,machinery,lost,5638.43,620.61,6259.04,12,Warangal,Madurai,Air India Cargo,train,360,2.3,Prabhu and Sons,B2B,43,manufacturing
+847,67,13,28,15,25-06-2024,07-07-2024,1115,1302.88,raw materials,delivered,2770.88,169.41,2940.29,12,Allahabad,Visakhapatnam,Allcargo Logistics,air,423,1.2,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+848,67,13,24,9,15-03-2024,22-03-2024,1483,4770.8,electronics,delivered,5514.09,276.63,5790.72,7,Rajkot,Jaipur,Allcargo Logistics,air,423,1.2,"Kulkarni, Ghose and Mistry",B2C,43,electronics
+849,28,26,21,25,27-08-2025,18-09-2025,2982,4670.29,raw materials,delivered,5536.51,644.31,6180.82,22,Coimbatore,Meerut,Blue Star Logistics,truck,127,4.3,Choudhary-Pingle,B2C,43,pharma
+850,38,19,30,21,05-01-2025,11-01-2025,792,4082.58,finished goods,delayed,3916.95,281.59,4198.54,6,Howrah,Coimbatore,Associated Road Carriers,truck,204,2.1,Manne-Bahri,B2C,16,agriculture
+851,71,15,43,46,02-06-2024,03-06-2024,340,2998.41,finished goods,delivered,3043.43,453.57,3497,1,Tiruchirappalli,Aurangabad,Om Logistics,ship,50,3.2,"Buch, Menon and Saran",B2B,21,manufacturing
+852,58,4,19,47,07-09-2025,17-09-2025,1742,2408.2,finished goods,delayed,4070.86,265.71,4336.57,10,Agra,Solapur,Delhivery Cargo,truck,312,2.7,"Srinivasan, Kara and Karpe",B2B,48,pharma
+853,6,26,32,48,10-06-2025,19-06-2025,1804,1502.52,perishables,delivered,4731.99,668.34,5400.33,9,Jabalpur,Bareilly,Blue Star Logistics,truck,127,4.3,Krishna-Thaman,B2B,43,electronics
+854,73,13,44,31,18-10-2023,29-10-2023,1626,3790.99,machinery,delivered,4673.95,480.41,5154.36,11,Bhavnagar,Gwalior,Allcargo Logistics,air,423,1.2,Choudhary PLC,B2B,5,electronics
+855,118,11,7,10,11-12-2024,22-12-2024,1524,3763.81,machinery,delivered,5052.06,659.33,5711.39,11,Kolkata,Lucknow,Safexpress,air,62,1.4,Sandal-Kumar,B2B,43,electronics
+856,3,24,29,46,04-06-2024,25-06-2024,2176,1462.5,machinery,delivered,3334.11,239.43,3573.54,21,Ranchi,Aurangabad,Indian Post Logistics,air,483,3.6,"Naidu, Dani and Varty",B2C,43,agriculture
+857,25,23,44,10,20-12-2025,27-12-2025,1742,2408.2,electronics,delivered,5337.62,716.13,6053.75,7,Bhavnagar,Lucknow,Cargo Motors,train,93,2.8,Subramanian and Sons,B2B,17,electronics
+858,63,3,4,9,09-07-2024,05-08-2024,2311,3253.99,raw materials,delivered,5459.28,802.37,6261.65,27,Chennai,Jaipur,Gati Express,truck,356,4,"Halder, Dasgupta and Konda",B2B,44,retail
+859,23,30,26,33,02-10-2025,15-10-2025,1439,3443.04,electronics,delivered,5759.11,663.91,6423.02,13,Varanasi,Jodhpur,First Flight Couriers,ship,462,4.7,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+860,131,15,41,43,28-07-2023,27-08-2023,2023,1842.94,raw materials,delivered,3339.87,194.59,3534.46,30,Chandigarh,Tiruchirappalli,Om Logistics,ship,50,3.2,Prashad-Devan,B2C,30,agriculture
+861,99,15,37,38,12-09-2024,02-10-2024,2164,1375.89,electronics,delivered,4782.54,619.03,5401.57,20,Bhubaneswar,Dehradun,Om Logistics,ship,50,3.2,"Sahni, Dada and Sheth",B2C,40,retail
+862,48,26,37,9,09-12-2024,16-12-2024,607,1632.89,raw materials,delivered,3586.47,488.55,4075.02,7,Bhubaneswar,Jaipur,Blue Star Logistics,truck,127,4.3,"Nair, Deol and Ghose",B2B,5,agriculture
+863,54,8,36,35,22-05-2025,09-06-2025,2371,2447.93,electronics,delayed,4918.02,533.47,5451.49,18,Thiruvananthapuram,Kochi,Rivigo Transport,air,424,2.9,"Pathak, Pall and Manne",B2B,25,pharma
+864,33,14,39,46,13-12-2023,16-12-2023,937,36.57,finished goods,delivered,2385.97,194.29,2580.26,3,Shimla,Aurangabad,Transport Corporation of India,ship,228,1.5,Dhar-Dugar,B2B,5,manufacturing
+865,44,28,36,17,17-02-2024,20-02-2024,343,432.21,raw materials,delivered,1302.3,104,1406.3,3,Thiruvananthapuram,Vadodara,DHL Express India,train,477,4.8,Sekhon-Batra,B2C,7,retail
+866,148,5,20,3,01-08-2025,20-08-2025,2327,4524.05,perishables,delivered,5357.12,553.98,5911.1,19,Nashik,Bangalore,Ecom Express,truck,57,2.9,Rastogi LLC,B2C,49,agriculture
+867,61,3,23,40,19-07-2024,04-08-2024,2404,2557.85,finished goods,delivered,5421.95,630.37,6052.32,16,Kanpur,Guwahati,Gati Express,truck,356,4,Reddy Inc,B2B,4,electronics
+868,109,5,20,14,09-12-2023,13-12-2023,749,2408.2,machinery,delivered,3146.65,270.32,3416.97,4,Nashik,Indore,Ecom Express,truck,57,2.9,Borah-Desai,B2B,50,pharma
+869,109,10,17,26,13-06-2024,06-07-2024,2861,4519.26,machinery,delivered,6048.58,352.79,6401.37,23,Vadodara,Varanasi,VRL Logistics,air,89,1.9,Borah-Desai,B2B,50,pharma
+870,145,11,5,42,22-11-2025,04-12-2025,1303,2408.2,electronics,delayed,5772.83,399.84,6172.67,12,Hyderabad,Mysore,Safexpress,air,62,1.4,Tailor-Dua,B2C,4,electronics
+871,32,8,10,22,09-01-2025,20-01-2025,1976,1900.92,machinery,delivered,5441.3,406.74,5848.04,11,Lucknow,Madurai,Rivigo Transport,air,424,2.9,Nagar-Pal,B2B,38,retail
+872,58,18,5,23,10-10-2023,29-10-2023,1539,453.98,raw materials,delivered,5257.7,671.97,5929.67,19,Hyderabad,Kanpur,Agarwal Packers,air,50,4.4,"Srinivasan, Kara and Karpe",B2B,48,pharma
+873,79,5,25,15,05-10-2024,20-10-2024,1750,2408.2,raw materials,delivered,6236.53,388.85,6625.38,15,Meerut,Visakhapatnam,Ecom Express,truck,57,2.9,Toor-Majumdar,B2B,43,electronics
+874,44,21,23,46,21-09-2024,07-10-2024,2543,4328.34,electronics,delivered,6077.43,673.06,6750.49,16,Kanpur,Aurangabad,Shreeram Transport,train,353,6,Sekhon-Batra,B2C,7,retail
+875,123,9,23,49,15-02-2024,13-03-2024,2976,4840.32,perishables,delivered,6630.17,725.75,7355.92,27,Kanpur,Moradabad,TCI Freight,train,367,2.7,Venkatesh Inc,B2C,33,pharma
+876,14,24,44,33,13-06-2025,18-06-2025,836,3291.24,finished goods,delivered,3171.1,338.53,3509.63,5,Bhavnagar,Jodhpur,Indian Post Logistics,air,483,3.6,Dhillon-Balan,B2C,33,retail
+877,71,28,39,27,01-03-2026,25-03-2026,2075,923.69,machinery,lost,5087.46,660.59,5748.05,24,Shimla,Amritsar,DHL Express India,train,477,4.8,"Buch, Menon and Saran",B2B,21,manufacturing
+878,24,6,46,15,26-07-2025,07-08-2025,1450,2408.2,raw materials,delayed,3468.27,279.43,3747.7,12,Aurangabad,Visakhapatnam,XpressBees,truck,297,1.8,Atwal Inc,B2B,9,agriculture
+879,3,28,16,6,27-07-2024,02-08-2024,876,2880.83,machinery,lost,2852.68,224.18,3076.86,6,Patna,Pune,DHL Express India,train,477,4.8,"Naidu, Dani and Varty",B2C,43,agriculture
+880,104,1,47,9,07-10-2024,25-10-2024,2164,2494.05,machinery,delivered,5191.03,610.87,5801.9,18,Solapur,Jaipur,BlueDart Logistics,truck,22,4,Varkey-Khanna,B2C,43,agriculture
+881,11,29,48,1,01-10-2025,16-10-2025,1940,3515.93,finished goods,delivered,5684.13,423.03,6107.16,15,Bareilly,Mumbai,UPS India,truck,118,3.6,Shanker-Sampath,B2C,50,pharma
+882,14,28,49,34,13-07-2024,25-07-2024,1121,2408.2,electronics,delivered,2755.59,174.52,2930.11,12,Moradabad,Raipur,DHL Express India,train,477,4.8,Dhillon-Balan,B2C,33,retail
+883,75,20,11,25,24-06-2023,27-06-2023,663,1696.41,electronics,delivered,3576.26,476.26,4052.52,3,Surat,Meerut,Navata Road Transport,air,93,2.5,Rastogi-Hora,B2B,23,manufacturing
+884,132,3,17,14,21-01-2026,23-01-2026,209,3692.75,electronics,delayed,3935.68,282.37,4218.05,2,Vadodara,Indore,Gati Express,truck,356,4,Yogi LLC,B2C,44,retail
+885,28,1,40,32,28-07-2025,30-07-2025,435,1785.16,perishables,delayed,3279.41,271.72,3551.13,2,Guwahati,Jabalpur,BlueDart Logistics,truck,22,4,Choudhary-Pingle,B2C,43,pharma
+886,136,10,47,12,20-08-2023,28-08-2023,1846,2408.2,electronics,delivered,3119.7,309.49,3429.19,8,Solapur,Nagpur,VRL Logistics,air,89,1.9,Narayan-Jaggi,B2C,15,retail
+887,77,24,32,1,12-03-2025,17-03-2025,837,2408.2,electronics,delayed,3719.71,361.07,4080.78,5,Jabalpur,Mumbai,Indian Post Logistics,air,483,3.6,"Dhar, Munshi and Chand",B2B,29,electronics
+888,36,23,12,36,05-05-2024,14-05-2024,1303,552.39,electronics,delivered,2915.03,390.43,3305.46,9,Nagpur,Thiruvananthapuram,Cargo Motors,train,93,2.8,Arya-Singhal,B2B,18,agriculture
+889,85,3,23,47,03-05-2025,16-05-2025,1012,562.22,finished goods,delivered,2302.96,145.93,2448.89,13,Kanpur,Solapur,Gati Express,truck,356,4,Varma LLC,B2B,44,pharma
+890,33,21,13,32,20-06-2024,20-07-2024,2924,4914.81,electronics,delivered,5593.59,553.24,6146.83,30,Bhopal,Jabalpur,Shreeram Transport,train,353,6,Dhar-Dugar,B2B,5,manufacturing
+891,40,23,47,49,04-10-2024,13-10-2024,1539,665.77,machinery,delivered,4660.68,602.49,5263.17,9,Solapur,Moradabad,Cargo Motors,train,93,2.8,Narula-Chopra,B2B,43,agriculture
+892,112,15,50,44,26-02-2024,04-03-2024,1168,269.68,perishables,delivered,3643.83,338.75,3982.58,7,Guntur,Bhavnagar,Om Logistics,ship,50,3.2,Iyengar-Arya,B2C,2,manufacturing
+893,72,8,32,6,25-10-2025,04-11-2025,1956,1246.26,perishables,delayed,3069.17,310.37,3379.54,10,Jabalpur,Pune,Rivigo Transport,air,424,2.9,"Nazareth, Pandya and Baral",B2B,30,electronics
+894,47,13,16,44,06-12-2024,21-12-2024,1957,1000.08,machinery,delivered,4331.79,567.44,4899.23,15,Patna,Bhavnagar,Allcargo Logistics,air,423,1.2,Sethi PLC,B2B,18,agriculture
+895,38,28,41,10,08-02-2024,18-02-2024,1139,611.1,raw materials,delivered,2719.96,210.49,2930.45,10,Chandigarh,Lucknow,DHL Express India,train,477,4.8,Manne-Bahri,B2C,16,agriculture
+896,57,22,13,6,16-11-2023,17-11-2023,408,1907.96,electronics,delivered,3092.81,371.19,3464,1,Bhopal,Pune,Patel Roadways,truck,321,3.5,"Dhingra, Das and Nath",B2C,14,manufacturing
+897,90,27,4,34,11-01-2024,22-01-2024,1949,3222.93,finished goods,delivered,4431.39,340.88,4772.27,11,Chennai,Raipur,Fedex India,air,215,2.1,Dalal PLC,B2C,43,agriculture
+898,121,18,4,13,10-02-2024,12-02-2024,367,12.67,machinery,delivered,2451.01,201.38,2652.39,2,Chennai,Bhopal,Agarwal Packers,air,50,4.4,"Chana, Bath and Mall",B2B,43,pharma
+899,4,9,28,12,21-07-2023,29-07-2023,1539,4742.16,perishables,delivered,4766.43,383.39,5149.82,8,Allahabad,Nagpur,TCI Freight,train,367,2.7,Bava PLC,B2C,15,retail
+900,150,25,48,24,20-11-2023,11-12-2023,1539,2649.02,raw materials,delayed,4843.09,557.08,5400.17,21,Bareilly,Rajkot,Air India Cargo,train,360,2.3,Naidu-Nagi,B2B,48,agriculture
+901,50,29,7,10,21-10-2023,11-11-2023,2778,3715.51,raw materials,delivered,4881.04,530.35,5411.39,21,Kolkata,Lucknow,UPS India,truck,118,3.6,Dara-Mand,B2B,6,retail
+902,40,3,35,41,21-06-2023,06-07-2023,1604,1514.37,finished goods,delivered,3725.88,469.83,4195.71,15,Kochi,Chandigarh,Gati Express,truck,356,4,Narula-Chopra,B2B,43,agriculture
+903,89,24,27,37,30-12-2024,14-01-2025,1234,4459.02,electronics,delivered,5615.1,755.84,6370.94,15,Amritsar,Bhubaneswar,Indian Post Logistics,air,483,3.6,Mukhopadhyay Group,B2C,50,retail
+904,6,11,46,8,19-05-2023,03-06-2023,1986,347.87,machinery,delivered,3310.25,473.81,3784.06,15,Aurangabad,Ahmedabad,Safexpress,air,62,1.4,Krishna-Thaman,B2B,43,electronics
+905,102,5,45,9,28-08-2024,07-09-2024,1386,236.77,machinery,delayed,3142.62,406.78,3549.4,10,Warangal,Jaipur,Ecom Express,truck,57,2.9,"Bose, Sura and Madan",B2C,43,retail
+906,103,18,33,5,17-04-2024,23-04-2024,877,2194.35,finished goods,delivered,3571.97,379.52,3951.49,6,Jodhpur,Hyderabad,Agarwal Packers,air,50,4.4,Sagar and Sons,B2C,11,manufacturing
+907,129,17,1,12,08-03-2025,06-04-2025,2542,1096.86,perishables,delayed,4823.83,665.28,5489.11,29,Mumbai,Nagpur,Varuna Group,truck,228,3.6,Dass PLC,B2B,43,pharma
+908,75,3,15,20,20-04-2025,30-04-2025,1299,2765.23,finished goods,lost,3349.59,182.76,3532.35,10,Visakhapatnam,Nashik,Gati Express,truck,356,4,Rastogi-Hora,B2B,23,manufacturing
+909,137,8,18,9,06-05-2023,16-05-2023,1307,4368.18,raw materials,delivered,3858.49,571.07,4429.56,10,Ludhiana,Jaipur,Rivigo Transport,air,424,2.9,"Pandya, Shan and Apte",B2B,2,manufacturing
+910,35,27,23,42,27-02-2026,22-03-2026,2678,2408.2,machinery,delivered,5884.49,851.15,6735.64,23,Kanpur,Mysore,Fedex India,air,215,2.1,Setty Inc,B2C,5,electronics
+911,46,17,21,4,16-11-2024,09-12-2024,2763,4081.45,raw materials,delivered,6810.95,489.9,7300.85,23,Coimbatore,Chennai,Varuna Group,truck,228,3.6,"Munshi, Kuruvilla and Bali",B2C,9,agriculture
+912,142,14,43,38,21-10-2024,26-10-2024,635,3615.78,electronics,delivered,4536.18,655.78,5191.96,5,Tiruchirappalli,Dehradun,Transport Corporation of India,ship,228,1.5,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+913,115,15,21,18,13-08-2024,22-08-2024,1035,2912.5,electronics,delivered,4803.58,601.84,5405.42,9,Coimbatore,Ludhiana,Om Logistics,ship,50,3.2,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+914,49,5,10,32,14-12-2023,18-12-2023,583,2484.85,finished goods,delivered,3357.3,441.69,3798.99,4,Lucknow,Jabalpur,Ecom Express,truck,57,2.9,Shukla Ltd,B2B,4,electronics
+915,18,10,19,2,27-05-2023,06-06-2023,1470,822.96,raw materials,delivered,2531.82,226.39,2758.21,10,Agra,Delhi,VRL Logistics,air,89,1.9,"Prabhakar, Radhakrishnan and Bumb",B2B,39,pharma
+916,26,25,16,31,18-06-2025,03-07-2025,2842,4852.22,electronics,delivered,5450.29,559.62,6009.91,15,Patna,Gwalior,Air India Cargo,train,360,2.3,"Mand, Ramesh and Sharma",B2C,14,electronics
+917,37,1,8,1,18-03-2024,10-04-2024,2839,4674.04,raw materials,lost,5438.67,690.78,6129.45,23,Ahmedabad,Mumbai,BlueDart Logistics,truck,22,4,Bains-Oak,B2B,35,retail
+918,42,20,7,36,29-08-2024,12-09-2024,1586,4265.07,perishables,delivered,4113.75,262.96,4376.71,14,Kolkata,Thiruvananthapuram,Navata Road Transport,air,93,2.5,Mann PLC,B2C,47,manufacturing
+919,12,7,10,17,15-03-2026,16-03-2026,428,2722.2,machinery,delivered,2872.14,299.74,3171.88,1,Lucknow,Vadodara,Shadowfax Logistics,ship,122,0.1,Puri Ltd,B2B,19,agriculture
+920,99,10,7,34,06-10-2025,19-10-2025,1901,717.76,perishables,delivered,4660.1,244.19,4904.29,13,Kolkata,Raipur,VRL Logistics,air,89,1.9,"Sahni, Dada and Sheth",B2C,40,retail
+921,44,8,19,15,15-05-2024,29-05-2024,1539,3436.96,finished goods,delivered,5425.61,760.46,6186.07,14,Agra,Visakhapatnam,Rivigo Transport,air,424,2.9,Sekhon-Batra,B2C,7,retail
+922,12,10,19,24,23-02-2024,26-02-2024,1539,3082.33,finished goods,delivered,2746.64,390.93,3137.57,3,Agra,Rajkot,VRL Logistics,air,89,1.9,Puri Ltd,B2B,19,agriculture
+923,74,23,34,22,04-04-2024,28-04-2024,2656,915.01,raw materials,delivered,4145.42,577.51,4722.93,24,Raipur,Madurai,Cargo Motors,train,93,2.8,Kashyap-Sarna,B2B,33,pharma
+924,1,10,32,44,19-07-2023,27-07-2023,1711,4665.08,finished goods,delivered,6228.14,754.42,6982.56,8,Jabalpur,Bhavnagar,VRL Logistics,air,89,1.9,Sheth-Chaudhary,B2C,43,retail
+925,29,28,10,26,21-05-2025,07-06-2025,2029,2408.2,perishables,delivered,5891.82,576.47,6468.29,17,Lucknow,Varanasi,DHL Express India,train,477,4.8,Chowdhury-Pau,B2C,34,agriculture
+926,124,27,6,22,01-02-2024,07-02-2024,722,917.54,machinery,delayed,2498.91,204.74,2703.65,6,Pune,Madurai,Fedex India,air,215,2.1,"Sethi, Tella and Chad",B2C,21,agriculture
+927,141,5,41,22,15-04-2025,21-04-2025,766,4012.68,machinery,delivered,4754.03,354.61,5108.64,6,Chandigarh,Madurai,Ecom Express,truck,57,2.9,"Rama, Chokshi and Choudhary",B2C,26,retail
+928,135,15,32,36,24-02-2025,24-03-2025,1539,2408.2,raw materials,delivered,5432.77,587.26,6020.03,28,Jabalpur,Thiruvananthapuram,Om Logistics,ship,50,3.2,"Bahl, Chada and Sandal",B2C,6,retail
+929,29,4,24,1,08-11-2023,17-11-2023,1032,4969.59,perishables,delivered,3853.28,407.82,4261.1,9,Rajkot,Mumbai,Delhivery Cargo,truck,312,2.7,Chowdhury-Pau,B2C,34,agriculture
+930,63,14,50,9,11-02-2026,24-02-2026,1539,2408.2,finished goods,delivered,4867.4,511.81,5379.21,13,Guntur,Jaipur,Transport Corporation of India,ship,228,1.5,"Halder, Dasgupta and Konda",B2B,44,retail
+931,109,24,48,9,10-09-2025,13-09-2025,680,4810.64,raw materials,delayed,5209.23,457.09,5666.32,3,Bareilly,Jaipur,Indian Post Logistics,air,483,3.6,Borah-Desai,B2B,50,pharma
+932,38,24,7,44,29-12-2024,13-01-2025,2582,378.11,finished goods,delivered,4848.25,664.44,5512.69,15,Kolkata,Bhavnagar,Indian Post Logistics,air,483,3.6,Manne-Bahri,B2C,16,agriculture
+933,121,9,16,5,19-09-2023,20-09-2023,251,2408.2,machinery,delayed,4160.19,270.29,4430.48,1,Patna,Hyderabad,TCI Freight,train,367,2.7,"Chana, Bath and Mall",B2B,43,pharma
+934,74,8,20,32,24-12-2024,31-12-2024,1885,3615.56,finished goods,delivered,4925.71,563.92,5489.63,7,Nashik,Jabalpur,Rivigo Transport,air,424,2.9,Kashyap-Sarna,B2B,33,pharma
+935,117,17,42,3,13-06-2025,11-07-2025,2674,2408.2,machinery,delivered,5776.51,295.1,6071.61,28,Mysore,Bangalore,Varuna Group,truck,228,3.6,"Ahuja, Bali and Pingle",B2B,25,electronics
+936,97,9,20,47,12-05-2025,27-05-2025,1131,2124.11,finished goods,delivered,2858.86,421.15,3280.01,15,Nashik,Solapur,TCI Freight,train,367,2.7,Prabhu and Sons,B2B,43,manufacturing
+937,120,15,40,4,25-07-2023,02-08-2023,1096,1967.53,perishables,delivered,4416.83,651.92,5068.75,8,Guwahati,Chennai,Om Logistics,ship,50,3.2,Bhakta-Badami,B2B,24,agriculture
+938,70,7,42,26,11-09-2024,21-09-2024,1758,832.47,raw materials,delivered,4330.98,496.61,4827.59,10,Mysore,Varanasi,Shadowfax Logistics,ship,122,0.1,Nazareth-Mall,B2C,9,pharma
+939,55,1,24,40,29-09-2025,07-10-2025,1574,149.96,perishables,delivered,2539.7,264.53,2804.23,8,Rajkot,Guwahati,BlueDart Logistics,truck,22,4,"Mittal, D’Alia and Mallick",B2C,19,agriculture
+940,145,15,36,13,15-09-2025,01-10-2025,2814,4646.72,raw materials,delivered,5675.4,332.03,6007.43,16,Thiruvananthapuram,Bhopal,Om Logistics,ship,50,3.2,Tailor-Dua,B2C,4,electronics
+941,129,13,21,6,14-02-2025,27-02-2025,1464,52.31,perishables,delayed,2588.98,202.56,2791.54,13,Coimbatore,Pune,Allcargo Logistics,air,423,1.2,Dass PLC,B2B,43,pharma
+942,129,7,26,48,04-12-2025,17-12-2025,1657,4869.52,machinery,delayed,6017,359.44,6376.44,13,Varanasi,Bareilly,Shadowfax Logistics,ship,122,0.1,Dass PLC,B2B,43,pharma
+943,75,11,50,10,01-03-2026,02-03-2026,297,2940.01,finished goods,delivered,3162.88,343.6,3506.48,1,Guntur,Lucknow,Safexpress,air,62,1.4,Rastogi-Hora,B2B,23,manufacturing
+944,42,22,30,6,30-12-2023,18-01-2024,2763,475.52,electronics,delayed,4744.32,656.8,5401.12,19,Howrah,Pune,Patel Roadways,truck,321,3.5,Mann PLC,B2C,47,manufacturing
+945,62,14,9,23,24-04-2024,07-05-2024,1539,1807.98,machinery,delivered,4656.67,433.49,5090.16,13,Jaipur,Kanpur,Transport Corporation of India,ship,228,1.5,"Kara, Kunda and Kamdar",B2B,12,manufacturing
+946,80,6,5,11,24-08-2023,12-09-2023,2522,3142.67,electronics,delivered,5332.74,695.78,6028.52,19,Hyderabad,Surat,XpressBees,truck,297,1.8,Bajwa-Dey,B2C,43,manufacturing
+947,91,6,30,21,23-11-2023,28-11-2023,895,4670.94,raw materials,delivered,3955.15,308.55,4263.7,5,Howrah,Coimbatore,XpressBees,truck,297,1.8,Rastogi Ltd,B2C,36,manufacturing
+948,36,8,46,30,27-06-2025,11-07-2025,1256,4930.86,machinery,delivered,6416.44,810.49,7226.93,14,Aurangabad,Howrah,Rivigo Transport,air,424,2.9,Arya-Singhal,B2B,18,agriculture
+949,113,24,3,25,15-05-2023,24-05-2023,1374,2010.69,machinery,delayed,4747.05,672.72,5419.77,9,Bangalore,Meerut,Indian Post Logistics,air,483,3.6,"Grover, Dora and Chakraborty",B2C,12,electronics
+950,15,16,40,21,14-07-2024,21-07-2024,1730,2408.2,electronics,delivered,3130.3,297.41,3427.71,7,Guwahati,Coimbatore,Spoton Logistics,air,305,1.8,Date PLC,B2B,41,pharma
+951,100,30,10,7,24-02-2025,06-03-2025,1390,1885.35,raw materials,delivered,3980.01,538.83,4518.84,10,Lucknow,Kolkata,First Flight Couriers,ship,462,4.7,"Balan, Kakar and Zachariah",B2B,11,retail
+952,28,26,30,31,10-01-2025,30-01-2025,1539,2680.23,electronics,delivered,6150.64,374.65,6525.29,20,Howrah,Gwalior,Blue Star Logistics,truck,127,4.3,Choudhary-Pingle,B2C,43,pharma
+953,122,8,26,22,05-09-2023,08-09-2023,464,1593.25,perishables,delivered,4158.92,410.19,4569.11,3,Varanasi,Madurai,Rivigo Transport,air,424,2.9,Chahal-Sheth,B2C,43,manufacturing
+954,9,25,3,36,18-09-2023,25-09-2023,837,4743.18,raw materials,lost,3904.97,278.61,4183.58,7,Bangalore,Thiruvananthapuram,Air India Cargo,train,360,2.3,Manda-Dara,B2C,43,pharma
+955,70,17,24,29,05-08-2024,02-09-2024,2139,1074.97,finished goods,delivered,3277.42,171.39,3448.81,28,Rajkot,Ranchi,Varuna Group,truck,228,3.6,Nazareth-Mall,B2C,9,pharma
+956,135,14,10,5,14-05-2024,27-05-2024,1321,2408.2,perishables,delivered,3318.29,402.25,3720.54,13,Lucknow,Hyderabad,Transport Corporation of India,ship,228,1.5,"Bahl, Chada and Sandal",B2C,6,retail
+957,108,15,4,7,29-08-2023,10-09-2023,1955,1716.68,electronics,delivered,4805.28,319.33,5124.61,12,Chennai,Kolkata,Om Logistics,ship,50,3.2,Mander PLC,B2C,43,pharma
+958,144,13,45,11,31-01-2026,07-02-2026,1989,1779.91,raw materials,delayed,4713.41,419.09,5132.5,7,Warangal,Surat,Allcargo Logistics,air,423,1.2,Chhabra and Sons,B2B,12,electronics
+959,4,10,43,38,14-11-2023,09-12-2023,2725,731.64,electronics,lost,4705.98,622.84,5328.82,25,Tiruchirappalli,Dehradun,VRL Logistics,air,89,1.9,Bava PLC,B2C,15,retail
+960,1,29,10,33,18-06-2025,03-07-2025,1496,576.9,finished goods,delivered,4410.19,399.73,4809.92,15,Lucknow,Jodhpur,UPS India,truck,118,3.6,Sheth-Chaudhary,B2C,43,retail
+961,140,11,29,42,22-08-2023,19-09-2023,2569,496.26,electronics,delivered,3349.89,495.46,3845.35,28,Ranchi,Mysore,Safexpress,air,62,1.4,"Dani, Edwin and Ganesh",B2B,46,agriculture
+962,95,24,14,24,14-02-2025,21-02-2025,1059,4762.36,raw materials,delivered,6157.74,663.09,6820.83,7,Indore,Rajkot,Indian Post Logistics,air,483,3.6,Batta and Sons,B2B,20,pharma
+963,91,23,20,34,27-10-2024,02-11-2024,710,3499.59,machinery,delivered,4440.07,424.47,4864.54,6,Nashik,Raipur,Cargo Motors,train,93,2.8,Rastogi Ltd,B2C,36,manufacturing
+964,142,11,34,50,17-07-2023,26-07-2023,1575,575.77,machinery,delivered,2487.42,230.93,2718.35,9,Raipur,Guntur,Safexpress,air,62,1.4,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+965,23,7,25,19,03-01-2026,21-01-2026,2901,3445.87,raw materials,delivered,5637.47,441.55,6079.02,18,Meerut,Agra,Shadowfax Logistics,ship,122,0.1,"Ganesan, Agarwal and Nagar",B2B,49,electronics
+966,26,29,2,41,29-11-2023,14-12-2023,1884,527.34,machinery,delivered,4145.73,465.91,4611.64,15,Delhi,Chandigarh,UPS India,truck,118,3.6,"Mand, Ramesh and Sharma",B2C,14,electronics
+967,98,8,3,44,02-09-2025,17-09-2025,1387,4260.01,finished goods,delayed,4269.28,545.14,4814.42,15,Bangalore,Bhavnagar,Rivigo Transport,air,424,2.9,Devan PLC,B2B,50,electronics
+968,2,24,31,8,29-09-2025,12-10-2025,1539,2408.2,finished goods,delivered,6513.07,594.6,7107.67,13,Gwalior,Ahmedabad,Indian Post Logistics,air,483,3.6,Barman-Khare,B2C,48,electronics
+969,62,1,19,18,07-01-2026,04-02-2026,2897,1329.85,electronics,delivered,5578.74,722.52,6301.26,28,Agra,Ludhiana,BlueDart Logistics,truck,22,4,"Kara, Kunda and Kamdar",B2B,12,manufacturing
+970,82,22,1,3,08-08-2024,15-08-2024,828,3954.65,finished goods,lost,5241.65,534.1,5775.75,7,Mumbai,Bangalore,Patel Roadways,truck,321,3.5,Bhalla Group,B2B,48,electronics
+971,14,28,37,28,11-08-2025,24-08-2025,1190,2783.14,finished goods,lost,3821.98,426.64,4248.62,13,Bhubaneswar,Allahabad,DHL Express India,train,477,4.8,Dhillon-Balan,B2C,33,retail
+972,26,9,41,25,25-05-2025,29-05-2025,911,2021.56,machinery,delivered,3034.89,199.83,3234.72,4,Chandigarh,Meerut,TCI Freight,train,367,2.7,"Mand, Ramesh and Sharma",B2C,14,electronics
+973,41,21,41,37,02-01-2025,17-01-2025,1805,4216.72,finished goods,delivered,5620.66,427.3,6047.96,15,Chandigarh,Bhubaneswar,Shreeram Transport,train,353,6,Kata Group,B2C,28,electronics
+974,21,25,6,2,22-02-2024,08-03-2024,1539,67.58,raw materials,delayed,4051.67,264.59,4316.26,15,Pune,Delhi,Air India Cargo,train,360,2.3,Anne Inc,B2B,16,electronics
+975,77,13,47,9,31-10-2023,22-11-2023,2058,3175.97,machinery,delayed,5678.36,389.85,6068.21,22,Solapur,Jaipur,Allcargo Logistics,air,423,1.2,"Dhar, Munshi and Chand",B2B,29,electronics
+976,6,7,16,48,27-08-2025,05-09-2025,1748,3854.25,raw materials,delivered,5473.67,424.19,5897.86,9,Patna,Bareilly,Shadowfax Logistics,ship,122,0.1,Krishna-Thaman,B2B,43,electronics
+977,127,24,39,8,31-10-2025,03-11-2025,638,2408.2,finished goods,delivered,2024.27,137.78,2162.05,3,Shimla,Ahmedabad,Indian Post Logistics,air,483,3.6,Kapoor Ltd,B2B,40,electronics
+978,108,25,7,33,16-09-2025,17-09-2025,1539,2074.59,electronics,delivered,2984.79,335.99,3320.78,1,Kolkata,Jodhpur,Air India Cargo,train,360,2.3,Mander PLC,B2C,43,pharma
+979,9,8,29,11,21-07-2023,28-07-2023,936,1500.79,perishables,lost,4258.29,493.82,4752.11,7,Ranchi,Surat,Rivigo Transport,air,424,2.9,Manda-Dara,B2C,43,pharma
+980,50,2,31,41,10-01-2025,28-01-2025,2657,2736.95,machinery,delivered,4390.05,545.11,4935.16,18,Gwalior,Chandigarh,DTDC Freight,train,124,1.6,Dara-Mand,B2B,6,retail
+981,84,9,34,33,04-02-2024,07-02-2024,824,1089.37,finished goods,delayed,2616.11,365.88,2981.99,3,Raipur,Jodhpur,TCI Freight,train,367,2.7,"Sharma, Chakrabarti and Kothari",B2B,46,pharma
+982,142,19,47,45,17-01-2024,22-01-2024,718,1345.28,electronics,delayed,2950.98,428.85,3379.83,5,Solapur,Warangal,Associated Road Carriers,truck,204,2.1,"Roy, Nigam and Randhawa",B2B,42,manufacturing
+983,72,26,32,28,30-11-2024,21-12-2024,2299,4732.26,raw materials,delivered,7011.2,525.91,7537.11,21,Jabalpur,Allahabad,Blue Star Logistics,truck,127,4.3,"Nazareth, Pandya and Baral",B2B,30,electronics
+984,115,28,50,38,09-08-2025,22-08-2025,1476,836.61,machinery,delayed,2613.68,319.41,2933.09,13,Guntur,Dehradun,DHL Express India,train,477,4.8,"Prabhakar, Luthra and Dasgupta",B2C,23,pharma
+985,96,5,18,22,10-03-2025,05-04-2025,2751,546.72,electronics,delivered,3931.77,275.11,4206.88,26,Ludhiana,Madurai,Ecom Express,truck,57,2.9,"Munshi, Kant and Dar",B2B,23,retail
+986,91,26,3,34,13-09-2025,28-09-2025,1236,2938.48,electronics,delivered,3691.72,489.78,4181.5,15,Bangalore,Raipur,Blue Star Logistics,truck,127,4.3,Rastogi Ltd,B2C,36,manufacturing
+987,96,10,12,22,13-06-2025,25-06-2025,1958,3956.57,electronics,delivered,4939.05,282.83,5221.88,12,Nagpur,Madurai,VRL Logistics,air,89,1.9,"Munshi, Kant and Dar",B2B,23,retail
+988,60,5,1,22,06-08-2024,08-08-2024,244,3586.85,electronics,delivered,3023.06,322.7,3345.76,2,Mumbai,Madurai,Ecom Express,truck,57,2.9,"Sunder, Raju and Dhawan",B2C,33,electronics
+989,147,27,39,14,15-06-2025,02-07-2025,2359,1095.14,electronics,delivered,4337.17,527.52,4864.69,17,Shimla,Indore,Fedex India,air,215,2.1,Char-Rajagopal,B2B,43,electronics
+990,108,8,21,13,15-10-2025,26-10-2025,1007,257.8,raw materials,delivered,2669.34,145.96,2815.3,11,Coimbatore,Bhopal,Rivigo Transport,air,424,2.9,Mander PLC,B2C,43,pharma
+991,148,1,11,40,26-08-2025,02-09-2025,1538,2959.94,electronics,delivered,3801.42,198.16,3999.58,7,Surat,Guwahati,BlueDart Logistics,truck,22,4,Rastogi LLC,B2C,49,agriculture
+992,5,5,9,27,01-09-2025,04-09-2025,351,4480.19,electronics,delivered,5315.98,286.6,5602.58,3,Jaipur,Amritsar,Ecom Express,truck,57,2.9,"Mani, D’Alia and Joshi",B2C,6,manufacturing
+993,81,5,27,48,10-08-2023,25-08-2023,1432,1380.62,machinery,delivered,4220.14,379.96,4600.1,15,Amritsar,Bareilly,Ecom Express,truck,57,2.9,Mani LLC,B2B,17,manufacturing
+994,27,2,26,20,13-01-2026,08-02-2026,2061,2471.75,finished goods,delivered,4987.42,703.46,5690.88,26,Varanasi,Nashik,DTDC Freight,train,124,1.6,"Rastogi, Sahota and Shankar",B2B,46,pharma
+995,44,6,1,10,05-12-2023,09-12-2023,630,4967.77,electronics,delayed,5641.36,690.65,6332.01,4,Mumbai,Lucknow,XpressBees,truck,297,1.8,Sekhon-Batra,B2C,7,retail
+996,29,4,24,36,12-02-2026,13-02-2026,220,4671.21,perishables,delivered,5181.64,393.64,5575.28,1,Rajkot,Thiruvananthapuram,Delhivery Cargo,truck,312,2.7,Chowdhury-Pau,B2C,34,agriculture
+997,150,30,17,23,25-11-2023,14-12-2023,2709,3960.22,raw materials,delivered,5596.2,670.8,6267,19,Vadodara,Kanpur,First Flight Couriers,ship,462,4.7,Naidu-Nagi,B2B,48,agriculture
+998,32,16,21,10,30-12-2023,28-01-2024,2592,4440.11,machinery,delivered,7208.25,658.33,7866.58,29,Coimbatore,Lucknow,Spoton Logistics,air,305,1.8,Nagar-Pal,B2B,38,retail
+999,76,6,43,32,13-06-2024,24-06-2024,1349,1616.34,perishables,delivered,4214.53,305.9,4520.43,11,Tiruchirappalli,Jabalpur,XpressBees,truck,297,1.8,Pathak Group,B2B,24,pharma
+1000,16,14,16,44,14-09-2023,14-10-2023,1539,3678.99,raw materials,delivered,5134.22,296.77,5430.99,30,Patna,Bhavnagar,Transport Corporation of India,ship,228,1.5,"Sanghvi, Balasubramanian and Warrior",B2B,10,pharma
